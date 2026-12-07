@@ -4,10 +4,10 @@
     <script>document.documentElement.classList.add(/(?:^|;\s*)joe_portfolio_access=1(?:;|$)/.test(document.cookie) ? "access-granted" : "access-pending");</script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>BigBigAir: Scalable Metaphysics Product System · Joe Chan</title>
+    <title>好大個玄機: Practitioner Services · Joe Chan</title>
     <meta
       name="description"
-      content="Case study: reusable foundations, service flows and report patterns for BigBigAir&#x27;s growing range of metaphysics services."
+      content="Case study: practitioner requirements, service flows, UX/UI and developer coordination for 好大個玄機, BigBigAir's online consultation platform."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,10 +19,11 @@
     <link rel="stylesheet" href="../assets/css/style.css" />
     <link rel="stylesheet" href="../assets/css/access.css" />
     <link rel="stylesheet" href="../assets/css/project-lock.css" />
+    <link rel="stylesheet" href="../assets/css/bbm-case.css" />
     <script src="../assets/js/project-lock.js"></script>
     <script src="../assets/js/access.js" defer></script>
   </head>
-  <body>
+  <body class="bbm-case">
     <header class="site-nav">
       <div class="container nav-inner">
         <div class="nav-left">
@@ -44,190 +45,97 @@
     </header>
 
     <main data-surface="light">
-      <section class="case-hero">
+      <section class="bbm-hero">
         <div class="container">
-          <span class="case-kicker"
-            >BigBigAir · Digital services · Product system</span
-          >
-          <h1 class="case-title">
-            Building reusable patterns for metaphysics services.
-          </h1>
-          <p class="case-intro">
-            As UX Designer at Kolorbox Ltd, I led product and UX design for
-            BigBigAir's branded readings, feng shui property analysis and paid
-            advisory services. I created reusable
-            foundations and patterns for guided input, analysis, reports and
-            purchases. Each service could keep its own character while reusing those
-            patterns.
-          </p>
-          <div class="case-meta">
-            <div>
-              <span class="meta-label">Role</span>
-              <p>Product/UX Designer: end-to-end</p>
-            </div>
-            <div>
-              <span class="meta-label">Platform</span>
-              <p>Mobile web + assisted service flows</p>
-            </div>
-            <div>
-              <span class="meta-label">Scope</span>
-              <p>Product flows · design system · UX/UI</p>
-            </div>
-            <div>
-              <span class="meta-label">Status</span>
-              <p>Launched · system documented in Figma</p>
-            </div>
-          </div>
-          <a class="flow-library-link" href="flows.html?case=bba">
-            <span>Explore the screen-flow library</span>
-            <span aria-hidden="true">View flow →</span>
-          </a>
-        </div>
-      </section>
-
-      <section class="case-section">
-        <div class="container">
-          <h2 class="reveal">The problem</h2>
-          <div class="case-body reveal">
-            <p>
-              Each new reading, property analysis or paid service needed its own
-              inputs, reports and purchase steps. Building every flow separately would
-              make the services harder for customers to learn and the product harder
-              to maintain.
-            </p>
-            <p class="case-quote">
-              The services needed shared interaction and delivery patterns that could
-              still accommodate the character of each offering.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="case-section case-section--flush">
-        <div class="container">
-          <h2 class="reveal">What I did</h2>
-          <div class="case-body reveal">
-            <h3>Practitioner requirements and delivery</h3>
-            <p>
-              On <em>好大個玄機</em>, I manage a portfolio of online service projects
-              for different practitioners. I gather their requirements, design
-              service flows and screens, and coordinate developer handoff and
-              launch. For a home feng shui service, I clarified general and
-              property-specific questions, plus the information the practitioner
-              would need from the customer.
-            </p>
-            <h3>Built the product foundations</h3>
-            <ul>
-              <li>
-                Structured foundations plus seven reusable groups: actions,
-                forms, navigation, data display, overlays, icons and service
-                patterns, all with consistent states
-              </li>
-              <li>
-                Defined colour, typography and spacing tokens so mobile flows and
-                content-heavy reports use consistent visual and interaction patterns
-              </li>
-            </ul>
-            <h3>Designed reusable service patterns</h3>
-            <ul>
-              <li>
-                A guided-input pattern for personal details, floor plans, photos
-                and location data, with review states before submission
-              </li>
-              <li>
-                A modular report structure for scores, charts, directional
-                findings, recommendations and the next action
-              </li>
-              <li>
-                Flexible content modules that let branded experiences such as
-                aura reports keep their storytelling without changing the core
-                controls
-              </li>
-            </ul>
-            <h3>Mapped purchase through to report delivery</h3>
-            <ul>
-              <li>
-                Mapped selection, purchase, evidence submission, professional reply,
-                report delivery and next steps in a single product flow
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section
-        class="design-snapshot"
-        aria-labelledby="bba-snapshot-title"
-        data-surface="dark"
-        style="--snapshot-signal: #6d63d8"
-      >
-        <div class="snapshot-inner">
-          <div class="snapshot-head reveal">
-            <h2 id="bba-snapshot-title">A shared report structure for different readings.</h2>
-            <p>
-              Each reading uses the same information structure, with its own colour,
-              imagery and narrative.
-            </p>
-          </div>
-          <div class="snapshot-board reveal">
-            <figure class="snapshot-frame">
-              <div class="snapshot-media">
-                <img
-                  width="1440"
-                  height="1024"
-                  src="../assets/img/bba-report-green.jpg"
-                  alt="Green BigBigAir aura report combining a qilin visual with personality findings"
-                  loading="lazy"
-                  decoding="async"
-                />
+          <p class="case-kicker">好大個玄機 · BigBigAir · Practitioner services</p>
+          <div class="bbm-hero-grid">
+            <div class="bbm-lede">
+              <h1>Taking practitioner services online.</h1>
+              <p class="case-intro">As UX Designer at Kolorbox Ltd, I work with the practitioners on 好大個玄機 to turn their services into online journeys. I gather requirements, design flows and screens, and coordinate developer handoff and launch.</p>
+              <div class="bbm-actions">
+                <a class="case-visit" href="https://www.edmondpoon.com/v2/bbm" target="_blank" rel="noopener noreferrer">Visit the live platform <span aria-hidden="true">↗</span></a>
+                <a class="bbm-text-link" href="flows.html?case=bba">Explore the public screens <span aria-hidden="true">→</span></a>
               </div>
-              <figcaption data-mark="A">
-                <span><strong>Organising a personal reading.</strong> The visual hierarchy gives the personal report a clear reading order.</span>
-              </figcaption>
-            </figure>
-            <figure class="snapshot-frame snapshot-frame--detail">
-              <div class="snapshot-media">
-                <img
-                  width="1487"
-                  height="1058"
-                  src="../assets/img/bba-aura-concept.webp"
-                  alt="Aura report visual concept with a blue light sculpture and a structured reading summary"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <figcaption data-mark="B">
-                <span><strong>Report visual concept.</strong> An exploration of a calmer report presentation, pairing an abstract aura visual with a concise reading summary.</span>
-              </figcaption>
+            </div>
+            <figure class="bbm-hero-screen">
+              <div class="bbm-screen-label"><span>好大個玄機</span><span>Practitioner directory</span></div>
+              <img src="../assets/img/bbm/practitioner-directory.jpg" width="1280" height="720" alt="The live 好大個玄機 directory with practitioner portraits and their specialisms" fetchpriority="high" />
+              <figcaption>A shared entry point for different practitioners and services.</figcaption>
             </figure>
           </div>
+          <dl class="bbm-project-meta">
+            <div><dt>Role</dt><dd>UX Designer at Kolorbox Ltd</dd></div>
+            <div><dt>Scope</dt><dd>Product design · UX/UI · Project management</dd></div>
+            <div><dt>Product</dt><dd>Web-based practitioner services</dd></div>
+            <div><dt>Status</dt><dd>Live platform · Ongoing service work</dd></div>
+          </dl>
         </div>
       </section>
 
-      <section class="case-section case-section--flush">
+      <section class="bbm-context bbm-section">
+        <div class="container bbm-editorial-grid">
+          <h2>Different services.<br><em>Different inputs.</em></h2>
+          <div class="bbm-body">
+            <p>The platform brings different practitioners into one place. Customers need to understand who they can consult, what each service offers and what information to provide before making a request.</p>
+            <p>A shared directory gets customers to the right practitioner. The next steps need to reflect how that practitioner's service works, from a short question to a form for personal details.</p>
+          </div>
+        </div>
+        <ol class="container bbm-journey" aria-label="Public service journey">
+          <li><span class="bbm-step">01</span><h3>Choose a practitioner</h3><p>Browse portraits and specialisms to find the relevant service.</p></li>
+          <li><span class="bbm-step">02</span><h3>Understand the offer</h3><p>Read the introduction and choose from the practitioner's services.</p></li>
+          <li><span class="bbm-step">03</span><h3>Prepare the request</h3><p>Enter the question or personal details required for that service.</p></li>
+        </ol>
+      </section>
+
+      <section class="bbm-observed bbm-section" data-surface="dark">
         <div class="container">
-          <h2 class="reveal">The outcomes</h2>
-          <div class="case-body reveal">
-            <ul>
-              <li>
-                <strong>One documented foundation</strong> now supports seven
-                reusable component and service-pattern groups
-              </li>
-              <li>
-                <strong>Three product areas</strong> use the same interaction patterns: feature exploration, core mobile analysis and service purchase
-              </li>
-              <li>
-                <strong>A reusable delivery model</strong> lets future services reuse the established input, report and purchase patterns
-              </li>
-            </ul>
+          <div class="bbm-section-head">
+            <p class="bbm-eyebrow">The public experience</p>
+            <h2>From a practitioner<br>to a service.</h2>
+            <p>The introduction gives customers context before they start. A practitioner can offer one question route or a choice of services.</p>
+          </div>
+          <div class="bbm-screen-pair">
+            <figure><div class="bbm-screen-label"><span>Chris Tai</span><span>Service introduction</span></div><img src="../assets/img/bbm/practitioner-profile.jpg" width="1280" height="720" alt="Chris Tai's public service introduction with an immediate-question entry button" loading="lazy" decoding="async" /><figcaption>The 易經塔羅 service introduces the practitioner and provides an entry into asking a question.</figcaption></figure>
+            <figure><div class="bbm-screen-label"><span>唐碧霞師傅</span><span>Service selection</span></div><img src="../assets/img/bbm/bazi-profile.jpg" width="1280" height="720" alt="唐碧霞師傅's public profile with separate service choices" loading="lazy" decoding="async" /><figcaption>A second practitioner offers different service choices before customers enter their details.</figcaption></figure>
           </div>
         </div>
       </section>
 
-      <section class="case-next">
-        <span class="label">Next case study</span>
-        <a href="divit-miles.html">divit: Miles conversion journey →</a>
+      <section class="bbm-inputs bbm-section">
+        <div class="container">
+          <div class="bbm-section-head">
+            <p class="bbm-eyebrow">Service-specific screens</p>
+            <h2>Ask for the information<br><em>the practitioner needs.</em></h2>
+            <p>The question route and 八字 analysis need different inputs. Their screens reflect the requirements of each service.</p>
+          </div>
+          <div class="bbm-screen-pair">
+            <figure><img src="../assets/img/bbm/question-flow.jpg" width="1280" height="720" alt="A question field with a 50-character limit and four tarot-card controls" loading="lazy" decoding="async" /><figcaption><span class="bbm-caption-index">A</span><div><h3>A focused question</h3><p>A short prompt, a visible 50-character limit and card controls prepare the customer's request.</p></div></figcaption></figure>
+            <figure><img src="../assets/img/bbm/bazi-form.jpg" width="1280" height="720" alt="The 八字 analysis form with an empty name, default birth date and time, and unselected gender" loading="lazy" decoding="async" /><figcaption><span class="bbm-caption-index">B</span><div><h3>Structured personal details</h3><p>The 八字 service collects a name, birth date, time and gender for the practitioner's analysis.</p></div></figcaption></figure>
+          </div>
+          <p class="bbm-evidence-note">These are public service screens and default form states. Submitted questions, payment and private practitioner replies are not shown.</p>
+        </div>
       </section>
+
+      <section class="bbm-delivery bbm-section">
+        <div class="container bbm-editorial-grid">
+          <h2>My role,<br><em>from brief to launch.</em></h2>
+          <div class="bbm-body">
+            <p>I manage the service projects across practitioners, with responsibility for requirements, screen design and developer handoff.</p>
+            <ol class="bbm-responsibilities">
+              <li><h3>Clarify the service</h3><p>Work with the practitioner on the service offering, customer questions and required information.</p></li>
+              <li><h3>Design the flow and screens</h3><p>Map the choices and input steps, then design the screens and confirm the requirements.</p></li>
+              <li><h3>Coordinate development</h3><p>Pass the agreed flows and screen designs to the developer and follow up on implementation requirements.</p></li>
+              <li><h3>Bring the service online</h3><p>Coordinate the work through to the online launch.</p></li>
+            </ol>
+            <p class="bbm-wider-scope">The wider work also includes home feng shui requirements: clarifying general and property-specific questions, and what information the practitioner needs from the customer.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bbm-source">
+        <div class="container"><p>好大個玄機 / BigBigAir</p><a href="https://www.edmondpoon.com/v2/bbm" target="_blank" rel="noopener noreferrer">Explore the live service <span aria-hidden="true">↗</span></a></div>
+      </section>
+      <section class="case-next"><span class="label">Next case study</span><a href="divit-website.html">divit: Corporate website →</a></section>
     </main>
 
     <footer class="contact">

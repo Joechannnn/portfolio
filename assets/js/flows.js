@@ -218,44 +218,54 @@
   },
   "aapoakgy": {
     "title": "AAPOAKGY",
-    "kicker": "From Brand to Checkout · Live surfaces",
-    "intro": "Screens from the live site cover the brand, product browsing and specimen details. Purchase completion and recovery states are not included.",
+    "kicker": "Concept to launch · Brand and product design",
+    "intro": "I led AAPOAKGY from brand and product definition through UX/UI design and developer coordination. These live website screens show the brand entry, catalogue and specimen detail. The photographs show one individual specimen; purchase completion and recovery states are not included.",
     "back": "aapoakgy.html",
     "accent": "#38a88c",
-    "coverage": "4 live surfaces",
+    "coverage": "3 live screens + 2 specimen views",
     "groups": [
       {
         "title": "Discover and browse",
         "note": "The landing page introduces the brand before customers browse by colour.",
         "items": [
           {
-            "src": "../assets/img/aapoakgy/screens/live-home.png",
+            "src": "../assets/img/aapoakgy/screens/live-home-2026.jpg",
             "label": "Brand entry",
-            "alt": "Live AAPOAKGY landing page introducing the vital pulse of ammolite",
+            "alt": "Live AAPOAKGY homepage with a blue brand palette and animated line motif",
             "format": "web",
             "id": "screen-1",
-            "note": "Enter the brand and establish the product’s visual context.",
-            "width": 430,
-            "height": 333
+            "note": "Read the introduction to ammolite and enter the collection.",
+            "width": 1280,
+            "height": 720
           },
           {
-            "src": "../assets/img/aapoakgy/screens/live-browse.png",
+            "src": "../assets/img/aapoakgy/screens/live-discovery-2026.jpg",
             "label": "Browse by colour",
-            "alt": "Live AAPOAKGY browse page organising ammolite by colour meaning",
+            "alt": "Live AAPOAKGY discovery page with the collection organised by colour",
             "format": "web",
             "id": "screen-2",
             "note": "Browse the collection by colour.",
-            "width": 430,
-            "height": 333
+            "width": 1280,
+            "height": 720
           }
         ],
         "id": "evidence-1",
         "kind": "artifacts"
       },
       {
-        "title": "Evaluate the exact specimen",
-        "note": "The photographs show the exact specimen. Each stone is one-off inventory.",
+        "title": "Inspect individual specimens",
+        "note": "The live detail page shows M001-002. The two photographs show M001-001 from different angles.",
         "items": [
+          {
+            "src": "../assets/img/aapoakgy/screens/live-product-2026.jpg",
+            "label": "Live specimen detail",
+            "alt": "Live AAPOAKGY M001-002 product page with a photograph, price and colour breakdown",
+            "format": "web",
+            "id": "live-product",
+            "note": "Inspect M001-002’s photograph, price and colour breakdown. No purchase completion is shown.",
+            "width": 1280,
+            "height": 720
+          },
           {
             "src": "../assets/img/aapoakgy/ammolite-m001-001.jpg",
             "label": "Primary specimen view",
@@ -282,7 +292,7 @@
       }
     ],
     "layout": "Selected artifacts",
-    "evidence": "These are selected screens. Completion and recovery states are not included, so they do not show complete journeys."
+    "evidence": "Public website screens captured on 8 December 2026. The two product photographs show the same M001-001 specimen from different angles. Purchase completion and recovery states are not included."
   },
   "edmondpoon": {
     "title": "edmondpoon.com",
@@ -1180,54 +1190,90 @@
     "evidence": "The four published case captures are retained alongside selected Figma states. Figma still shows email in some notifications; the live upload capture uses WhatsApp. The prescription example shows HK$200, while the published checkout shows HK$199; the published case takes precedence. Clinical text, patient identities and prescription details are hidden or replaced. Cropped views are labelled as details."
   },
   "bba": {
-    "title": "BigBigAir Aura Reading",
-    "kicker": "Scan to Report · Input and outcomes",
-    "intro": "As UX Designer at Kolorbox Ltd, I manage online service projects for practitioners on 好大個玄機, from requirements and UX/UI design through developer handoff and launch. I also designed BigBigAir’s aura reading service flows, shown here. The palm scanner and green report show the service. A separate visual concept explores a new report design.",
+    "title": "好大個玄機",
+    "kicker": "Practitioner services · Public entry journeys",
+    "intro": "As UX Designer at Kolorbox Ltd, I manage practitioners’ online service projects on 好大個玄機. I turn their requirements into service flows and screens, then coordinate developer handoff and launch. These public screens show practitioner discovery, tarot question entry and BaZi service inputs, stopping before paid submission.",
     "back": "bba.html",
-    "accent": "#6d63d8",
-    "coverage": "1 input + 1 report + 1 visual concept",
+    "accent": "#c84d3c",
+    "coverage": "5 public screens · before paid submission",
     "groups": [
       {
-        "title": "Input to outcome",
-        "note": "The physical scanner, a report example and a labelled visual concept.",
+        "id": "tarot-entry",
+        "title": "Choose a practitioner and prepare a question",
+        "kind": "flow",
+        "actor": "Visitor",
+        "note": "Browse the practitioner directory, read Chris Tai’s public profile and open the tarot question form.",
         "items": [
           {
-            "src": "../assets/img/bba-device.jpg",
-            "label": "Palm scanner",
-            "alt": "Physical palm scanner used for the aura reading service",
-            "format": "evidence",
-            "id": "screen-1",
-            "note": "Identify the physical palm scanner used as the service input.",
-            "width": 800,
-            "height": 800
+            "id": "directory",
+            "src": "../assets/img/bbm/practitioner-directory.jpg",
+            "label": "Browse practitioners",
+            "alt": "好大個玄機 public directory showing practitioner cards and a 師傅回覆 entry",
+            "format": "web",
+            "note": "Compare practitioners and their listed services.",
+            "width": 1280,
+            "height": 720,
+            "state": "Start"
           },
           {
-            "src": "../assets/img/bba-report-green.jpg",
-            "label": "Green report",
-            "alt": "Green BigBigAir aura reading report variant",
-            "format": "wide",
-            "id": "screen-2",
-            "note": "Inspect an existing green report example.",
-            "width": 1440,
-            "height": 1024
+            "id": "chris-tai-profile",
+            "src": "../assets/img/bbm/practitioner-profile.jpg",
+            "label": "Read Chris Tai’s profile",
+            "alt": "Chris Tai’s public 易經塔羅師 profile with a biography and 立即發問 action",
+            "format": "web",
+            "note": "Read the practitioner’s introduction, then open 立即發問.",
+            "width": 1280,
+            "height": 720
           },
           {
-            "src": "../assets/img/bba-aura-concept.webp",
-            "label": "Report visual concept",
-            "alt": "Aura report visual concept with a blue light sculpture and reading summary",
-            "format": "wide",
-            "id": "screen-3",
-            "note": "Review the labelled visual concept. It is not a shipped flow state.",
-            "width": 1487,
-            "height": 1058
+            "id": "tarot-question",
+            "src": "../assets/img/bbm/question-flow.jpg",
+            "label": "Prepare a tarot question",
+            "alt": "Chris Tai’s question form showing a 50-character prompt limit and four tarot-card controls",
+            "format": "web",
+            "note": "Review the 50-character prompt limit and four card controls before the BBCoin 888 action.",
+            "width": 1280,
+            "height": 720,
+            "state": "Before paid submission"
           }
         ],
-        "id": "evidence-1",
-        "kind": "artifacts"
+        "outcome": "This sequence stops before paid submission; no question was sent."
+      },
+      {
+        "id": "bazi-entry",
+        "title": "Choose a BaZi service and review its inputs",
+        "kind": "flow",
+        "actor": "Visitor",
+        "note": "唐碧霞’s public profile offers 八字分析 and 幫架車轉色. Choosing 八字分析 opens a form for birth details.",
+        "items": [
+          {
+            "id": "bazi-services",
+            "src": "../assets/img/bbm/bazi-profile.jpg",
+            "label": "Choose a service",
+            "alt": "唐碧霞’s public profile offering 八字分析 and 幫架車轉色",
+            "format": "web",
+            "note": "Choose 八字分析 from 唐碧霞’s available services.",
+            "width": 1280,
+            "height": 720,
+            "state": "Start"
+          },
+          {
+            "id": "bazi-details",
+            "src": "../assets/img/bbm/bazi-form.jpg",
+            "label": "Review the BaZi form",
+            "alt": "唐碧霞 BaZi input form with an empty name field, default birth date and time, gender selection and an HK$999 action",
+            "format": "web",
+            "note": "The name field is empty; the birth date and time are platform defaults. Gender and an HK$999 action follow.",
+            "width": 1280,
+            "height": 720,
+            "state": "Before paid submission"
+          }
+        ],
+        "outcome": "This sequence stops at the input form; the HK$999 action was not selected."
       }
     ],
-    "layout": "Selected artifacts",
-    "evidence": "The Figma file contains a component library and a campaign screen. It does not show the complete service journey. The report visual concept is labelled separately."
+    "layout": "Ordered public screens · incomplete journeys",
+    "evidence": "These captures cover public pages on edmondpoon.com/v2/bbm, including Chris Tai and 唐碧霞. No question or BaZi request was submitted. Payment, private practitioner replies, completion and recovery states are not shown. The BaZi form retains the platform’s default birth date and time."
   },
   "divit-miles": {
     "title": "divit Miles",
@@ -1381,7 +1427,7 @@
   }
 };
 
-  var ORDER = ["inventory", "crm", "scene", "aapoakgy", "edmondpoon", "vfit24", "read-tongue", "bba", "divit-miles", "divit-website", "twgh", "aldi"];
+  var ORDER = ["inventory", "crm", "vfit24", "divit-miles", "scene", "aapoakgy", "edmondpoon", "read-tongue", "bba", "divit-website", "twgh", "aldi"];
 
   var params = new URLSearchParams(window.location.search);
   var slug = params.get("case");

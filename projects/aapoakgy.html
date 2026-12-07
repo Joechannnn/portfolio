@@ -4,10 +4,10 @@
     <script>document.documentElement.classList.add(/(?:^|;\s*)joe_portfolio_access=1(?:;|$)/.test(document.cookie) ? "access-granted" : "access-pending");</script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>AAPOAKGY | From Brand to Checkout · Joe Chan</title>
+    <title>AAPOAKGY | From Concept to Launch · Joe Chan</title>
     <meta
       name="description"
-      content="Case study: formulating AAPOAKGY from its name and brand system through ammolite product discovery, product detail and checkout."
+      content="Leading AAPOAKGY from brand and product definition through UX/UI design, developer coordination and a live commerce website."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -17,6 +17,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/aapoakgy-case.css" />
     <link rel="stylesheet" href="../assets/css/access.css" />
     <link rel="stylesheet" href="../assets/css/project-lock.css" />
     <script src="../assets/js/project-lock.js"></script>
@@ -43,18 +44,20 @@
       </div>
     </header>
 
-    <main data-surface="light">
+    <main class="aapo-case" data-surface="light">
       <section class="case-hero">
         <div class="container">
-          <p class="case-kicker">AAPOAKGY · Self-created commerce brand</p>
-          <h1 class="case-title">From brand to checkout.</h1>
+          <p class="case-kicker">AAPOAKGY · Brand, product design &amp; project leadership</p>
+          <h1 class="case-title">From concept<br />to launch.</h1>
           <p class="case-intro">
-            I created AAPOAKGY, from its name and brand design to the product catalogue, website and checkout. My work covered product structure, functional flows and interface design.
+            I led AAPOAKGY from its name and brand identity to the live website.
+            I defined the product structure and UX/UI, then coordinated the
+            website's implementation with the developer.
           </p>
           <div class="case-meta">
             <div>
               <span class="meta-label">Role</span>
-              <p>Brand &amp; Product Lead · Product Designer · Product Manager</p>
+              <p>Brand &amp; Product Lead<br />Product Designer · Product Manager</p>
             </div>
             <div>
               <span class="meta-label">Platform</span>
@@ -62,168 +65,168 @@
             </div>
             <div>
               <span class="meta-label">Scope</span>
-              <p>Naming · brand · taxonomy · UX/UI · checkout · flows</p>
+              <p>Product definition · branding · UX/UI · developer coordination</p>
             </div>
             <div>
               <span class="meta-label">Status</span>
-              <p>Live catalogue and commerce experience</p>
+              <p>Live at aapoakgy.com</p>
             </div>
           </div>
-          <a class="flow-library-link" href="flows.html?case=aapoakgy">
-            <span>Explore the screen-flow library</span>
-            <span aria-hidden="true">View flow →</span>
-          </a>
+          <div class="aapo-hero-links">
+            <a class="case-visit" href="https://aapoakgy.com/" target="_blank" rel="noopener">Visit AAPOAKGY <span aria-hidden="true">↗</span></a>
+            <a class="case-visit" href="flows.html?case=aapoakgy">Explore the screen library <span aria-hidden="true">→</span></a>
+          </div>
         </div>
       </section>
 
-      <figure class="case-artifact reveal" data-surface="dark">
-        <img
-          width="1254"
-          height="1254"
-          src="../assets/img/thumbnails/aapoakgy-ammolite-cutout.webp"
-          alt="Green and blue ammolite specimen presented with dark colour-analysis plates"
-        />
-        <figcaption>
-          Portfolio thumbnail art-directed from an actual AAPOAKGY ammolite specimen.
-        </figcaption>
-      </figure>
+      <section class="aapo-product-stage" aria-label="The live AAPOAKGY product experience" data-surface="dark">
+        <div class="aapo-stage-inner">
+          <div class="aapo-stage-label"><span>AAPOAKGY</span><span>The live product</span></div>
+          <figure class="aapo-live-figure reveal">
+            <a href="../assets/img/aapoakgy/screens/live-product-2026.jpg" target="_blank" rel="noopener" aria-label="Open the live AAPOAKGY product screenshot at full size">
+              <img src="../assets/img/aapoakgy/screens/live-product-2026.jpg" width="1280" height="720" alt="Live AAPOAKGY product page showing specimen M001-002, its price and a colour-distribution breakdown" fetchpriority="high" />
+            </a>
+            <figcaption><span>Product detail</span><p>Specimen M001-002 on the live website, with its own photography, price and colour-distribution breakdown.</p></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="aapo-responsibility" aria-labelledby="aapo-role-title">
+        <div class="container">
+          <h2 id="aapo-role-title" class="label">My role across the project</h2>
+          <ol class="aapo-scope-list">
+            <li><span aria-hidden="true">01</span><h3>Define the product</h3><p>Brand concept, product structure and requirements</p></li>
+            <li><span aria-hidden="true">02</span><h3>Shape the brand</h3><p>Naming, visual identity and website direction</p></li>
+            <li><span aria-hidden="true">03</span><h3>Design the experience</h3><p>Information architecture, flows and responsive screens</p></li>
+            <li><span aria-hidden="true">04</span><h3>Coordinate development</h3><p>Design handoff and implementation with the developer</p></li>
+          </ol>
+        </div>
+      </section>
 
       <section class="case-section">
         <div class="container">
-          <h2 class="reveal">The product challenge</h2>
+          <h2 class="reveal">Defining the product</h2>
           <div class="case-body reveal">
             <p>
-              Ammolite is visually compelling but difficult to buy with
-              confidence online. Every specimen is unique; colour shifts with
-              viewing angle; technical attributes matter; and a premium price
-              asks for more evidence than a conventional product card can give.
-              The experience needed to educate without overwhelming and sell
-              without reducing each stone to decoration.
+              AAPOAKGY sells ammolite, a fossil gemstone whose colour changes with
+              the viewing angle. Every piece is different. A customer needs to
+              understand the material and inspect the particular stone they are
+              considering.
             </p>
-            <a
-              class="case-visit"
-              href="https://aapoakgy.com"
-              target="_blank"
-              rel="noopener"
-              >Visit the live product →</a
-            >
+            <p>
+              I developed the brand and product together. That meant deciding
+              what the catalogue should contain, how customers would find a stone,
+              and which details would help them compare individual pieces. Each
+              specimen needed its own imagery, attributes and availability.
+            </p>
+            <p>
+              I carried those decisions into the website requirements, from the
+              first introduction to ammolite through browsing, purchase and order
+              history.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="aapo-discovery" aria-labelledby="aapo-discovery-title" data-surface="dark">
+        <div class="aapo-stage-inner">
+          <div class="aapo-section-head reveal">
+            <h2 id="aapo-discovery-title">Brand identity<br />and discovery.</h2>
+            <p>I created the name and brand direction. For the catalogue, I designed browsing by colour, product type and intended application, with personal matching as another route to a suitable piece.</p>
+          </div>
+          <div class="aapo-screen-pair">
+            <figure class="aapo-live-figure reveal">
+              <a href="../assets/img/aapoakgy/screens/live-home-2026.jpg" target="_blank" rel="noopener" aria-label="Open the AAPOAKGY homepage screenshot at full size">
+                <img src="../assets/img/aapoakgy/screens/live-home-2026.jpg" width="1280" height="720" alt="Live AAPOAKGY homepage with its blue brand palette, serif typography and animated line motif" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><span>Brand entry</span><p>The homepage introduces the material and the brand before visitors enter the collection.</p></figcaption>
+            </figure>
+            <figure class="aapo-live-figure reveal">
+              <a href="../assets/img/aapoakgy/screens/live-discovery-2026.jpg" target="_blank" rel="noopener" aria-label="Open the AAPOAKGY browsing screenshot at full size">
+                <img src="../assets/img/aapoakgy/screens/live-discovery-2026.jpg" width="1280" height="720" alt="Live AAPOAKGY browsing page organising the collection by colour" loading="lazy" decoding="async" />
+              </a>
+              <figcaption><span>Product discovery</span><p>Colour gives visitors a starting point. Product type and application provide other routes into the catalogue.</p></figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="container">
+          <h2 class="reveal">Designing around<br />one-off inventory</h2>
+          <div class="case-body reveal">
+            <p>
+              A product photograph has to describe the exact piece for sale.
+              I organised the detail page around gallery images and colour
+              distribution, followed by dimensions, weight, origin and
+              certification information. A turntable view gives customers another
+              way to inspect the stone's changing appearance.
+            </p>
+            <p>
+              I used a consistent information structure across product pages so
+              customers could compare the same attributes on different stones.
+              The gallery preserves the details that make each specimen distinct.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="aapo-specimen-pair container" aria-label="Two views of the same ammolite specimen">
+        <figure class="reveal">
+          <img src="../assets/img/aapoakgy/ammolite-m001-001.jpg" width="2400" height="1600" alt="The actual AAPOAKGY specimen M001-001 photographed against a light background" loading="lazy" decoding="async" />
+          <figcaption>Specimen M001-001. Its shape, colour and markings identify the individual product.</figcaption>
+        </figure>
+        <figure class="reveal">
+          <img src="../assets/img/aapoakgy/ammolite-m001-001-turntable.jpg" width="3840" height="2160" alt="The same AAPOAKGY specimen M001-001 seen at a different turntable angle" loading="lazy" decoding="async" />
+          <figcaption>The same piece at another angle, showing the change in colour.</figcaption>
+        </figure>
+      </div>
+
+      <section class="case-section">
+        <div class="container">
+          <h2 class="reveal">Customer journeys</h2>
+          <div class="case-body reveal">
+            <p>
+              I mapped the functional flows across education, filtered browsing,
+              product details, favourites and direct enquiry. I designed favourites
+              so customers could save a piece and return to it while deciding what
+              to buy.
+            </p>
+            <p>
+              The purchase journey covered the bag, delivery details, payment,
+              confirmation and member order history. I planned credit card,
+              PayPal and AlipayHK options, along with guest continuity and
+              availability states for individual specimens.
+            </p>
+            <ol class="aapo-journey" aria-label="Designed customer journey">
+              <li>Learn about ammolite</li>
+              <li>Browse and filter</li>
+              <li>Inspect a specimen</li>
+              <li>Save, enquire or buy</li>
+              <li>Checkout and order history</li>
+            </ol>
+            <a class="case-visit" href="flows.html?case=aapoakgy">View selected screens <span aria-hidden="true">→</span></a>
           </div>
         </div>
       </section>
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">Forming the brand</h2>
+          <h2 class="reveal">Leading design<br />into development</h2>
           <div class="case-body reveal">
-            <h3>Naming and brand direction</h3>
             <p>
-              I developed the name and brand around discovery, rarity and ammolite's changing appearance. This guided the tone of voice, restrained visuals and balance between scientific detail and premium presentation.
+              I led the design work and coordinated directly with the developer.
+              The product requirements, screen flows and interface designs formed
+              the basis of the handoff, so the implementation followed the same
+              product structure and brand direction.
             </p>
-            <h3>Turn uniqueness into a product model</h3>
-            <p>
-              The catalogue treats each specimen as an individual product with its own imagery, availability and attributes. I set up browsing by colour, product type, application and destiny, with comparable details that keep the natural differences between pieces visible.
+            <a class="case-visit" href="https://aapoakgy.com/" target="_blank" rel="noopener">Visit the live website <span aria-hidden="true">↗</span></a>
+            <p class="case-credit">
+              Website screenshots from aapoakgy.com, captured 8 December 2026.
+              Specimen photographs show actual AAPOAKGY products. The screen
+              library contains selected views; purchase completion and recovery
+              states are not included.
             </p>
-            <h3>Make evaluation possible online</h3>
-            <p>
-              Product detail combines still photography, gallery views and a
-              360-degree turntable with dimensions, weight, origin, colour
-              distribution and certification information. The sequence moves
-              from visual attraction to progressively deeper evidence so a
-              customer can decide how much detail they need.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="case-section">
-        <div class="container">
-          <h2 class="reveal">Designing the commerce system</h2>
-          <div class="case-body reveal">
-            <h3>Connect discovery to decision</h3>
-            <p>
-              I designed the information architecture from education and
-              filtered browsing through product detail, favourites and direct
-              enquiry. The flow preserves the emotional draw of the material
-              while making practical facts easy to locate and compare.
-            </p>
-            <h3>Checkout and order history</h3>
-            <p>
-              I defined the functional journey through bag, delivery,
-              payment, confirmation and order history. The checkout supports
-              credit card, PayPal and AlipayHK, while preserving the identity
-              of the exact one-off specimen the customer selected.
-            </p>
-            <h3>Availability and return visits</h3>
-            <p>
-              I planned availability, favourites, related products, guest continuity and member order history together. Customers could return to a favourite, find related pieces or review an earlier order while considering a purchase.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section
-        class="design-snapshot"
-        aria-labelledby="aapo-snapshot-title"
-        data-surface="dark"
-        style="--snapshot-signal: #38a88c"
-      >
-        <div class="snapshot-inner">
-          <div class="snapshot-head reveal">
-            <h2 id="aapo-snapshot-title">Showing the exact specimen</h2>
-            <p>
-              Each view lets customers inspect the stone and reduces uncertainty before checkout.
-            </p>
-          </div>
-          <div class="snapshot-board reveal">
-            <figure class="snapshot-frame">
-              <div class="snapshot-media">
-                <img
-                  width="2400"
-                  height="1600"
-                  src="../assets/img/aapoakgy/ammolite-m001-001.jpg"
-                  alt="AAPOAKGY ammolite specimen M001-001 photographed as the exact item for sale"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <figcaption data-mark="A">
-                <span><strong>Specimen photography.</strong> The primary photograph records the actual specimen's silhouette, colour, texture and natural variation.</span>
-              </figcaption>
-            </figure>
-            <figure class="snapshot-frame snapshot-frame--detail">
-              <div class="snapshot-media">
-                <img
-                  width="3840"
-                  height="2160"
-                  src="../assets/img/aapoakgy/ammolite-m001-001-turntable.jpg"
-                  alt="Alternate turntable view of the same AAPOAKGY ammolite specimen"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <figcaption data-mark="B">
-                <span><strong>Colour at another angle.</strong> A second angle shows how the colour shifts, so customers can inspect the iridescence.</span>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="case-section case-section--flush">
-        <div class="container">
-          <h2 class="reveal">My contribution</h2>
-          <div class="case-body reveal">
-            <ul>
-              <li>
-                <strong>Brand and product:</strong> I developed the brand name, product formulation, experience strategy and interface together
-              </li>
-              <li>
-                <strong>Product information:</strong> I turned the details of one-off inventory, colour distribution, physical attributes and certification into product information customers could use
-              </li>
-              <li>
-                <strong>Commerce:</strong> the discovery, evaluation, purchase and post-purchase flows all support confidence in the exact specimen selected
-              </li>
-            </ul>
           </div>
         </div>
       </section>

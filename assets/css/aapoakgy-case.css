@@ -1,0 +1,327 @@
+.aapo-case {
+  --aapo-blue: #1b2844;
+  --aapo-line: rgba(11, 14, 15, 0.18);
+}
+
+.aapo-case .case-title {
+  max-width: 14ch;
+}
+
+.aapo-case .case-intro {
+  max-width: 790px;
+  font-size: clamp(1.35rem, 2.4vw, 1.85rem);
+}
+
+.aapo-hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px 40px;
+  margin-top: 24px;
+}
+
+.aapo-hero-links .case-visit,
+.aapo-case .case-body .case-visit {
+  gap: 16px;
+}
+
+.aapo-product-stage,
+.aapo-discovery {
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.aapo-stage-inner {
+  width: min(1280px, 100% - 48px);
+  margin-inline: auto;
+  padding-block: clamp(40px, 6vw, 88px);
+}
+
+.aapo-product-stage {
+  background: var(--aapo-blue);
+}
+
+.aapo-stage-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding-bottom: 24px;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.aapo-stage-label span:first-child {
+  color: var(--paper);
+  font-size: 15px;
+  letter-spacing: 0.14em;
+}
+
+.aapo-live-figure {
+  margin: 0;
+  min-width: 0;
+}
+
+.aapo-live-figure a {
+  display: block;
+}
+
+.aapo-live-figure img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #fff;
+}
+
+.aapo-live-figure figcaption {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.28fr) minmax(0, 0.72fr);
+  gap: 24px;
+  padding-top: 24px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.aapo-live-figure figcaption > span {
+  color: var(--paper);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+.aapo-live-figure figcaption p {
+  max-width: 62ch;
+}
+
+.aapo-responsibility {
+  padding-top: 64px;
+}
+
+.aapo-responsibility .label {
+  color: var(--ink-soft);
+}
+
+.aapo-scope-list {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  padding: 0;
+  margin: 24px 0 0;
+  list-style: none;
+  border-top: 1px solid var(--aapo-line);
+}
+
+.aapo-scope-list li {
+  padding: 24px 24px 0 0;
+}
+
+.aapo-scope-list li + li {
+  border-left: 1px solid var(--aapo-line);
+  padding-left: 24px;
+}
+
+.aapo-scope-list li > span {
+  display: block;
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 22px;
+  margin-bottom: 24px;
+}
+
+.aapo-scope-list h3 {
+  max-width: 15ch;
+  margin-bottom: 12px;
+  font-size: clamp(17px, 1.6vw, 22px);
+  line-height: 1.15;
+}
+
+.aapo-scope-list p {
+  max-width: 26ch;
+  color: var(--ink-soft);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.aapo-section-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 64px;
+  align-items: end;
+  padding-bottom: 32px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.aapo-section-head h2 {
+  font-size: clamp(2rem, 4.1vw, 3.8rem);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+.aapo-section-head > p {
+  max-width: 42ch;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.2rem, 2.1vw, 1.7rem);
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.74);
+}
+
+.aapo-screen-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.aapo-screen-pair .aapo-live-figure:nth-child(2) {
+  margin-top: 96px;
+}
+
+.aapo-screen-pair .aapo-live-figure figcaption {
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.aapo-specimen-pair {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.aapo-specimen-pair figure {
+  margin: 0;
+}
+
+.aapo-specimen-pair img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: contain;
+  background: #f4f4f3;
+}
+
+.aapo-specimen-pair figure:nth-child(2) {
+  padding-top: 56px;
+}
+
+.aapo-specimen-pair figcaption {
+  max-width: 54ch;
+  padding-top: 16px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.aapo-journey {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: aapo-step;
+  border-top: 1px solid var(--aapo-line);
+}
+
+.aapo-journey li {
+  display: flex;
+  gap: 24px;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--aapo-line);
+  counter-increment: aapo-step;
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.aapo-journey li::before {
+  content: "0" counter(aapo-step);
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .aapo-scope-list {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 28px;
+  }
+
+  .aapo-scope-list li:nth-child(3) {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .aapo-section-head {
+    gap: 32px;
+  }
+
+  .aapo-screen-pair,
+  .aapo-specimen-pair {
+    gap: 24px;
+  }
+
+  .aapo-screen-pair .aapo-live-figure:nth-child(2) {
+    margin-top: 64px;
+  }
+}
+
+@media (max-width: 600px) {
+  .aapo-stage-inner {
+    width: calc(100% - 32px);
+  }
+
+  .aapo-case .case-title {
+    font-size: clamp(2.6rem, 11.5vw, 4.2rem);
+  }
+
+  .aapo-stage-label {
+    font-size: 9px;
+    letter-spacing: 0.1em;
+    padding-bottom: 20px;
+  }
+
+  .aapo-live-figure figcaption,
+  .aapo-section-head,
+  .aapo-screen-pair,
+  .aapo-specimen-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .aapo-live-figure figcaption {
+    gap: 12px;
+    padding-top: 20px;
+  }
+
+  .aapo-scope-list li,
+  .aapo-scope-list li + li {
+    padding-top: 20px;
+    padding-right: 16px;
+  }
+
+  .aapo-scope-list li > span {
+    margin-bottom: 16px;
+  }
+
+  .aapo-section-head {
+    gap: 24px;
+    margin-bottom: 28px;
+    padding-bottom: 28px;
+  }
+
+  .aapo-screen-pair {
+    gap: 40px;
+  }
+
+  .aapo-screen-pair .aapo-live-figure:nth-child(2) {
+    margin-top: 0;
+  }
+
+  .aapo-specimen-pair figure:nth-child(2) {
+    padding-top: 8px;
+  }
+}

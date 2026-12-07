@@ -1,0 +1,80 @@
+.bbm-case { --bbm-signal: #c74e3d; }
+.bbm-hero { padding: calc(76px + clamp(46px,7vw,96px)) 0 0; }
+.bbm-hero .case-kicker { margin-bottom: 28px; }
+.bbm-hero-grid { display: grid; grid-template-columns: minmax(0,.92fr) minmax(0,1.1fr); align-items: center; gap: clamp(32px,5vw,80px); }
+.bbm-lede h1 { font-size: clamp(2.8rem,5.6vw,5.5rem); font-weight: 500; line-height: .98; letter-spacing: -.045em; text-transform: uppercase; max-width: 11ch; margin: 0 0 28px; }
+.bbm-lede .case-intro { font-size: clamp(1.1rem,1.7vw,1.35rem); max-width: 36ch; }
+.bbm-actions { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: center; margin-top: 28px; }
+.bbm-actions a { font-size: 11px; letter-spacing: .09em; }
+.bbm-actions a span { margin-left: 9px; }
+.bbm-text-link { border-bottom: 1px solid #a9aaa7; padding: 12px 0; }
+.bbm-hero-screen { margin: 0; }
+.bbm-screen-label { display: flex; justify-content: space-between; gap: 12px; align-items: center; padding: 12px 15px; background: #242421; color: #eeeae3; font-size: 10px; line-height: 1.4; letter-spacing: .08em; text-transform: uppercase; }
+.bbm-screen-label span:first-child { color: #fff; }
+.bbm-hero-screen img, .bbm-screen-pair img { width: 100%; height: auto; display: block; background: #181818; border: 1px solid #30312e; }
+.bbm-hero-screen figcaption { font-size: 12px; line-height: 1.55; color: var(--ink-soft); margin-top: 13px; max-width: 39ch; }
+.bbm-project-meta { display: grid; grid-template-columns: 1.1fr 1.5fr 1fr 1fr; gap: 28px; border-top: 1px solid #c9cac5; margin-top: clamp(44px,6vw,80px); padding: 25px 0 30px; }
+.bbm-project-meta dt, .bbm-eyebrow { font-size: 10px; letter-spacing: .15em; text-transform: uppercase; color: var(--ink-soft); margin-bottom: 10px; }
+.bbm-project-meta dd { margin: 0; font-size: 13px; line-height: 1.55; }
+.bbm-section { padding: clamp(62px,8vw,112px) 0; }
+.bbm-context { background: #f0f0eb; border-top: 1px solid #d6d7d0; }
+.bbm-editorial-grid { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(32px,8vw,140px); }
+.bbm-section h2 { font-size: clamp(2.1rem,4vw,3.65rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.05; }
+.bbm-section h2 em { font-family: var(--font-serif); font-weight: 400; }
+.bbm-body { font-size: 16px; line-height: 1.75; color: var(--ink-soft); }
+.bbm-body > p + p { margin-top: 20px; }
+.bbm-journey { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(25px,4vw,64px); margin-top: 55px; }
+.bbm-journey li { border-top: 1px solid #bfc0b9; padding-top: 18px; }
+.bbm-step { font-family: var(--font-serif); font-style: italic; font-size: 24px; color: var(--bbm-signal); display: block; margin-bottom: 20px; }
+.bbm-journey h3 { font-size: 16px; font-weight: 500; margin-bottom: 12px; }
+.bbm-journey p { font-size: 14px; line-height: 1.65; color: var(--ink-soft); max-width: 29ch; }
+.bbm-observed { background: #111311; color: #f4f1eb; }
+.bbm-observed .bbm-eyebrow, .bbm-observed .bbm-section-head > p:last-child { color: #afb2aa; }
+.bbm-section-head { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 60px; align-items: end; margin-bottom: 36px; }
+.bbm-section-head .bbm-eyebrow { grid-column: 1 / -1; margin-bottom: 3px; }
+.bbm-section-head > p:last-child { max-width: 43ch; color: var(--ink-soft); font-size: 15px; line-height: 1.7; }
+.bbm-screen-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.bbm-screen-pair figure { margin: 0; min-width: 0; }
+.bbm-screen-pair figcaption { font-size: 13px; line-height: 1.6; margin-top: 17px; color: inherit; max-width: 55ch; }
+.bbm-observed .bbm-screen-pair figcaption { color: #c3c6bd; }
+.bbm-inputs .bbm-screen-pair figcaption { display: flex; gap: 17px; }
+.bbm-caption-index { font-family: var(--font-serif); font-style: italic; font-size: 26px; color: var(--bbm-signal); line-height: 1; }
+.bbm-screen-pair figcaption h3 { font-weight: 500; font-size: 15px; margin-bottom: 6px; }
+.bbm-screen-pair figcaption p { color: var(--ink-soft); }
+.bbm-evidence-note { border-top: 1px solid #d1d2ca; margin-top: 34px; padding-top: 16px; color: var(--ink-soft); font-size: 12px; line-height: 1.6; }
+.bbm-delivery { background: #f0f0eb; }
+.bbm-responsibilities { list-style: none; padding: 0; margin: 32px 0; counter-reset: delivery; }
+.bbm-responsibilities li { border-top: 1px solid #c5c6bf; padding: 20px 0 20px 42px; position: relative; counter-increment: delivery; }
+.bbm-responsibilities li::before { content: '0' counter(delivery); position: absolute; left: 0; top: 19px; font-family: var(--font-serif); font-style: italic; color: var(--bbm-signal); font-size: 21px; }
+.bbm-responsibilities h3 { color: var(--ink); font-size: 16px; font-weight: 500; margin-bottom: 6px; }
+.bbm-responsibilities p { font-size: 14px; line-height: 1.65; }
+.bbm-wider-scope { font-size: 14px; padding-top: 8px; }
+.bbm-source { background: var(--bbm-signal); color: #fff; padding: 34px 0; }
+.bbm-source .container { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
+.bbm-source p { font-family: var(--font-serif); font-style: italic; font-size: 24px; }
+.bbm-source a { font-size: 12px; letter-spacing: .08em; border-bottom: 1px solid #ffffffa0; padding-bottom: 6px; }
+.bbm-case a:focus-visible { outline: 2px solid var(--bbm-signal); outline-offset: 5px; }
+.bbm-source a:focus-visible { outline-color: white; }
+@media (max-width: 1000px) {
+ .bbm-hero-grid { grid-template-columns: 1fr; gap: 36px; }
+ .bbm-lede h1 { max-width: 15ch; font-size: clamp(2.8rem,8vw,5.1rem); }
+ .bbm-lede .case-intro { max-width: 60ch; }
+ .bbm-hero-screen { max-width: 900px; }
+ .bbm-project-meta { grid-template-columns: 1fr 1fr; }
+ .bbm-editorial-grid { grid-template-columns: 1fr; gap: 28px; }
+ .bbm-section-head { gap: 14px 30px; }
+}
+@media (max-width: 640px) {
+ .bbm-hero { padding-top: 116px; }
+ .bbm-hero .case-kicker { font-size: 17px; line-height: 1.5; }
+ .bbm-lede h1 { max-width: 12ch; font-size: clamp(2.5rem,11vw,4rem); }
+ .bbm-project-meta { gap: 22px 18px; margin-top: 36px; }
+ .bbm-project-meta dd { font-size: 12px; }
+ .bbm-journey { grid-template-columns: 1fr; gap: 25px; margin-top: 35px; }
+ .bbm-step { margin-bottom: 10px; }
+ .bbm-journey p { max-width: none; }
+ .bbm-section-head, .bbm-screen-pair { grid-template-columns: 1fr; }
+ .bbm-screen-pair { gap: 32px; }
+ .bbm-screen-pair figcaption { max-width: none; }
+ .bbm-source .container { flex-direction: column; align-items: flex-start; }
+}
