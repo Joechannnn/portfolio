@@ -2,13 +2,22 @@
 <html lang="en">
   <head>
     <script>document.documentElement.classList.add(/(?:^|;\s*)joe_portfolio_access=1(?:;|$)/.test(document.cookie) ? "access-granted" : "access-pending");</script>
-    <script>(function () { var seen = false; try { seen = sessionStorage.getItem("portfolio-entrance") === "seen"; } catch (e) {} if ((!seen || new URLSearchParams(location.search).get("entrance") === "full") && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("entry-standby"); })();</script>
+    <script>
+      (function () {
+        var seen = false;
+        try { seen = sessionStorage.getItem("portfolio-entrance") === "seen"; } catch (e) {}
+        var fullEntrance = new URLSearchParams(location.search).get("entrance") === "full";
+        if ((fullEntrance || (!seen && !location.hash)) && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+          document.documentElement.classList.add("entry-standby");
+        }
+      })();
+    </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Joe's Portfolio | Joe Chan, Product Designer &amp; PM</title>
+    <title>Joe Chan · UX/UI Designer</title>
     <meta
       name="description"
-      content="Joe Chan is a Hong Kong-based Product Designer and Product Manager. He designs apps and websites around business and brand requirements, from early ideas through launch and everyday use."
+      content="Joe Chan is a UX/UI Designer in Hong Kong. See selected work on customer-facing apps, websites and the tools teams use to run them."
     />
     <link rel="icon" href="assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -25,7 +34,7 @@
         rel="stylesheet"
       />
     </noscript>
-    <link rel="stylesheet" href="assets/css/style.css?v=20261115" />
+    <link rel="stylesheet" href="assets/css/style.css?v=20261208" />
     <link rel="stylesheet" href="assets/css/access.css" />
     <link rel="stylesheet" href="assets/css/entry.css" />
     <link rel="stylesheet" href="assets/css/project-lock.css" />
@@ -36,7 +45,7 @@
     <header class="site-nav">
       <div class="container nav-inner">
         <div class="nav-left">
-          <a href="#work">work</a>
+          <a href="#featured">work</a>
           <a href="#about">about</a>
         </div>
         <a class="nav-hello" href="index.html" aria-label="Joe's Portfolio: Home">
@@ -54,25 +63,24 @@
 
     <main>
       <!-- ============ Hero: the crate ============ -->
-<section class="crate-scene" id="crate-hero" data-surface="dark">
+<section class="crate-scene is-intro" id="crate-hero" data-surface="dark">
       <section class="stage" aria-live="polite">
         <div class="stage-intro" id="intro">
-          <span class="hero-welcome label">Welcome to the</span>
           <h1 class="intro-title">
-            <span class="line">Collection <em>of</em></span>
-            <span class="line"><em>my</em> Recent</span>
-            <span class="line">Work</span>
+            <span class="line">Joe Chan</span>
+            <span class="line intro-title-role">UX/UI <em>Designer</em></span>
           </h1>
-          <span class="hero-aka label">AKA Portfolio</span>
-          <p class="intro-role">I'm Joe, a Hong Kong-based<br>Product Designer &amp; Product Manager.</p>
           <p class="intro-lede">
-            I design apps and websites around business and brand needs,<br class="intro-break">
-            and work with teams from the first idea to launch and everyday use.
+            I design apps and websites for customers, plus the tools staff use to run the service.
+            I'm based in Hong Kong.
           </p>
-          <p class="intro-cue label">Flip the crate &larr; &rarr;</p>
+          <div class="intro-actions">
+            <a class="portfolio-link portfolio-link--primary" href="#featured">View selected work <span aria-hidden="true">↓</span></a>
+            <a class="portfolio-link portfolio-link--quiet" href="projects/ui-showcase.html">View UI work <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
 
-        <div class="stage-case" id="case">
+        <div class="stage-case" id="case" inert aria-hidden="true">
           <div class="stage-meta">
             <span class="stage-index" id="index"></span>
             <h2 class="stage-title" id="title"></h2>
@@ -133,33 +141,53 @@
       </div>
     </section>
 
-      <!-- ============ Focus / stats ============ -->
-      <section class="focus" data-surface="light">
+      <section class="featured" id="featured" aria-labelledby="featured-title" data-surface="light" tabindex="-1">
         <div class="container">
-          <h2 class="focus-statement reveal">
-            I design for members and customers, <em>and for the teams</em>
-            who <em>run the service.</em>
-          </h2>
-          <div class="focus-stats">
-            <div class="reveal">
-              <div class="stat-value" data-count="6">
-                <span class="num">6</span><span class="unit">+</span>
-              </div>
-              <p class="stat-label">years of experience</p>
-            </div>
-            <div class="reveal">
-              <div class="stat-value" data-count="10">
-                <span class="num">10</span><span class="unit">+</span>
-              </div>
-              <p class="stat-label">projects delivered</p>
-            </div>
-            <div class="reveal">
-              <div class="stat-value" data-count="95">
-                <span class="num">95</span><span class="unit">%</span>
-              </div>
-              <p class="stat-label">usability-test satisfaction</p>
-            </div>
+          <div class="featured-head">
+            <h2 id="featured-title">Selected work</h2>
+            <a class="portfolio-link portfolio-link--quiet" href="#work">All projects <span aria-hidden="true">↓</span></a>
           </div>
+          <ul class="featured-list">
+            <li>
+              <a class="featured-card" href="projects/vfit24.html" aria-labelledby="featured-vfit-client featured-vfit24" aria-describedby="featured-vfit-summary">
+                <div class="featured-image featured-image--gym">
+                  <img src="assets/img/vfit24/flows/checkout.webp" alt="V-FIT24 checkout with session duration and final charge" width="774" height="1600" loading="lazy" decoding="async" />
+                </div>
+                <div class="featured-copy">
+                  <span class="featured-client" id="featured-vfit-client">V-FIT24</span>
+                  <h3 id="featured-vfit24">Pay by the minute</h3>
+                  <p id="featured-vfit-summary">I designed gym access and checkout for members, plus recovery tools for staff.</p>
+                </div>
+                <span class="featured-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a class="featured-card" href="projects/divit-miles.html" aria-labelledby="featured-divit-client featured-divit" aria-describedby="featured-divit-summary">
+                <div class="featured-image featured-image--miles">
+                  <img src="assets/img/divit-thumbnails.png" alt="divit mobile home showing the member's total miles balance" width="1200" height="800" loading="lazy" decoding="async" />
+                </div>
+                <div class="featured-copy">
+                  <span class="featured-client" id="featured-divit-client">divit</span>
+                  <h3 id="featured-divit">Asia Miles conversion</h3>
+                  <p id="featured-divit-summary">I designed account linking and conversion, then tested how members read the two balances.</p>
+                </div>
+                <span class="featured-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a class="featured-card" href="projects/inventory.html" aria-labelledby="featured-inventory" aria-describedby="featured-inventory-summary">
+                <div class="featured-image">
+                  <img src="assets/img/inventory/overview.webp" alt="Inventory overview with stock levels and product groups" width="2160" height="1875" loading="lazy" decoding="async" />
+                </div>
+                <div class="featured-copy">
+                  <span class="featured-client"><span lang="zh-HK">好大個網</span> Operations</span>
+                  <h3 id="featured-inventory">Inventory in View</h3>
+                  <p id="featured-inventory-summary">I designed and built the front end for stock checks, SKU search and replenishment.</p>
+                </div>
+                <span class="featured-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -173,10 +201,10 @@
            data-accent the project colour behind transparent sleeve/thumb art
            data-a/-b   the two authored title lines the crate stacks
       ============================================================ -->
-      <section class="work" id="work" data-surface="dark">
+      <section class="work" id="work" data-surface="dark" tabindex="-1">
         <div class="container">
           <div class="work-head reveal">
-            <h2 class="label">Selected work</h2>
+            <h2 class="label">All projects</h2>
             <span class="work-count" id="work-count"></span>
           </div>
 
@@ -392,17 +420,20 @@
             About · 陳韋男
           </h2>
           <div class="about-grid">
-            <p class="about-text reveal">
-              As UX Designer at Kolorbox Ltd, I lead UX/UI across its subsidiary
-              BigBigAir's websites, digital services and internal business tools,
-              including edmondpoon.com, a platform with 200K+ members. My scope covers
-              <strong>product design, UX/UI and project management.</strong>
-              I design CRM and inventory workflows, run audience campaigns and
-              prototype AI-assisted tools for the content team. On 好大個玄機,
-              I manage a portfolio of practitioner service projects: gathering
-              requirements, designing flows and screens, and coordinating
-              stakeholders and developers through handoff, launch QA and delivery.
-            </p>
+            <div class="about-text reveal">
+              <p>
+                I'm a UX Designer at Kolorbox Ltd, where I lead UX/UI for its
+                subsidiary BigBigAir, including edmondpoon.com and its 200K+
+                members. I design the websites customers use and internal tools
+                for campaign and inventory teams. I also run CRM campaigns and
+                prototype AI-assisted research tools for the content team.
+              </p>
+              <p>
+                For <span lang="zh-HK">好大個玄機</span>, I work directly with practitioners
+                to turn their service requirements into flows and screens. I
+                coordinate with developers through handoff, launch checks and release.
+              </p>
+            </div>
             <ul class="skills-list reveal" aria-label="Skills">
               <li>PMP certified · 2025</li>
               <li>Product Designer</li>
@@ -471,7 +502,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
-    <script src="assets/js/main.js"></script>
-    <script src="assets/js/entry.js"></script>
+    <script src="assets/js/main.js?v=20261208"></script>
+    <script src="assets/js/entry.js?v=20261208"></script>
   </body>
 </html>

@@ -1339,23 +1339,73 @@
   },
   "divit-miles": {
     "title": "divit Miles",
-    "kicker": "Miles Conversion · Available screens",
-    "intro": "The available screens show the member’s balance and how that page adapts to different devices. Conversion, review and completion screens are not included.",
+    "kicker": "Asia Miles conversion",
+    "intro": "I designed linking and conversion inside divit so members can check where their miles go, how many move and what stays in divit.",
     "back": "divit-miles.html",
     "accent": "#f5be22",
-    "coverage": "1 entry state + responsive proof",
+    "coverage": "4 conversion wireframes and 2 finished entry views",
     "groups": [
       {
+        "id": "conversion",
+        "title": "From linking to receipt",
+        "shortTitle": "Conversion wireframes",
+        "kind": "flow",
+        "actor": "Member",
+        "note": "These original wireframes follow the four points where the member chooses or checks what will happen to their miles.",
+        "items": [
+          {
+            "id": "programme-selected",
+            "src": "../assets/img/divit/miles/programme-selected.webp",
+            "label": "Choose Asia Miles",
+            "note": "A selected row and a check mark show which programme the member is about to link.",
+            "alt": "Wireframe with Asia Miles selected and the Continue button enabled",
+            "format": "portrait",
+            "width": 750,
+            "height": 1624
+          },
+          {
+            "id": "enter-amount",
+            "src": "../assets/img/divit/miles/enter-amount.webp",
+            "label": "Enter one amount",
+            "note": "The member enters divit miles and sees the receiving amount beside the linked Asia Miles programme.",
+            "alt": "Single amount input above the linked Asia Miles destination and receiving amount",
+            "format": "portrait",
+            "width": 750,
+            "height": 1624
+          },
+          {
+            "id": "review",
+            "src": "../assets/img/divit/miles/review-transfer.webp",
+            "label": "Check before confirming",
+            "note": "The review names the source, destination and amount. The member can cancel if anything looks wrong.",
+            "alt": "Review wireframe naming divit and Asia Miles above the conversion amount, with account references obscured",
+            "format": "portrait",
+            "width": 750,
+            "height": 1624
+          },
+          {
+            "id": "conversion-receipt",
+            "src": "../assets/img/divit/miles/conversion-receipt.webp",
+            "label": "Check what moved",
+            "note": "The receipt confirms the transfer and shows the balance left in divit.",
+            "alt": "Receipt wireframe with the converted amount, date and remaining divit balance",
+            "format": "portrait",
+            "width": 750,
+            "height": 1624
+          }
+        ]
+      },
+      {
         "title": "Miles dashboard entry",
-        "note": "Two views of the same state, kept together to show how it responds across breakpoints.",
+        "note": "The finished member home puts the miles balance near the top and keeps rewards actions close by.",
         "items": [
           {
             "src": "../assets/img/divit-thumbnails.png",
             "label": "Member balance",
-            "alt": "divit mobile member home and miles balance",
+            "alt": "divit mobile member home with the total miles balance above reward offers",
             "format": "evidence",
             "id": "screen-1",
-            "note": "Read the member balance entry state. Conversion completion is not available.",
+            "note": "The balance sits above the offers on the mobile home screen.",
             "width": 1200,
             "height": 800
           },
@@ -1365,7 +1415,7 @@
             "alt": "divit miles experience shown across phone, tablet and desktop",
             "format": "wide",
             "id": "screen-2",
-            "note": "Compare the same entry concept across device sizes.",
+            "note": "See where the balance and rewards actions sit on desktop, tablet and phone.",
             "width": 2400,
             "height": 1350
           }
@@ -1374,8 +1424,8 @@
         "kind": "overview"
       }
     ],
-    "layout": "Overview · incomplete journey evidence",
-    "evidence": "These are selected screens. Completion and recovery states are not included, so they do not show complete journeys."
+    "layout": "Prototype sequence and finished entry views",
+    "evidence": "The wireframes use sample values and hide account details. The finished views show the member home across devices."
   },
   "divit-website": {
     "title": "divit Website",
