@@ -169,130 +169,303 @@
   "scene": {
     "title": "SCENE × Horror Online",
     "kicker": "Crossover launch · UX/UI, delivery and marketing",
-    "intro": "As UX Designer at Kolorbox Ltd, I designed the full user journey, UX flows and website UI for the SCENE × Horror Online crossover. I coordinated implementation and managed the marketing campaign, including promotion for Edmond's one-day store manager event (Edmond 一日店長). These artifacts show the released merchandise and artwork applications.",
+    "intro": "As UX Designer at Kolorbox Ltd, I designed the campaign site and the purchase flow, coordinated implementation and managed promotion, including Edmond’s one-day store manager event (Edmond 一日店長). The live screens trace how a visitor discovers the collection, configures a T-shirt and opens checkout.",
     "back": "scene.html",
     "accent": "#c43a32",
-    "coverage": "3 released artifacts",
+    "coverage": "10 live desktop screenshots",
     "groups": [
       {
-        "title": "Crossover product system",
-        "note": "The released collection, then the front and back applications of the artwork.",
+        "id": "campaign",
+        "title": "Discover the collection",
+        "shortTitle": "Campaign and styles",
+        "kind": "flow",
+        "actor": "Shopper",
+        "note": "The campaign introduces the two brands and gives each T-shirt a direct route into its own options.",
         "items": [
           {
-            "src": "../assets/img/scene/crossover-product-overview.jpg",
-            "label": "Collection overview",
-            "alt": "Released SCENE and Horror Online crossover products shown together",
+            "id": "campaign-landing",
+            "src": "../assets/img/scene/flows/campaign-landing.jpg",
+            "label": "Enter the campaign",
+            "alt": "Live SCENE × Horror Online hero showing the phoenix animation, the scroll prompt and the shop action",
             "format": "wide",
-            "id": "screen-1",
-            "note": "See the released crossover collection together.",
-            "width": 960,
-            "height": 540
+            "note": "One frame from the animated entrance. The header gives visitors a way to jump straight to shopping.",
+            "width": 1280,
+            "height": 720
           },
           {
-            "src": "../assets/img/scene/crossover-tee-front.jpg",
-            "label": "Front application",
-            "alt": "Front of the SCENE and Horror Online crossover T-shirt",
-            "format": "portrait",
-            "id": "screen-2",
-            "note": "Inspect the restrained front application of the artwork.",
-            "width": 1175,
-            "height": 1399
+            "id": "campaign-story",
+            "src": "../assets/img/scene/flows/campaign-story.jpg",
+            "label": "Read the anniversary story",
+            "alt": "Live campaign story with the Chinese anniversary headline and the co-branded garment label",
+            "format": "wide",
+            "note": "The scroll prompt leads to the anniversary story and the label that carries both identities.",
+            "width": 1280,
+            "height": 720
           },
           {
-            "src": "../assets/img/scene/crossover-phoenix-back.jpg",
-            "label": "Back application",
-            "alt": "Phoenix artwork applied to the back of the crossover T-shirt",
-            "format": "portrait",
-            "id": "screen-3",
-            "note": "Inspect the expressive back artwork on the finished garment.",
-            "width": 1175,
-            "height": 1399
+            "id": "compare-designs",
+            "src": "../assets/img/scene/flows/compare-designs.jpg",
+            "label": "Compare the two styles",
+            "alt": "Two SCENE T-shirt cards with style names, print descriptions, starting prices and separate customization actions",
+            "format": "wide",
+            "note": "Each card names the print treatment, shows the starting price and opens that shirt’s selector.",
+            "width": 1280,
+            "height": 720
           }
         ],
-        "id": "evidence-1",
-        "kind": "artifacts"
+        "resume": {
+          "target": "configure",
+          "label": "Continue to the shirt selector"
+        }
+      },
+      {
+        "id": "configure",
+        "title": "Preview the print and choose a size",
+        "shortTitle": "Configure a T-shirt",
+        "kind": "flow",
+        "actor": "Shopper",
+        "note": "The garment preview stays next to the size and quantity controls. A size is required before the shirt can be added.",
+        "items": [
+          {
+            "id": "configure-front",
+            "src": "../assets/img/scene/flows/configure-front.jpg",
+            "label": "Inspect the chest print",
+            "alt": "Style 01 front view alongside the chest print, size and quantity controls",
+            "format": "wide",
+            "note": "The front preview puts the chest mark next to the controls for fit and quantity.",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "id": "size-guide",
+            "src": "../assets/img/scene/flows/size-guide.jpg",
+            "label": "Open the size guide",
+            "alt": "Expanded size chart with F to XXL rows and garment measurements in centimetres",
+            "format": "wide",
+            "note": "The chart opens beneath the size selector so shoppers can compare measurements in place.",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "id": "configure-back",
+            "src": "../assets/img/scene/flows/configure-back.jpg",
+            "label": "Confirm the size and reverse print",
+            "alt": "Back preview of Style 01 beside the M-size configuration, HK$550 total and enabled Add to cart button",
+            "format": "wide",
+            "note": "After size M is chosen, the summary shows the selected size, one shirt and the total. The back preview lets shoppers check the larger print.",
+            "width": 1280,
+            "height": 720,
+            "routes": [
+              {
+                "target": "checkout:cart-summary",
+                "label": "Continue with the T-shirt"
+              }
+            ]
+          },
+          {
+            "id": "optional-bundle",
+            "src": "../assets/img/scene/flows/optional-bundle.jpg",
+            "label": "Preview the optional bundle",
+            "alt": "Bundle switch selected beside the reverse preview, with the total refreshed to HK$818",
+            "format": "wide",
+            "note": "The laundry powder and four-leaf water bundle adds HK$268 and refreshes the total on the same screen.",
+            "width": 1280,
+            "height": 720,
+            "state": "Optional add-on"
+          }
+        ]
+      },
+      {
+        "id": "checkout",
+        "title": "Review the basket and delivery",
+        "shortTitle": "Cart and checkout",
+        "kind": "flow",
+        "actor": "Shopper",
+        "note": "This checkout example follows the size M shirt on its own.",
+        "from": {
+          "target": "configure:configure-back",
+          "label": "From the selected shirt"
+        },
+        "items": [
+          {
+            "id": "cart-summary",
+            "src": "../assets/img/scene/flows/cart-summary.webp",
+            "label": "Add the selected shirt",
+            "alt": "SCENE shirt with size M selected and a fixed cart bar showing one item and HK$550",
+            "format": "wide",
+            "note": "The fixed bar shows the item count, subtotal and checkout action without losing the product context.",
+            "width": 2160,
+            "height": 1053
+          },
+          {
+            "id": "checkout-basket",
+            "src": "../assets/img/scene/flows/checkout-basket.webp",
+            "label": "Review the checkout form",
+            "alt": "Basket with the selected size M shirt, blank contact fields, SFHK locker instructions and guest or account purchase options",
+            "format": "wide",
+            "note": "The basket carries the shirt and size into the delivery form. The shopper can continue as a guest or with an account.",
+            "width": 1500,
+            "height": 1342
+          },
+          {
+            "id": "checkout-delivery-options",
+            "src": "../assets/img/scene/flows/checkout-delivery-options.webp",
+            "label": "Compare delivery methods",
+            "alt": "Expanded shipping selector for the same SCENE T-shirt basket",
+            "format": "wide",
+            "note": "The selector lists locker pickup, address delivery, store pickup and international shipping.",
+            "width": 1500,
+            "height": 1342
+          }
+        ]
       }
     ],
-    "layout": "Selected artifacts",
-    "evidence": "The collection and garment photographs show the released products. Website flows, purchase completion and event campaign materials are not shown here. The phoenix illustration was created by the collaborating artist; my work covered its application and the wider design and delivery."
+    "layout": "Desktop capture",
+    "evidence": "Live screenshots from the SCENE × Horror Online collection on 8 December 2026. The guest checkout shows blank recipient fields and ends at delivery options. The phoenix illustration is by the collaborating artist."
   },
   "aapoakgy": {
     "title": "AAPOAKGY",
     "kicker": "Concept to launch · Brand and product design",
-    "intro": "I led AAPOAKGY from brand and product definition through UX/UI design and developer coordination. These live website screens show the brand entry, catalogue and specimen detail. The photographs show one individual specimen; purchase completion and recovery states are not included.",
+    "intro": "I led AAPOAKGY from brand and product definition through UX/UI design and developer coordination. The live screens follow one red ammolite specimen from the catalogue to the shopping bag and checkout.",
     "back": "aapoakgy.html",
     "accent": "#38a88c",
-    "coverage": "3 live screens + 2 specimen views",
+    "coverage": "8 live desktop screenshots",
     "groups": [
       {
-        "title": "Discover and browse",
-        "note": "The landing page introduces the brand before customers browse by colour.",
+        "id": "browse",
+        "title": "Find a specimen by colour",
+        "shortTitle": "Browse by colour",
+        "kind": "flow",
+        "actor": "Shopper",
+        "note": "The homepage leads into the catalogue. This route starts with colour, then narrows the collection to red specimens.",
         "items": [
           {
-            "src": "../assets/img/aapoakgy/screens/live-home-2026.jpg",
-            "label": "Brand entry",
-            "alt": "Live AAPOAKGY homepage with a blue brand palette and animated line motif",
-            "format": "web",
-            "id": "screen-1",
-            "note": "Read the introduction to ammolite and enter the collection.",
+            "id": "home",
+            "src": "../assets/img/aapoakgy/flows/home.jpg",
+            "label": "Enter the website",
+            "alt": "Live AAPOAKGY homepage with its blue introduction and Browse Ammolite navigation",
+            "format": "wide",
+            "surface": "light",
+            "note": "The homepage introduces the brand and gives visitors a clear entry into the ammolite catalogue.",
             "width": 1280,
             "height": 720
           },
           {
-            "src": "../assets/img/aapoakgy/screens/live-discovery-2026.jpg",
-            "label": "Browse by colour",
-            "alt": "Live AAPOAKGY discovery page with the collection organised by colour",
-            "format": "web",
-            "id": "screen-2",
-            "note": "Browse the collection by colour.",
+            "id": "discover-colour",
+            "src": "../assets/img/aapoakgy/flows/discover-colour.jpg",
+            "label": "Choose a colour",
+            "alt": "Find Your Ammolite page with colour options from red through purple",
+            "format": "wide",
+            "surface": "light",
+            "note": "The discovery page offers separate routes by colour, product type and application. Red is the route followed here.",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "id": "red-results",
+            "src": "../assets/img/aapoakgy/flows/red-results.jpg",
+            "label": "Compare the red specimens",
+            "alt": "Red ammolite results with specimen identifiers, individual photos, prices and a sort control",
+            "format": "wide",
+            "surface": "light",
+            "note": "The result cards identify each specimen and show its own photograph and price. Selecting M001-042 opens the exact item.",
             "width": 1280,
             "height": 720
           }
         ],
-        "id": "evidence-1",
-        "kind": "artifacts"
+        "resume": {
+          "target": "specimen:specimen-detail",
+          "label": "Open the selected specimen"
+        }
       },
       {
-        "title": "Inspect individual specimens",
-        "note": "The live detail page shows M001-002. The two photographs show M001-001 from different angles.",
+        "id": "specimen",
+        "title": "Inspect the individual stone",
+        "shortTitle": "Specimen detail",
+        "kind": "flow",
+        "actor": "Shopper",
+        "note": "The detail page keeps the photograph, price and colour distribution together for M001-042.",
         "items": [
           {
-            "src": "../assets/img/aapoakgy/screens/live-product-2026.jpg",
-            "label": "Live specimen detail",
-            "alt": "Live AAPOAKGY M001-002 product page with a photograph, price and colour breakdown",
-            "format": "web",
-            "id": "live-product",
-            "note": "Inspect M001-002’s photograph, price and colour breakdown. No purchase completion is shown.",
+            "id": "specimen-detail",
+            "src": "../assets/img/aapoakgy/flows/specimen-detail.jpg",
+            "label": "Read the colour breakdown",
+            "alt": "Product page for M001-042 with its photograph, price and a colour-distribution chart",
+            "format": "wide",
+            "surface": "light",
+            "note": "The chart shows the proportions of the colours next to the photograph and specimen ID.",
+            "width": 1280,
+            "height": 720,
+            "routes": [
+              {
+                "target": "checkout:shopping-bag",
+                "label": "Follow this specimen into the shopping bag"
+              }
+            ]
+          },
+          {
+            "id": "specimen-photo-viewer",
+            "src": "../assets/img/aapoakgy/flows/specimen-photo-viewer.jpg",
+            "label": "Open another photo at full size",
+            "alt": "Photo viewer with an alternate angle of specimen M001-042 and previous, next, zoom and close controls",
+            "format": "wide",
+            "surface": "light",
+            "note": "The photo viewer lets shoppers move through images of the same specimen without leaving its product page.",
+            "width": 1280,
+            "height": 720
+          }
+        ]
+      },
+      {
+        "id": "checkout",
+        "title": "Review the bag and delivery",
+        "shortTitle": "Bag and checkout",
+        "kind": "flow",
+        "actor": "Shopper",
+        "note": "The same specimen ID, photo and price carry through from the product page to the order summary.",
+        "from": {
+          "target": "specimen:specimen-detail",
+          "label": "From the specimen page"
+        },
+        "items": [
+          {
+            "id": "shopping-bag",
+            "src": "../assets/img/aapoakgy/flows/shopping-bag.jpg",
+            "label": "Review the shopping bag",
+            "alt": "AAPOAKGY shopping bag with specimen M001-042, its photo and price, and a checkout button",
+            "format": "wide",
+            "surface": "light",
+            "note": "The bag keeps the exact stone visible with its price and the order total.",
             "width": 1280,
             "height": 720
           },
           {
-            "src": "../assets/img/aapoakgy/ammolite-m001-001.jpg",
-            "label": "Primary specimen view",
-            "alt": "Exact AAPOAKGY ammolite specimen photographed for evaluation",
+            "id": "checkout-form",
+            "src": "../assets/img/aapoakgy/flows/checkout-form.jpg",
+            "label": "Open checkout",
+            "alt": "Checkout with blank recipient, phone and email inputs, the SFHK locker notice, a payment selector and M001-042 in the order summary",
             "format": "wide",
-            "id": "screen-1",
-            "note": "Inspect the exact specimen before considering a purchase.",
-            "width": 2400,
-            "height": 1600
+            "surface": "light",
+            "note": "Delivery and payment fields sit alongside the order summary. Selecting an SF locker shows the app notification and freight terms.",
+            "width": 1280,
+            "height": 720
           },
           {
-            "src": "../assets/img/aapoakgy/ammolite-m001-001-turntable.jpg",
-            "label": "Alternate angle",
-            "alt": "Turntable view of the same AAPOAKGY ammolite specimen",
+            "id": "delivery-options",
+            "src": "../assets/img/aapoakgy/flows/delivery-options.jpg",
+            "label": "Compare delivery choices",
+            "alt": "Expanded delivery menu offering SF locker, address delivery, self pickup and overseas delivery",
             "format": "wide",
-            "id": "screen-2",
-            "note": "Use an alternate angle to assess the same specimen.",
-            "width": 3840,
-            "height": 2160
+            "surface": "light",
+            "note": "The delivery menu shows the available ways to receive the same order.",
+            "width": 1280,
+            "height": 720
           }
-        ],
-        "id": "evidence-2",
-        "kind": "artifacts"
+        ]
       }
     ],
-    "layout": "Selected artifacts",
-    "evidence": "Public website screens captured on 8 December 2026. The two product photographs show the same M001-001 specimen from different angles. Purchase completion and recovery states are not included."
+    "layout": "Desktop capture",
+    "evidence": "Live screenshots from aapoakgy.com on 8 December 2026. The checkout shows blank recipient fields and ends at the delivery selection."
   },
   "edmondpoon": {
     "title": "edmondpoon.com",
