@@ -7,7 +7,7 @@
     <title>ALDI: Digital Transformation · Joe Chan</title>
     <meta
       name="description"
-      content="Case study: a research-led digital transformation strategy for ALDI Australia, covering online shopping, payments and flexible delivery."
+      content="How eight shopper interviews informed my team’s ALDI Australia grocery prototype, from finding products and choosing delivery to testing checkout."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,18 +49,16 @@
           <span class="case-kicker">ALDI · E-commerce · UX research</span>
           <h1 class="case-title">Designing online grocery shopping for ALDI.</h1>
           <p class="case-intro">
-            COVID-19 changed how Australians bought groceries. Our team developed a
-            digital transformation strategy for ALDI, using 30 user interviews to
-            design and prototype an online shopping experience.
+            I interviewed shoppers outside a local supermarket and online to understand what would make a weekly ALDI shop worth doing from home. Our team used those conversations to design and test a grocery website concept for ALDI Australia, from choosing products to arranging delivery or pickup.
           </p>
           <div class="case-meta">
             <div>
               <span class="meta-label">Role</span>
-              <p>UX Designer: team project</p>
+              <p>UX Designer on a project team</p>
             </div>
             <div>
-              <span class="meta-label">Duration</span>
-              <p>Rapid sprint</p>
+              <span class="meta-label">Deliverable</span>
+              <p>30+ page Figma prototype</p>
             </div>
             <div>
               <span class="meta-label">Tools</span>
@@ -68,11 +66,11 @@
             </div>
             <div>
               <span class="meta-label">Research</span>
-              <p>30 interviews, competitor analysis</p>
+              <p>8 interviews by me, 30 across the team</p>
             </div>
           </div>
           <a class="flow-library-link" href="flows.html?case=aldi">
-            <span>Explore the screen-flow library</span>
+            <span>Explore the research and shopping flow</span>
             <span aria-hidden="true">View flow →</span>
           </a>
         </div>
@@ -80,69 +78,73 @@
 
       <section class="case-section">
         <div class="container">
-          <h2 class="reveal">The problem</h2>
+          <h2 class="reveal">The brief</h2>
           <div class="case-body reveal">
-            <p class="case-quote">
-              "Peter needs a convenient way to buy groceries because he wants to
-              be efficient with his time."
-            </p>
-            <p>
-              ALDI's "good different" positioning appealed to price-conscious shoppers
-              in store. During the pandemic, more grocery spending moved online, where
-              Woolworths and Coles already had a presence.
-            </p>
+            <p>During the pandemic, more Australians were looking for ways to buy groceries from home. ALDI competed on the cost and quality of a basket. A customer could lose the benefit of a cheaper shop if it took too long to find the usual items or if the cost of delivery came as a surprise. We set out to explore an online service that could keep the weekly shop affordable and save people a trip.</p>
+            <p>We reviewed ALDI’s products, prices, store footprint and promotions. We then compared the offer with Woolworths, Coles and other retailers and grocery services. Online ordering and loyalty programmes stood out as gaps. Before choosing features, we wanted to understand which parts of the physical shop people valued enough to keep.</p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/aldi/competitor-features.webp"><img src="../assets/img/webflow-cases/aldi/competitor-features.webp" width="1668" height="692" alt="Feature matrix comparing ALDI with Woolworths, Coles, Costco and other grocery services." loading="lazy" decoding="async" /></a>
+              <figcaption>Our feature inventory put ALDI alongside supermarkets, meal-kit services and smaller grocers.</figcaption>
+            </figure>
           </div>
         </div>
       </section>
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">The process</h2>
+          <h2 class="reveal">What shoppers told us</h2>
           <div class="case-body reveal">
-            <h3>Research</h3>
-            <ul>
-              <li>Company and 4P analysis of ALDI's brand positioning</li>
-              <li>COVID-19 impact assessment on grocery spending</li>
-              <li>Competitor benchmarking against Woolworths and Coles</li>
-              <li>
-                30 guerrilla and virtual user interviews, synthesised with
-                affinity mapping
-              </li>
-              <li>Two personas capturing distinct shopper mindsets</li>
-            </ul>
-            <h3>Ideation</h3>
-            <ul>
-              <li>How-Might-We sessions and Crazy 8s sketching</li>
-              <li>Card sorting to shape product categorisation</li>
-            </ul>
-            <h3>Design &amp; testing</h3>
-            <ul>
-              <li>User flows for the full online shopping journey</li>
-              <li>30+ prototype pages across homepage, product and checkout</li>
-              <li>
-                User testing surfaced navigation, CTA and payment-clarity issues
-                to iterate on
-              </li>
-            </ul>
+            <p>I conducted eight of the team’s 30 interviews. For the in-person sessions, I stood outside a supermarket near my home and spoke to people as they finished shopping. I also interviewed shoppers remotely. We asked how they usually shopped, what had changed during COVID-19 and when they would consider ordering groceries online.</p>
+            <p>We grouped the interview notes in Miro. Some shoppers went to ALDI for a particular product or a cheaper weekly basket. Others talked about the time spent getting to the store and the appeal of contactless delivery or pickup. Convenience mattered, but people still wanted to know what they were getting for their money.</p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/aldi/affinity-map.webp"><img src="../assets/img/webflow-cases/aldi/affinity-map.webp" width="665" height="448" alt="Interview notes grouped around reasons for choosing ALDI, grocery prices and discounts." loading="lazy" decoding="async" /></a>
+              <figcaption>Interview notes about favourite products, discounts and choosing a store on price.</figcaption>
+            </figure>
+            <h3>Two different ideas of a good shop</h3>
+            <p>Peter, our primary persona, represented the household shopper who wanted to get a week’s groceries in one go. Sammy preferred smaller shops, enjoyed discovering food in person and worried about judging size or quality online. We designed the main journey around Peter’s time constraints. Sammy’s perspective gave us a reason to keep product details accessible before someone added an item.</p>
+            <a class="case-visit" href="flows.html?case=aldi#flow-aldi-research-peter-persona">Compare the two shopper personas →</a>
           </div>
         </div>
       </section>
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">The solution</h2>
+          <h2 class="reveal">From sketches to a basket</h2>
           <div class="case-body reveal">
-            <ul>
-              <li>
-                <strong>Online shopping</strong> uses a complete platform consistent with ALDI's no-frills brand
-              </li>
-              <li>
-                <strong>Top-up accounts and subscription-style payment</strong> make checkout easier
-              </li>
-              <li>
-                <strong>Flexible delivery</strong> through an Uber Groceries partnership, with self-pickup lockers in residential areas as a lower-cost alternative
-              </li>
-            </ul>
+            <p>In our Crazy 8s session we sketched ways to change Peter’s routine. Ideas ranged from longer opening hours and dedicated parking to click and collect and home delivery. A website with delivery could remove the store visit entirely. Collection gave shoppers a second option if waiting at home was inconvenient.</p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/aldi/crazy-eights.webp"><img src="../assets/img/webflow-cases/aldi/crazy-eights.webp" width="917" height="594" alt="Hand-drawn concepts for click and collect, online orders, longer opening hours and collection parking." loading="lazy" decoding="async" /></a>
+              <figcaption>The early sketches explored changes to the store visit as well as online ordering.</figcaption>
+            </figure>
+            <p>We used card sorting to work on catalogue categories. I contributed research, sketches and low-fidelity prototyping as the team built more than 30 pages in Figma across the homepage, product pages and checkout. The flow covered signing up or logging in, browsing a category, opening a product, choosing a size and quantity, and reviewing the basket. Shoppers could also save products for another visit.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section case-section--flush">
+        <div class="container">
+          <h2 class="reveal">Getting the order home</h2>
+          <div class="case-body reveal">
+            <p>Once a basket was ready, the customer needed to know what delivery would cost and when the order could be collected or delivered. We mapped a delivery-fee decision based on basket value. Home delivery called for an address and time slot. Click and collect called for a location and pickup time. Both routes led into payment and an order confirmation.</p>
+            <p>We proposed working with Uber Grocery for local delivery so ALDI could explore the service without investing in its own fleet. Another proposal was to put pickup lockers in residential areas. Someone who couldn’t wait at home could collect their order at a time that suited them. Both were service concepts.</p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/aldi/shopping-flow.webp"><img src="../assets/img/webflow-cases/aldi/shopping-flow.webp" width="2396" height="1324" alt="User flow from registration and the product catalogue through a basket, delivery or collection, payment and confirmation." loading="lazy" decoding="async" /></a>
+              <figcaption>The yellow branches show where basket value, recurring items and fulfilment change the steps before payment.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section case-section--flush">
+        <div class="container">
+          <h2 class="reveal">Paying for a repeat shop</h2>
+          <div class="case-body reveal">
+            <p>For customers who bought the same staples every week, we explored a top-up account and subscriptions alongside a standard card payment. A recurring order introduced two decisions of its own. Which items should repeat, and how often should they arrive?</p>
+            <p>We sketched a comparison of four grocery bundles, with product rows showing what each bundle included. That addressed the contents of a bundle. Testing would show that explaining the commitment was a separate problem.</p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/aldi/payment-options.webp"><img src="../assets/img/webflow-cases/aldi/payment-options.webp" width="882" height="487" alt="A comparison table showing which grocery staples are included in four proposed subscription bundles." loading="lazy" decoding="async" /></a>
+              <figcaption>An early comparison of grocery bundles using illustrative prices.</figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -196,27 +198,27 @@
         </div>
       </section>
 
+      <section class="case-section">
+        <div class="container">
+          <h2 class="reveal">What testing exposed</h2>
+          <div class="case-body reveal">
+            <p>The prototype let shoppers try the journey from browsing to checkout. Three moments showed where our design asked people to guess.</p>
+            <h3>A product photo took people to the wrong place</h3>
+            <p>Shoppers tapped an image expecting to inspect the product. The prototype took them to the basket. My priority for the next iteration would be to make the image open the detail page and give adding to the basket its own clearly labelled action.</p>
+            <h3>The next checkout step was easy to miss</h3>
+            <p>Some participants missed the button that moved the order forward. I would revisit the placement and wording of the primary action at each step, then test whether shoppers could reach confirmation without prompting.</p>
+            <h3>The subscription needed a plain-language explanation</h3>
+            <p>Participants struggled to tell what made a subscription different from the other ways to pay. A list of included products answered only half the question. The next version would need to explain what repeats, when the customer pays and how that differs from a one-off purchase.</p>
+            <a class="case-visit" href="https://www.youtube.com/watch?v=b-1VJzMuyK4" target="_blank" rel="noopener noreferrer">Watch my prototype walkthrough ↗</a>
+          </div>
+        </div>
+      </section>
+
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">The outcomes</h2>
+          <h2 class="reveal">What I took away</h2>
           <div class="case-body reveal">
-            <p>User testing identified changes we needed to make:</p>
-            <ul>
-              <li>
-                When users tapped a product image, they expected product details to
-                open. The prototype opened the cart
-              </li>
-              <li>Call-to-action buttons were hard to locate</li>
-              <li>Subscription payment mechanics needed clearer explanation</li>
-            </ul>
-            <h3>What I learned</h3>
-            <ul>
-              <li>
-                "Done is better than perfect": agile time management helped us work to
-                a very short deadline
-              </li>
-              <li>Teamwork requires empathy and a balance between people's needs as well as a process</li>
-            </ul>
+            <p>On a short sprint, I found it worth putting a rough checkout in front of shoppers while there was still time to question its structure. One tap on a product image told us more about that interaction than another round of polishing the screen. Working in a team also meant making room for the people who enjoyed the store visit, even as we designed for the shopper who wanted to skip it.</p>
           </div>
         </div>
       </section>

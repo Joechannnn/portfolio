@@ -1645,15 +1645,219 @@
   },
   "divit-miles": {
     "title": "divit Miles",
-    "kicker": "Miles Conversion · Available screens",
-    "intro": "The available screens show the member’s balance and how that page adapts to different devices. Conversion, review and completion screens are not included.",
+    "kicker": "divit · Miles conversion",
+    "intro": "The member journey from linking an Asia Miles account to checking the transfer receipt, with the wireframes, recovery screens and usability revision behind it.",
     "back": "divit-miles.html",
     "accent": "#f5be22",
-    "coverage": "1 entry state + responsive proof",
+    "coverage": "10 conversion screens · 3 wireframe directions",
     "groups": [
       {
+        "id": "conversion",
+        "title": "Link an account and convert miles",
+        "shortTitle": "Conversion",
+        "kind": "flow",
+        "note": "The ten numbered interface designs follow a member from Home to a transfer receipt.",
+        "items": [
+          {
+            "id": "entry-and-programme",
+            "src": "../assets/img/webflow-cases/miles/entry-and-programme.webp",
+            "label": "Open Miles and choose Asia Miles",
+            "alt": "Four app screens showing the balance, Miles menu and programme selection",
+            "format": "wide",
+            "width": 2400,
+            "height": 1350,
+            "note": "Open the central Miles menu, choose Convert and add a reward programme."
+          },
+          {
+            "id": "link-and-amount",
+            "src": "../assets/img/webflow-cases/miles/link-and-amount.webp",
+            "label": "Link the account and choose an amount",
+            "alt": "Four screens showing Asia Miles selection, linking details and the transfer slider",
+            "format": "wide",
+            "width": 2400,
+            "height": 1350,
+            "note": "Select Asia Miles, enter matching membership details and choose how much to convert."
+          },
+          {
+            "id": "review-and-receipt",
+            "src": "../assets/img/webflow-cases/miles/review-and-receipt.webp",
+            "label": "Review and confirm",
+            "alt": "Confirmation and success screens showing both accounts, the amount and a receipt",
+            "format": "wide",
+            "width": 2400,
+            "height": 1350,
+            "note": "Check the destination and amounts, then see the date and remaining balance."
+          }
+        ]
+      },
+      {
+        "id": "recovery",
+        "title": "When linking or authentication is interrupted",
+        "shortTitle": "Recovery",
+        "kind": "recovery",
+        "note": "These designs cover separate situations during a transfer.",
+        "items": [
+          {
+            "id": "recovery",
+            "src": "../assets/img/webflow-cases/miles/recovery.webp",
+            "label": "Failed link, cancellation and PIN retry",
+            "alt": "Three recovery screens for a failed link, an attempted cancellation and an incorrect PIN",
+            "format": "wide",
+            "width": 1920,
+            "height": 1080,
+            "note": "The failed-link state offers Help, the cancellation prompt lets the member return and the PIN screen includes recovery."
+          }
+        ]
+      },
+      {
+        "id": "testing",
+        "title": "Clarify the balance after testing",
+        "shortTitle": "Testing",
+        "kind": "overview",
+        "note": "Three of five participants struggled to distinguish the two balances.",
+        "items": [
+          {
+            "id": "balance-explainer",
+            "src": "../assets/img/webflow-cases/miles/balance-explainer.webp",
+            "label": "What can be converted?",
+            "alt": "Miles explanation with definitions and a table of permitted uses",
+            "format": "wide",
+            "width": 1732,
+            "height": 1732,
+            "note": "The table explains that earned divit miles can be spent or converted. Miles brought in from partners can be spent."
+          }
+        ]
+      },
+      {
+        "id": "mapping",
+        "title": "Map the first payment and the member navigation",
+        "shortTitle": "Journey maps",
+        "kind": "overview",
+        "note": "The first transfer can start at a merchant checkout. The navigation also needs to work for someone who is already a member.",
+        "items": [
+          {
+            "id": "new-member-flow",
+            "src": "../assets/img/webflow-cases/miles/new-member-flow.webp",
+            "label": "New-member journey",
+            "alt": "Flowchart of payment, registration, PIN setup, linking and transfer",
+            "format": "wide",
+            "width": 1920,
+            "height": 1125,
+            "note": "Follow the successful payment through registration and conversion, with branches for payment failure and choosing not to join."
+          },
+          {
+            "id": "navigation-map",
+            "src": "../assets/img/webflow-cases/miles/navigation-map.webp",
+            "label": "Navigation map",
+            "alt": "Navigation tree for Home, Shop, Miles, Activities and Profile",
+            "format": "wide",
+            "width": 1920,
+            "height": 1065,
+            "note": "Convert and Spend share the Miles entry. Account management and transaction history have their own places."
+          }
+        ]
+      },
+      {
+        "id": "wireframes",
+        "title": "Compare three wireframe directions",
+        "shortTitle": "Wireframes",
+        "kind": "artifacts",
+        "note": "All three routes explored linking within divit. Option A was approved for its room to extend the product.",
+        "items": [
+          {
+            "id": "option-a",
+            "src": "../assets/img/webflow-cases/miles/option-a.webp",
+            "label": "Option A · approved",
+            "alt": "Wireframes opening a central Miles menu with Spend and Convert",
+            "format": "wide",
+            "width": 2400,
+            "height": 1350,
+            "note": "A central navigation action opens the two uses for miles."
+          },
+          {
+            "id": "option-b",
+            "src": "../assets/img/webflow-cases/miles/option-b.webp",
+            "label": "Option B",
+            "alt": "Wireframes with prominent Convert and Spend actions on Home",
+            "format": "wide",
+            "width": 2400,
+            "height": 1350,
+            "note": "The two shortcuts appear above the balance."
+          },
+          {
+            "id": "option-c",
+            "src": "../assets/img/webflow-cases/miles/option-c.webp",
+            "label": "Option C",
+            "alt": "Wireframes with a conversion card and in-place account linking",
+            "format": "wide",
+            "width": 2400,
+            "height": 1350,
+            "note": "A home card leads into a programme list with an embedded linking form."
+          },
+          {
+            "id": "component-library",
+            "src": "../assets/img/webflow-cases/miles/component-library.webp",
+            "label": "Reusable interface components",
+            "alt": "Component library covering navigation, feedback, input and buttons",
+            "format": "wide",
+            "width": 1920,
+            "height": 1080,
+            "note": "These elements supported repeated states across the wider product."
+          }
+        ]
+      },
+      {
+        "id": "research",
+        "title": "Research and product priorities",
+        "shortTitle": "Research",
+        "kind": "artifacts",
+        "note": "The competitor review, research board and planning exercises informed the design brief.",
+        "items": [
+          {
+            "id": "competitor-matrix",
+            "src": "../assets/img/webflow-cases/miles/competitor-matrix.webp",
+            "label": "Competitor comparison",
+            "alt": "Feature matrix for American Express, HSBC and Standard Chartered",
+            "format": "wide",
+            "width": 1684,
+            "height": 2000,
+            "note": "Compare mobile access, amount selection and conversion information as documented during the project."
+          },
+          {
+            "id": "research-board",
+            "src": "../assets/img/webflow-cases/miles/research-board.webp",
+            "label": "Miro research synthesis",
+            "alt": "Research notes organised into Hotjar observations, statistics and desk research",
+            "format": "wide",
+            "width": 1333,
+            "height": 750,
+            "note": "The board brought observations and secondary research together for stakeholders."
+          },
+          {
+            "id": "research-questions",
+            "src": "../assets/img/webflow-cases/miles/research-questions.webp",
+            "label": "From insight to design question",
+            "alt": "Research insights, user needs and design questions arranged in columns",
+            "format": "wide",
+            "width": 1920,
+            "height": 1080,
+            "note": "The questions examine reward value, sign-up effort and what makes members return."
+          },
+          {
+            "id": "product-goals",
+            "src": "../assets/img/webflow-cases/miles/product-goals.webp",
+            "label": "Member and business goals",
+            "alt": "Diagram relating user and business goals to transfer and trip-goal features",
+            "format": "wide",
+            "width": 1920,
+            "height": 836,
+            "note": "The team prioritised conversion, fast rewards and a goal members could work towards."
+          }
+        ]
+      },
+      {
         "title": "Miles dashboard entry",
-        "note": "Two views of the same state, kept together to show how it responds across breakpoints.",
+        "note": "The responsive home and mobile balance provide the entry point to the conversion flow.",
         "items": [
           {
             "src": "../assets/img/divit-thumbnails.png",
@@ -1661,7 +1865,7 @@
             "alt": "divit mobile member home and miles balance",
             "format": "evidence",
             "id": "screen-1",
-            "note": "Read the member balance entry state. Conversion completion is not available.",
+            "note": "The member home puts the balance directly below the greeting.",
             "width": 1200,
             "height": 800
           },
@@ -1677,53 +1881,399 @@
           }
         ],
         "id": "evidence-1",
-        "kind": "overview"
+        "kind": "overview",
+        "shortTitle": "Dashboard"
       }
     ],
-    "layout": "Overview · incomplete journey evidence",
-    "evidence": "These are selected screens. Completion and recovery states are not included, so they do not show complete journeys."
+    "layout": "Member journey · design iterations",
+    "evidence": "The artwork shows product designs, wireframes and research from the project. Balances and membership details in the interface examples are illustrative."
   },
   "divit-website": {
     "title": "divit Website",
-    "kicker": "Corporate Revamp · IA overview",
-    "intro": "This responsive composite shows how the business explanation, merchant discovery and member shopping fit together. Individual screen exports are not included, so it remains an overview.",
+    "kicker": "Corporate website · Merchant and member journeys",
+    "intro": "Follow the change from one general homepage to two routes through divit. The research boards show why merchants became the primary audience. The sitemaps, wireframes and finished pages show how members could still find places to pay and spend miles.",
     "back": "divit-website.html",
     "accent": "#f5be22",
-    "coverage": "1 responsive overview",
+    "coverage": "10 original project visuals and a responsive overview",
     "groups": [
       {
-        "title": "Business and member surfaces",
-        "note": "One composite covering all three surfaces, kept at its original export.",
+        "id": "discovery",
+        "kind": "artifacts",
+        "title": "Defining the audience",
+        "shortTitle": "Discovery",
+        "note": "Product owners set the priority. Sales, marketing and business development helped me sketch what different visitors would need.",
         "items": [
           {
+            "id": "audience-workshop",
+            "src": "../assets/img/webflow-cases/corporate/audience-workshop.webp",
+            "label": "Priorities workshop",
+            "alt": "Workshop board with columns for goals, audiences and messages",
+            "format": "web",
+            "width": 1800,
+            "height": 1586,
+            "note": "The workshop linked the business goals to audiences and the messages each needed.",
+            "surface": "light"
+          },
+          {
+            "id": "proto-personas",
+            "src": "../assets/img/webflow-cases/corporate/proto-personas.webp",
+            "label": "Three working profiles",
+            "alt": "Three proto-persona cards for an investor, a shopper and a business director",
+            "format": "web",
+            "width": 2200,
+            "height": 1238,
+            "note": "The investor, shopper and business director profiles drew on stakeholder experience.",
+            "surface": "light"
+          }
+        ]
+      },
+      {
+        "id": "structure",
+        "kind": "artifacts",
+        "title": "From the old menu to the new page layouts",
+        "shortTitle": "Site structure",
+        "note": "The old site described the company. The revised map gives merchants a route to an integration and members a route to payment instructions or shopping.",
+        "items": [
+          {
+            "id": "original-sitemap",
+            "src": "../assets/img/webflow-cases/corporate/original-sitemap.webp",
+            "label": "The original sitemap",
+            "alt": "Original sitemap with how divit works, who we are, careers and contact",
+            "format": "panorama",
+            "width": 1920,
+            "height": 720,
+            "note": "Four links sat beneath Home.",
+            "surface": "light"
+          },
+          {
+            "id": "revised-sitemap",
+            "src": "../assets/img/webflow-cases/corporate/revised-sitemap.webp",
+            "label": "Separate Business and Members routes",
+            "alt": "Two-branch sitemap with payment integrations, places to pay and shared support, signup and login",
+            "format": "panorama",
+            "width": 1920,
+            "height": 720,
+            "note": "The Business menu groups payment solutions. The Members menu groups earning, paying and spending.",
+            "surface": "light"
+          },
+          {
+            "id": "wireframes",
+            "src": "../assets/img/webflow-cases/corporate/wireframes.webp",
+            "label": "Comparing page frameworks",
+            "alt": "Greyscale wireframes for a spending page, a homepage and a merchant directory",
+            "format": "web",
+            "width": 1920,
+            "height": 1080,
+            "note": "A banner sets the subject, full-width sections explain the products, and grids organise merchants and offers.",
+            "surface": "light"
+          },
+          {
+            "id": "page-copy-review",
+            "src": "../assets/img/webflow-cases/corporate/page-copy-review.webp",
+            "label": "Reviewing the words in place",
+            "alt": "Miro board showing the page designs side by side for a content review",
+            "format": "panorama",
+            "width": 2000,
+            "height": 861,
+            "note": "I drafted the site copy in Miro and reviewed it with product owners before implementation.",
+            "surface": "light"
+          }
+        ]
+      },
+      {
+        "id": "evidence-1",
+        "kind": "overview",
+        "title": "Business and member pages",
+        "shortTitle": "Website screens",
+        "note": "The finished pages cover product evaluation, payment instructions and shopping. Select a board to inspect its layout.",
+        "items": [
+          {
+            "id": "home-before-after",
+            "src": "../assets/img/webflow-cases/corporate/home-before-after.webp",
+            "label": "Before and after",
+            "alt": "Earlier and redesigned homepage heroes side by side",
+            "format": "web",
+            "width": 1920,
+            "height": 1080,
+            "note": "The homepage moved from a buy-now-pay-later introduction to a merchant payment proposition.",
+            "surface": "light"
+          },
+          {
+            "id": "business-homepage",
+            "src": "../assets/img/webflow-cases/corporate/business-homepage.webp",
+            "label": "Full business homepage",
+            "alt": "Full-length business homepage showing the hero, payment options, partners, newsroom and signup",
+            "format": "portrait",
+            "width": 1400,
+            "height": 4117,
+            "note": "The page moves from the merchant proposition to payment options, partner examples and an account action.",
+            "surface": "light"
+          },
+          {
+            "id": "business-member-pages",
+            "src": "../assets/img/webflow-cases/corporate/business-member-pages.webp",
+            "label": "Business, merchant directory and spending pages",
+            "alt": "Five final website pages covering the two audiences and their contact options",
+            "format": "web",
+            "width": 1920,
+            "height": 1080,
+            "note": "A directory answers where members can pay, while the spending page introduces the shop and gift cards.",
+            "surface": "light"
+          },
+          {
+            "id": "campaign-payment-integration",
+            "src": "../assets/img/webflow-cases/corporate/campaign-payment-integration.webp",
+            "label": "Campaign, payment guide and Shopify integration",
+            "alt": "Three finished pages for a miles promotion, FPS instructions and a Shopify payment integration",
+            "format": "web",
+            "width": 1920,
+            "height": 1080,
+            "note": "The bank guide covers scanning and importing a QR code. The Shopify page explains the integration and offers ways to contact sales.",
+            "surface": "light"
+          },
+          {
+            "id": "screen-1",
             "src": "../assets/img/thumb-website.jpg",
             "label": "Responsive website system",
-            "alt": "divit business, merchant and shopping website screens shown as one system",
+            "alt": "divit product and shopping pages shown on desktop, tablet and mobile",
             "format": "panorama",
-            "id": "screen-1",
-            "note": "Inspect the business, merchant and shopping surfaces in the original composite.",
             "width": 2400,
-            "height": 1350
+            "height": 1350,
+            "note": "The finished website across three screen sizes."
           }
-        ],
-        "id": "evidence-1",
-        "kind": "overview"
+        ]
       }
     ],
-    "layout": "Overview · incomplete journey evidence",
-    "evidence": "These are selected screens. Completion and recovery states are not included, so they do not show complete journeys."
+    "layout": "Audience research · information architecture · finished website",
+    "evidence": "The workshop and proto-personas informed the site structure. The wireframes show layout decisions, and the published page designs show how those decisions carried into WordPress."
   },
   "twgh": {
     "title": "TWGH Temple Culture",
     "kicker": "Guided Worship · Mobile concept",
-    "intro": "This concept brings three mobile views together: choosing the experience, learning about the deity and preparing the required offerings.",
+    "intro": "Explore the two routes in the Digital Experience Hall prototype. One starts with a QR code beside a temple object. The other guides a visitor through preparing for a Tin Hau ceremony.",
     "back": "twgh.html",
     "accent": "#d77c73",
-    "coverage": "3 mobile views in one composite",
+    "coverage": "8 high-fidelity screens · 6 wireframes",
     "groups": [
       {
-        "title": "Guided worship journey",
-        "note": "The three views remain together at their original resolution because separate crops would look softer.",
+        "id": "exploration",
+        "title": "Explore the objects in a temple",
+        "shortTitle": "Exploration",
+        "kind": "flow",
+        "note": "A visitor scans a code, reads about a ritual object and explores the next point of interest.",
+        "items": [
+          {
+            "id": "exploration-intro",
+            "src": "../assets/img/webflow-cases/twgh/exploration-intro.webp",
+            "label": "Open the exploration guide",
+            "alt": "Temple walk introduction with a QR code illustration and a scan action",
+            "format": "portrait",
+            "width": 375,
+            "height": 812,
+            "note": "Start a self-guided visit from the scan prompt."
+          },
+          {
+            "id": "scan-temple-code",
+            "src": "../assets/img/webflow-cases/twgh/scan-temple-code.webp",
+            "label": "Scan an object",
+            "alt": "Phone camera framing a QR code on a wooden temple stand",
+            "format": "portrait",
+            "width": 375,
+            "height": 812,
+            "note": "Codes placed beside objects connect the physical visit to its guide."
+          },
+          {
+            "id": "ritual-objects",
+            "src": "../assets/img/webflow-cases/twgh/ritual-objects.webp",
+            "label": "Learn what the objects are for",
+            "alt": "Photograph of fortune sticks and divination blocks above an audio player and a written description",
+            "format": "portrait",
+            "width": 383,
+            "height": 820,
+            "note": "Read about the objects, listen to the explanation, or choose the next point of interest."
+          },
+          {
+            "id": "altar-hotspots",
+            "src": "../assets/img/webflow-cases/twgh/altar-hotspots.webp",
+            "label": "Find a feature on the altar",
+            "alt": "Labels on a temple photograph identify statues around the altar",
+            "format": "portrait",
+            "width": 375,
+            "height": 812,
+            "note": "The labelled photograph lets visitors match features on screen with the altar in front of them."
+          }
+        ]
+      },
+      {
+        "id": "ceremony",
+        "title": "Follow a Tin Hau ceremony",
+        "shortTitle": "Guided ceremony",
+        "kind": "flow",
+        "note": "The prototype starts with the choice of a mode, then introduces the deity, the offerings and the first instruction.",
+        "items": [
+          {
+            "id": "journey-landing",
+            "src": "../assets/img/webflow-cases/twgh/journey-landing.webp",
+            "label": "Choose how to visit",
+            "alt": "Experience hall home with two illustrated buttons to explore the temple or take part in a ceremony",
+            "format": "portrait",
+            "width": 375,
+            "height": 812,
+            "note": "Choose the ceremony route from the home screen."
+          },
+          {
+            "id": "journey-deity",
+            "src": "../assets/img/webflow-cases/twgh/journey-deity.webp",
+            "label": "Meet Tin Hau",
+            "alt": "Deity profile for Tin Hau, also called Mazu, with associations and an action to begin worship",
+            "format": "portrait",
+            "width": 376,
+            "height": 812,
+            "note": "The profile explains who the deity is before asking the visitor to begin the ceremony."
+          },
+          {
+            "id": "journey-checklist",
+            "src": "../assets/img/webflow-cases/twgh/journey-checklist.webp",
+            "label": "Prepare offerings",
+            "alt": "Photographed checklist separating recommended offerings with quantities from optional items",
+            "format": "portrait",
+            "width": 375,
+            "height": 812,
+            "note": "Check which items to have ready before reaching the altar."
+          },
+          {
+            "id": "first-ceremony-step",
+            "src": "../assets/img/webflow-cases/twgh/first-ceremony-step.webp",
+            "label": "Follow the first instruction",
+            "alt": "Photograph of the altar with a marker on the censer, a written reminder and the first offering instruction",
+            "format": "portrait",
+            "width": 375,
+            "height": 812,
+            "note": "Match the censer to the photograph, follow the written instruction, then move to the next step."
+          }
+        ]
+      },
+      {
+        "id": "fieldwork",
+        "title": "Temple context and design decisions",
+        "shortTitle": "Research and concepts",
+        "kind": "overview",
+        "note": "Field visits informed the persona. The team sketched several ideas and mapped the workshop selected by the client.",
+        "items": [
+          {
+            "id": "temple-visit",
+            "src": "../assets/img/webflow-cases/twgh/temple-visit.webp",
+            "label": "Visit to a Hong Kong temple",
+            "alt": "A courtyard facing the open entrance of a Hong Kong temple",
+            "format": "wide",
+            "width": 1920,
+            "height": 1440,
+            "note": "The team interviewed visitors on site to understand their worship routines."
+          },
+          {
+            "id": "visitor-persona",
+            "src": "../assets/img/webflow-cases/twgh/visitor-persona.webp",
+            "label": "Sean Chan, a fictional visitor",
+            "alt": "Research persona showing a business owner who is unfamiliar with worship and worried about incorrect steps",
+            "format": "wide",
+            "width": 1920,
+            "height": 1079,
+            "note": "The persona brought together concerns about time, trustworthy guidance and the order of a ceremony."
+          },
+          {
+            "id": "workshop-sketches",
+            "src": "../assets/img/webflow-cases/twgh/workshop-sketches.webp",
+            "label": "Sketch possible services",
+            "alt": "Pencil sketches of possible temple experiences, objects and interface layouts",
+            "format": "wide",
+            "width": 1920,
+            "height": 1179,
+            "note": "The Crazy Eights session explored several ways TWGH could offer guidance."
+          },
+          {
+            "id": "service-map",
+            "src": "../assets/img/webflow-cases/twgh/service-map.webp",
+            "label": "Map both workshop modes",
+            "alt": "Information architecture branching into a scan and suggested stops for exploration and deity selection and ritual preparation for a ceremony",
+            "format": "panorama",
+            "width": 1636,
+            "height": 611,
+            "note": "The two branches distinguish discovering an object from working through a particular ritual."
+          }
+        ]
+      },
+      {
+        "id": "wireframes",
+        "title": "Early layouts for exploration and worship",
+        "shortTitle": "Wireframes",
+        "kind": "overview",
+        "note": "These wireframes tested the structure of each mode before temple photography and branded interface elements were introduced.",
+        "items": [
+          {
+            "id": "wireframe-home",
+            "src": "../assets/img/webflow-cases/twgh/wireframe-home.webp",
+            "label": "Home and mode selection",
+            "alt": "Low-fidelity home screen with two mode descriptions and entry buttons",
+            "format": "portrait",
+            "width": 393,
+            "height": 852,
+            "note": "The two actions lead to different kinds of visit."
+          },
+          {
+            "id": "wireframe-exploration",
+            "src": "../assets/img/webflow-cases/twgh/wireframe-exploration.webp",
+            "label": "Suggested stops or scan",
+            "alt": "Exploration wireframe with separate suggestion and scan controls",
+            "format": "portrait",
+            "width": 393,
+            "height": 852,
+            "note": "The design offers a starting place for visitors who have no object in mind."
+          },
+          {
+            "id": "wireframe-scan",
+            "src": "../assets/img/webflow-cases/twgh/wireframe-scan.webp",
+            "label": "Object information",
+            "alt": "Wireframe for a scanned object with descriptive text, audio controls and a new scan action",
+            "format": "portrait",
+            "width": 393,
+            "height": 852,
+            "note": "After reading, visitors can carry on exploring."
+          },
+          {
+            "id": "wireframe-deities",
+            "src": "../assets/img/webflow-cases/twgh/wireframe-deities.webp",
+            "label": "Choose a deity",
+            "alt": "Wireframe for a grid of deities for the ceremony route",
+            "format": "portrait",
+            "width": 393,
+            "height": 852,
+            "note": "Visitors choose which ceremony to follow."
+          },
+          {
+            "id": "wireframe-checklist",
+            "src": "../assets/img/webflow-cases/twgh/wireframe-checklist.webp",
+            "label": "Prepare a checklist",
+            "alt": "Wireframe for offering items and checkboxes",
+            "format": "portrait",
+            "width": 393,
+            "height": 852,
+            "note": "Preparation has a separate screen before the ritual starts."
+          },
+          {
+            "id": "wireframe-journey",
+            "src": "../assets/img/webflow-cases/twgh/wireframe-journey.webp",
+            "label": "Read a ceremony step",
+            "alt": "Wireframe showing Step One with instruction, image placeholder and Next control",
+            "format": "portrait",
+            "width": 393,
+            "height": 852,
+            "note": "Each step pairs short instructions with space for an image."
+          }
+        ]
+      },
+      {
+        "title": "Overview and temple context",
+        "note": "The presentation board brings together the starting point, deity profile and preparation checklist.",
         "items": [
           {
             "src": "../assets/img/thumb-twgh.jpg",
@@ -1731,7 +2281,7 @@
             "alt": "TWGH temple culture mobile concept showing entry, deity detail and offering preparation",
             "format": "panorama",
             "id": "screen-1",
-            "note": "Read the choose, understand and prepare views within the original concept composite.",
+            "note": "See how the entry screen, deity profile and offering checklist fit together.",
             "width": 2400,
             "height": 1350
           },
@@ -1747,23 +2297,117 @@
           }
         ],
         "id": "evidence-1",
-        "kind": "overview"
+        "kind": "overview",
+        "shortTitle": "Overview"
       }
     ],
-    "layout": "Overview · incomplete journey evidence",
-    "evidence": "These are selected screens. Completion and recovery states are not included, so they do not show complete journeys."
+    "layout": "Two visitor routes · research · early layouts",
+    "evidence": "The high-fidelity screens and wireframes come from the design prototype. The guided ceremony examples end at the first ritual step."
   },
   "aldi": {
     "title": "ALDI E-commerce",
-    "kicker": "Online Grocery · Prototype overview",
-    "intro": "The archive shows the online-shopping prototype and its retail context. Individual browse, basket and checkout screens are not included.",
+    "kicker": "Online grocery · Research and prototype",
+    "intro": "Follow our research from shopper interviews through the two personas, then see how we mapped the basket, delivery choices and payment.",
     "back": "aldi.html",
     "accent": "#27a9df",
-    "coverage": "1 prototype overview + retail context",
+    "coverage": "Research, service flow and prototype",
     "groups": [
       {
+        "id": "research",
+        "title": "Price, convenience and shopping habits",
+        "kind": "artifacts",
+        "note": "We compared retailers and synthesised 30 shopper interviews. The two personas reflect different shopping routines.",
+        "items": [
+          {
+            "id": "competitor-features",
+            "src": "../assets/img/webflow-cases/aldi/competitor-features.webp",
+            "label": "Competitor feature inventory",
+            "alt": "Feature matrix comparing ALDI with Woolworths, Coles, Costco and other grocery services.",
+            "format": "wide",
+            "surface": "light",
+            "note": "Online ordering, delivery, click and collect and loyalty schemes were among the features we compared.",
+            "width": 1668,
+            "height": 692
+          },
+          {
+            "id": "affinity-map",
+            "src": "../assets/img/webflow-cases/aldi/affinity-map.webp",
+            "label": "Interview synthesis",
+            "alt": "Interview notes grouped around reasons for choosing ALDI, grocery prices and discounts.",
+            "format": "wide",
+            "surface": "light",
+            "note": "The notes connect shoppers’ loyalty to particular products with the price of a weekly shop.",
+            "width": 665,
+            "height": 448
+          },
+          {
+            "id": "peter-persona",
+            "src": "../assets/img/webflow-cases/aldi/peter-persona.webp",
+            "label": "Peter, the weekly shopper",
+            "alt": "Peter persona with goals for saving time and money and concerns about delivery, range and quality.",
+            "format": "wide",
+            "surface": "light",
+            "note": "Peter buys a weekly basket and wants to finish the shop quickly.",
+            "width": 1444,
+            "height": 852
+          },
+          {
+            "id": "secondary-persona",
+            "src": "../assets/img/webflow-cases/aldi/secondary-persona.png",
+            "label": "Sammy, the small-batch shopper",
+            "alt": "Sammy persona contrasting enjoyment of in-store discovery with concerns about online product information.",
+            "format": "wide",
+            "surface": "light",
+            "note": "Sammy prefers buying small amounts and judging food in person.",
+            "width": 1563,
+            "height": 900
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Designing the order",
+        "kind": "artifacts",
+        "note": "Early service ideas, the proposed shopping journey and the bundle comparison.",
+        "items": [
+          {
+            "id": "crazy-eights",
+            "src": "../assets/img/webflow-cases/aldi/crazy-eights.webp",
+            "label": "Early service ideas",
+            "alt": "Hand-drawn concepts for click and collect, online orders, longer opening hours and collection parking.",
+            "format": "wide",
+            "surface": "light",
+            "note": "We compared changes to the store visit with ways to avoid making the trip.",
+            "width": 917,
+            "height": 594
+          },
+          {
+            "id": "shopping-flow",
+            "src": "../assets/img/webflow-cases/aldi/shopping-flow.webp",
+            "label": "Order and fulfilment flow",
+            "alt": "User flow from registration and the product catalogue through a basket, delivery or collection, payment and confirmation.",
+            "format": "wide",
+            "surface": "light",
+            "note": "Home delivery asks for an address and time. Click and collect asks for a pickup location and time before checkout.",
+            "width": 2396,
+            "height": 1324
+          },
+          {
+            "id": "payment-options",
+            "src": "../assets/img/webflow-cases/aldi/payment-options.webp",
+            "label": "Grocery bundle concept",
+            "alt": "A comparison table showing which grocery staples are included in four proposed subscription bundles.",
+            "format": "wide",
+            "surface": "light",
+            "note": "The prototype used sample prices to explore how to compare bundles. Testing showed the payment terms still needed explanation.",
+            "width": 882,
+            "height": 487
+          }
+        ]
+      },
+      {
         "title": "From retail context to online concept",
-        "note": "The retail context that framed the brief, then the tested online direction.",
+        "note": "The store that informed the brief and the online concept we prototyped.",
         "items": [
           {
             "src": "../assets/img/aldi-hero.jpg",
@@ -1781,7 +2425,7 @@
             "alt": "ALDI online shopping prototype shown on a laptop",
             "format": "panorama",
             "id": "screen-2",
-            "note": "Inspect the online-shopping prototype overview; checkout states are not available.",
+            "note": "The desktop concept brings prices and products into a single shopping journey.",
             "width": 2400,
             "height": 1350
           }
@@ -1790,8 +2434,8 @@
         "kind": "overview"
       }
     ],
-    "layout": "Overview · incomplete journey evidence",
-    "evidence": "These are selected screens. Completion and recovery states are not included, so they do not show complete journeys."
+    "layout": "Research · service design · prototype",
+    "evidence": "The service, payment and fulfilment options are proposals from the ALDI Australia concept project."
   }
 };
 

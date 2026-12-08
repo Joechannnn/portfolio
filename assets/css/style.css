@@ -941,6 +941,21 @@ body.cursor-view .cursor-ring .cursor-label {
   font-size: 16.5px;
 }
 
+.case-figure {
+  min-width: 0;
+  margin: 0;
+}
+
+.case-figure img {
+  width: 100%;
+  height: auto;
+}
+
+.case-figure figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+}
+
 .case-body h3 {
   font-family: var(--font-serif);
   font-style: italic;

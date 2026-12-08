@@ -7,7 +7,7 @@
     <title>divit: Corporate Website Revamp · Joe Chan</title>
     <meta
       name="description"
-      content="Case study: revamping divit&#x27;s corporate website. Reported outcomes across divit initiatives included an SEO score increase from 73 to 93 and 30% more merchant signups."
+      content="How I redesigned and built divit's WordPress site around merchant payment integrations and the places members could earn and spend miles."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -49,14 +49,14 @@
           <span class="case-kicker">divit · Fintech · Web design</span>
           <h1 class="case-title">Updating divit's corporate website.</h1>
           <p class="case-intro">
-            divit had grown, but its website still had outdated messaging and
-            branding, and some products were missing. I led the revamp from
-            stakeholder workshops through to the WordPress build.
+            A merchant visiting divit needed to know if its payment service would work
+            with their store. A member wanted to know where they could pay and earn miles.
+            I redesigned the corporate website around those two journeys and built it in WordPress.
           </p>
           <div class="case-meta">
             <div>
               <span class="meta-label">Role</span>
-              <p>UX Designer: research, IA, UI, WordPress build</p>
+              <p>UX Designer · Research, IA, UI and WordPress implementation</p>
             </div>
             <div>
               <span class="meta-label">Duration</span>
@@ -72,7 +72,7 @@
             </div>
           </div>
           <a class="flow-library-link" href="flows.html?case=divit-website">
-            <span>Explore the screen-flow library</span>
+            <span>Explore the sitemaps and website designs</span>
             <span aria-hidden="true">View flow →</span>
           </a>
         </div>
@@ -80,158 +80,83 @@
 
       <section class="case-section">
         <div class="container">
-          <h2 class="reveal">The problem</h2>
+          <h2 class="reveal">What the old homepage missed</h2>
           <div class="case-body reveal">
-            <p>
-              New features were launching before the website could explain them.
-              Prospective merchants were seeing outdated branding and messaging, with
-              no information about some newly released products.
-            </p>
-            <p class="case-quote">
-              For prospective B2B merchants, the corporate website was their first
-              experience of divit's products.
-            </p>
+            <p>The old homepage introduced a buy-now-pay-later product. By the time I started the redesign, divit also offered payments through Hong Kong's Faster Payment System (FPS), e-commerce integrations and a miles programme. A merchant considering divit for their store and a member looking for somewhere to spend miles both landed on that same introduction.</p>
+            <p>I ran a kickoff workshop with the product owners and stakeholders to agree on what the site needed to do. Merchant acquisition came first. For an early payments business, each new merchant also gives members another place to use the service. We still needed a visible route for those members, including people who already had an account.</p>
+            <a href="../assets/img/webflow-cases/corporate/home-before-after.webp"><img src="../assets/img/webflow-cases/corporate/home-before-after.webp" alt="Old homepage leading with buy now, pay later beside the redesigned homepage explaining merchant payment savings" loading="lazy" decoding="async" /></a>
           </div>
         </div>
       </section>
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">The process</h2>
+          <h2 class="reveal">Where visitors went next</h2>
           <div class="case-body reveal">
-            <h3>Discovery</h3>
-            <ul>
-              <li>Kickoff workshops with product owners and stakeholders</li>
-              <li>
-                Google Analytics review and Hotjar session recordings to find problems
-                in the existing journey
-              </li>
-              <li>
-                Proto-personas built from cross-team input and customer-service
-                feedback
-              </li>
-              <li>Focused the target audience on B2B merchants</li>
-            </ul>
-            <h3>Design</h3>
-            <ul>
-              <li>User flows for the core conversion journey</li>
-              <li>
-                Revised information architecture to put the information merchants
-                needed first
-              </li>
-              <li>
-                Three wireframe iterations; Option A was chosen because it could
-                accommodate more products
-              </li>
-              <li>Content strategy shaped together with UX writing</li>
-            </ul>
-            <h3>Testing</h3>
-            <ul>
-              <li>
-                Usability tests with participants aged 23–48 recorded 95%
-                satisfaction, with all tasks completed in under 7 minutes
-              </li>
-              <li>
-                Clarified "converted miles" vs "divit miles" with a redesigned
-                explanatory subpage
-              </li>
-            </ul>
-            <h3>Implementation</h3>
-            <ul>
-              <li>
-                Built the site from scratch in WordPress with full mobile
-                responsiveness
-              </li>
-              <li>
-                Verified interactive behaviour and monitored KPIs after launch
-              </li>
-            </ul>
+            <p>In Google Analytics, visitors often went straight from the homepage to About Us or the FAQ. Hotjar session recordings let me follow those journeys page by page. The visits didn't tell me exactly what someone was thinking, so I also reviewed website complaints in the customer-service inbox. I brought the gaps in the existing product information back to the team.</p>
+            <p>I asked sales, marketing and business development who they expected to reach and what those people already knew about divit. I used their experience to sketch working profiles for a business director evaluating the product, a shopper looking for ways to earn or spend miles, and an investor trying to understand the business. These were assumptions to work through with the team. They helped us decide what information each audience should see first.</p>
+            <a class="case-visit" href="flows.html?case=divit-website#flow-divit-website-discovery">See the workshop board and working profiles →</a>
           </div>
         </div>
       </section>
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">The solution</h2>
+          <h2 class="reveal">Two ways into divit</h2>
           <div class="case-body reveal">
-            <ul>
-              <li>
-                <strong>Separate business and member sections</strong> can accommodate new products as they launch.
-              </li>
-              <li>
-                <strong>Navigation with room to grow</strong> supports new products and marketing campaigns.
-              </li>
-              <li>
-                <strong>Slider-based miles conversion</strong> with a clear
-                dual-column view of converted vs unconverted miles
-              </li>
-              <li>
-                <strong>Clearer calls to action</strong> use descriptive headings and place login and signup links within the relevant
- journeys.
-              </li>
-              <li>
-                <strong>Members can read about miles</strong> on a dedicated explanatory subpage.
-              </li>
-            </ul>
+            <p>I audited the existing pages and products before drawing the new sitemap. The old menu listed how divit works, who we are, careers and contact. New products had no obvious home. I split the navigation into Business and Members and kept support, signup and login within reach across the site.</p>
+            <h3>A merchant evaluating a payment integration</h3>
+            <p>From Business, a merchant can open payment solutions, choose their store platform and read the relevant product page. For a Shopify merchant, that means seeing how FPS fits their checkout and then contacting sales about integration. WooCommerce has its own place under payment solutions. The newsroom and contact pages also give prospective partners and investors a way to learn about the company.</p>
+            <h3>A member deciding where to pay</h3>
+            <p>Members start with a different question. They can find participating merchants, open Shop by divit, or learn how to pay with FPS and spend their miles. The payment guide includes bank-specific instructions for scanning a QR code or importing one on the same phone. The business and member menus share a structure, but the next action reflects what each visitor came to do.</p>
+            <a href="../assets/img/webflow-cases/corporate/revised-sitemap.webp"><img src="../assets/img/webflow-cases/corporate/revised-sitemap.webp" alt="Revised sitemap branching into Business payment integrations and Members earning, shopping and spending pages, with shared support, signup and login" loading="lazy" decoding="async" /></a>
           </div>
         </div>
       </section>
 
-      <section
-        class="design-snapshot"
-        aria-labelledby="website-snapshot-title"
-        data-surface="dark"
-        style="--snapshot-signal: #f2b51f"
-      >
+      <section class="case-section case-section--flush">
+        <div class="container">
+          <h2 class="reveal">Finding a layout that could grow</h2>
+          <div class="case-body reveal">
+            <p>I drew several wireframes and narrowed them to three layout directions for review with the product owners and internal stakeholders. We chose a banner-led page with full-width sections and grids. The banner gives each page a clear subject. A section can explain one payment option in detail, while a grid works for a growing set of merchants or offers. A new campaign can sit in its own section without changing how visitors find a product.</p>
+            <a href="../assets/img/webflow-cases/corporate/wireframes.webp"><img src="../assets/img/webflow-cases/corporate/wireframes.webp" alt="Wireframes for a miles catalogue, a business landing page and a merchant directory showing the shared navigation and different content arrangements" loading="lazy" decoding="async" /></a>
+            <p>I worked with Abby, our visual designer, on banners, illustrations and product graphics. I drafted the copy for every page and put it on a Miro board with the designs. Reviewing the words in place let product owners check what we were promising a merchant or member before I built the pages.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="design-snapshot" aria-labelledby="website-snapshot-title" data-surface="dark" style="--snapshot-signal: #f2b51f">
         <div class="snapshot-inner">
           <div class="snapshot-head reveal">
-            <h2 id="website-snapshot-title">Explaining the products on desktop and mobile.</h2>
-            <p>
-              The responsive website explains the payment products to merchants and
-              members, with space for new products.
-            </p>
+            <h2 id="website-snapshot-title">The finished website.</h2>
+            <p>The merchant homepage explains payment options. The member pages show where people can pay and what they can do with their miles.</p>
           </div>
           <div class="snapshot-board snapshot-board--single reveal">
             <figure class="snapshot-frame">
-              <div class="snapshot-media">
-                <img
-                  width="2400"
-                  height="1350"
-                  src="../assets/img/thumb-website.jpg"
-                  alt="divit corporate website design presented across desktop, tablet and mobile"
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <figcaption data-mark="A">
-                <span><strong>Desktop, tablet and mobile layouts.</strong> Each layout keeps the product explanation, merchant benefits and conversion prompts in the same order of importance.</span>
-              </figcaption>
+              <div class="snapshot-media"><a href="../assets/img/webflow-cases/corporate/business-member-pages.webp"><img src="../assets/img/webflow-cases/corporate/business-member-pages.webp" width="1920" height="1080" alt="Five finished pages covering how divit works, participating merchants, the business homepage, spending miles and contact options" loading="lazy" decoding="async" /></a></div>
+              <figcaption data-mark="A"><span><strong>Merchant and member pages.</strong> The centre page leads with a merchant benefit. The directory and spending pages give members somewhere to go next. <a href="../assets/img/webflow-cases/corporate/business-homepage.webp"><strong>View the full business homepage →</strong></a></span></figcaption>
+            </figure>
+            <figure class="snapshot-frame">
+              <div class="snapshot-media"><a href="../assets/img/webflow-cases/corporate/campaign-payment-integration.webp"><img src="../assets/img/webflow-cases/corporate/campaign-payment-integration.webp" width="1920" height="1080" alt="Giveaway campaign, illustrated bank payment instructions and the Shopify FPS integration page" loading="lazy" decoding="async" /></a></div>
+              <figcaption data-mark="B"><span><strong>Three different reasons to visit.</strong> A campaign explains how to enter, a payment guide walks through the bank screens, and a Shopify merchant can go from the integration details to a sales enquiry.</span></figcaption>
+            </figure>
+            <figure class="snapshot-frame">
+              <div class="snapshot-media"><img src="../assets/img/thumb-website.jpg" width="2400" height="1350" alt="The redesigned divit website on desktop, tablet and phone" loading="lazy" decoding="async" /></div>
+              <figcaption data-mark="C"><span><strong>Responsive layouts.</strong> Product explanations, merchant discovery and member shopping across three screen sizes.</span></figcaption>
             </figure>
           </div>
         </div>
       </section>
 
-      <section class="case-section case-section--flush">
+      <section class="case-section">
         <div class="container">
-          <h2 class="reveal">Reported outcomes across divit initiatives</h2>
+          <h2 class="reveal">Building and measuring the site</h2>
           <div class="case-body reveal">
+            <p>I built the approved designs in WordPress from scratch and tracked work in JIRA over four sprints. I checked layouts at mobile sizes and verified the interactive behaviour as I implemented each page. After launch, I reviewed which pages visitors came from, where they went next, form submissions and drop-off. Event triggers, goal completions and search queries helped me follow those paths beyond a simple page-view count.</p>
             <div class="outcome-grid">
-              <div class="outcome-card">
-                <div class="stat-value">73→93</div>
-                <p>SEO score</p>
-              </div>
-              <div class="outcome-card">
-                <div class="stat-value">+30%</div>
-                <p>Merchant signups</p>
-              </div>
-              <div class="outcome-card">
-                <div class="stat-value">+20%</div>
-                <p>Shop-by-divit traffic</p>
-              </div>
-              <div class="outcome-card">
-                <div class="stat-value">95%</div>
-                <p>Usability-test satisfaction</p>
-              </div>
+              <div class="outcome-card"><div class="stat-value">73→93</div><p>SEO score before and after implementation</p></div>
+              <div class="outcome-card"><div class="stat-value">30%</div><p>Of new merchant signups came via the corporate site</p></div>
+              <div class="outcome-card"><div class="stat-value">20%</div><p>Of visitors continued to Shop by divit</p></div>
             </div>
           </div>
         </div>

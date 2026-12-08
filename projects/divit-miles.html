@@ -56,7 +56,7 @@
           <div class="case-meta">
             <div>
               <span class="meta-label">Role</span>
-              <p>UX/UI Designer: research, product flows, UI, testing</p>
+              <p>UX/UI Designer · research, flows, UI and testing</p>
             </div>
             <div>
               <span class="meta-label">Duration</span>
@@ -67,8 +67,8 @@
               <p>Account linking · conversion · recovery</p>
             </div>
             <div>
-              <span class="meta-label">Release</span>
-              <p>50+ product states · reusable components</p>
+              <span class="meta-label">Product coverage</span>
+              <p>50+ screens across the wider app</p>
             </div>
           </div>
           <a class="flow-library-link" href="flows.html?case=divit-miles">
@@ -80,16 +80,20 @@
 
       <section class="case-section">
         <div class="container">
-          <h2 class="reveal">The problem</h2>
+          <h2 class="reveal">A reward worth signing up for</h2>
           <div class="case-body reveal">
             <p>
-              Members could look up their divit balance and still wonder how
-              many Asia Miles they'd receive. They also needed to check which
-              account would receive the miles and recover if linking failed.
+              A shopper could choose divit at a merchant checkout, pay through Hong Kong’s
+              Faster Payment System and earn miles on that purchase. Joining divit gave the
+              shopper somewhere to keep those miles. The next question was what they could
+              actually do with them. For someone saving for a flight, the answer depended on
+              being able to move their rewards into an existing Asia Miles account.
             </p>
-            <p class="case-quote">
-              I kept the balance and destination visible and gave members
-              one amount to edit before confirming in divit.
+            <p>
+              I opened the project with a workshop for the product owner and stakeholders. We
+              agreed that the priority was a first transfer a new member could complete on their
+              phone. A trip goal on the home screen would give members a reason to come back and
+              check their balance. We planned the work in Jira across three sprints over six weeks.
             </p>
           </div>
         </div>
@@ -97,88 +101,167 @@
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">The process</h2>
+          <h2 class="reveal">What other rewards apps taught us</h2>
           <div class="case-body reveal">
-            <h3>Research &amp; discovery</h3>
-            <ul>
-              <li>
-                Compared how American Express, HSBC and Standard Chartered
-                explain account linking and conversion
-              </li>
-              <li>
-                Used Hotjar heatmaps to see where attention dropped in
-                the existing journeys
-              </li>
-              <li>
-                Mapped where a mistake would interrupt the flow, from signing up
-                and linking an account to confirming or recovering a transfer
-              </li>
-            </ul>
-            <h3>Strategy</h3>
-            <ul>
-              <li>
-                Showed the divit balance and converted amount separately so
-                members could see what they'd use and what they'd receive
-              </li>
-              <li>
-                Kept linking and conversion in the app so members could move
-                from setting up an account to using it in the same flow
-              </li>
-            </ul>
-            <h3>Working with Cathay Pacific's marketing team</h3>
             <p>
-              I worked with Cathay Pacific's marketing team on the visual
-              branding, tone of voice and Asia Miles conversion details. We agreed
-              how to present the partnership and explain the transfer in divit.
-              I carried those decisions into the linking and conversion screens,
-              including the review, confirmation and error messages.
+              I reviewed research on payment habits and watched Hotjar recordings of people
+              navigating divit. We compared how American Express, HSBC and Standard Chartered
+              handled Asia Miles conversion. Our
+              matrix checked practical details such as whether someone could finish on a phone,
+              choose a small amount and see how many miles were available to transfer.
             </p>
-            <h3>Design</h3>
-            <ul>
-              <li>
-                Mapped new-member registration, Asia Miles linking, conversion
-                and failure-recovery states
-              </li>
-              <li>
-                Compared three wireframe directions and chose a layout that
-                separated the amount field from the linked Asia Miles account
-              </li>
-              <li>
-                Designed more than 50 screens and states from reusable
-                components, including cases where a member needed to try again
-              </li>
-            </ul>
-            <h3>Testing &amp; iteration</h3>
-            <ul>
-              <li>
-                Five participants aged 23 to 48 tested the flow. The task took
-                6m 32s on average and the test recorded 95% satisfaction.
-              </li>
-              <li>
-                Participants confused "divit miles" with "converted miles".
-                I clarified the labels and added a short explanation to show
-                which miles they were using and which they would receive.
-              </li>
-            </ul>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/miles/competitor-matrix.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Comparison of conversion features at American Express, HSBC and Standard Chartered">
+                <img src="../assets/img/webflow-cases/miles/competitor-matrix.webp" width="1684" height="2000" alt="Comparison of conversion features at American Express, HSBC and Standard Chartered" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>In our comparison, all three programmes showed a balance and calculated the conversion. Only one offered a dedicated conversion area and a phone-only journey.</figcaption>
+            </figure>
+            <p>
+              I condensed the findings onto a Miro board for the product owner. Our empathy
+              mapping brought out two concerns. People lose track of the programmes they join,
+              and they want to know what their points are worth. That shaped two decisions. I
+              gave Miles its own place in the navigation and put the amount the member would
+              receive alongside the account that would receive it.
+            </p>
+            <a class="case-visit" href="flows.html?case=divit-miles#flow-divit-miles-research">See the research and product goals →</a>
           </div>
         </div>
       </section>
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">The solution</h2>
+          <h2 class="reveal">From checkout to the first transfer</h2>
           <div class="case-body reveal">
-            <ul>
-              <li>
-                <strong>In-app conversion.</strong> Members link their Asia Miles account and choose how many miles to transfer in divit.
-              </li>
-              <li>
-                <strong>A review before confirmation.</strong> Members check the divit balance, receiving account and converted amount before they transfer.
-              </li>
-              <li>
-                <strong>Trip goals.</strong> Members can work towards a destination and return to check how far their balance will take them.
-              </li>
-            </ul>
+            <p>
+              I mapped the journey from a shopper’s first divit payment. At checkout they choose
+              divit and scan the payment QR code in their banking app. Once payment succeeds,
+              they get a receipt and an invitation to join divit. Signing up and setting a PIN
+              takes them to the member home, where they can check their new balance.
+            </p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/miles/new-member-flow.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Journey map from merchant checkout and FPS payment through registration, linking and transfer confirmation">
+                <img src="../assets/img/webflow-cases/miles/new-member-flow.webp" width="1920" height="1125" alt="Journey map from merchant checkout and FPS payment through registration, linking and transfer confirmation" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>The payment branch comes before sign-up. A failed payment needs a different response from a failed account link later in the journey.</figcaption>
+            </figure>
+            <p>
+              A returning member can go straight to Miles in the main navigation. From there
+              they choose Spend or Convert. I kept transactions under Activity and account
+              settings under Profile, including removal of a linked account. Members could get
+              to conversion without having to know where their account settings lived.
+            </p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/miles/navigation-map.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Navigation map showing Miles, Convert and Spend alongside Home, Shop, Activities and Profile">
+                <img src="../assets/img/webflow-cases/miles/navigation-map.webp" width="1920" height="1065" alt="Navigation map showing Miles, Convert and Spend alongside Home, Shop, Activities and Profile" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>The Miles entry brings the two ways to use rewards together. Home still shows the balance and the member’s trip goal.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section case-section--flush">
+        <div class="container">
+          <h2 class="reveal">Three ways into conversion</h2>
+          <div class="case-body reveal">
+            <p>
+              I drew three wireframe routes around the same constraint. A member had to be able
+              to link their Asia Miles account inside divit, so they could continue with the
+              transfer in the same session.
+            </p>
+            <p>
+              Option A put Spend and Convert behind a central Miles button and gave reward
+              programmes their own selection screen. Option B placed both actions above the
+              balance on Home. Option C led with a conversion card and let the member add an
+              account from the programme list. The product owner chose A because the structure
+              left room to add features as the app grew. In the next iteration I added a Miles
+              label beneath the navigation icon so its purpose was clearer before the first tap.
+            </p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/miles/option-a.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Approved wireframes for opening Miles, choosing Convert and selecting a reward programme">
+                <img src="../assets/img/webflow-cases/miles/option-a.webp" width="2400" height="1350" alt="Approved wireframes for opening Miles, choosing Convert and selecting a reward programme" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>Option A. The central navigation opens a choice between spending miles and converting them.</figcaption>
+            </figure>
+            <a class="case-visit" href="flows.html?case=divit-miles#flow-divit-miles-wireframes">Compare the three wireframe directions →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section case-section--flush">
+        <div class="container">
+          <h2 class="reveal">Link, choose an amount and confirm</h2>
+          <div class="case-body reveal">
+            <h3>Make the receiving account recognisable</h3>
+            <p>
+              I worked directly with Cathay Pacific’s marketing team on the partnership
+              branding, tone of voice and Asia Miles conversion details. Together we agreed how
+              to name the programmes and explain the transfer. I carried those decisions into
+              the linking form and the messages members would see before and after confirming.
+            </p>
+            <p>
+              A first-time member selects Asia Miles, enters the name on the membership and adds
+              their member number. The form reminds them that their names in the two programmes
+              must match. Once linked, the account appears on the amount screen, so the member
+              can check the destination while choosing how much to move.
+            </p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/miles/link-and-amount.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Asia Miles selection, account details and amount screens with editable input and slider">
+                <img src="../assets/img/webflow-cases/miles/link-and-amount.webp" width="2400" height="1350" alt="Asia Miles selection, account details and amount screens with editable input and slider" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>The linked programme stays beside the amount. Members can enter a number or use the slider to select an amount up to their available balance.</figcaption>
+            </figure>
+            <h3>Give the transfer a clear ending</h3>
+            <p>
+              The review screen brings the divit account, the receiving Asia Miles account and
+              both amounts together. The confirmation screen repeats the transfer details and
+              adds the date and remaining divit balance. From there members can return home or
+              convert more miles.
+            </p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/miles/review-and-receipt.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Review and success designs showing the accounts, amounts, transfer date and remaining miles">
+                <img src="../assets/img/webflow-cases/miles/review-and-receipt.webp" width="2400" height="1350" alt="Review and success designs showing the accounts, amounts, transfer date and remaining miles" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>The same details appear on either side of confirmation, making it possible to check exactly what went through.</figcaption>
+            </figure>
+            <h3>Design the interrupted journey</h3>
+            <p>
+              An account link can fail even when the member has found the right screen. I
+              designed a failed-link state with Back and Help, a prompt for someone who cancels
+              a conversion, and a PIN retry screen with a recovery link. The wider product had
+              over 50 screens across sign-up, authentication and its main features. I helped
+              build the component library so the same actions and feedback could be reused
+              across them.
+            </p>
+            <a class="case-visit" href="flows.html?case=divit-miles#flow-divit-miles-recovery">See the recovery states →</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section case-section--flush">
+        <div class="container">
+          <h2 class="reveal">What changed in testing</h2>
+          <div class="case-body reveal">
+            <p>
+              Five participants aged 23 to 48 tried the journey. Everyone finished within the
+              seven-minute target, with an average time of 6 minutes 32 seconds. One participant
+              needed extra time to recover their Asia Miles login. Three were unsure what the
+              two balances meant, even though they could complete the transfer.
+            </p>
+            <p>
+              The total on Home included miles earned by paying with divit and miles brought in
+              from other loyalty programmes. Both could be spent, but only miles earned with
+              divit could be converted out. A two-column balance showed the amounts without
+              explaining that rule. I added an explanation beside the total, with definitions
+              and a small table showing which miles could be spent or converted.
+            </p>
+            <figure class="case-figure">
+              <a href="../assets/img/webflow-cases/miles/balance-explainer.webp" target="_blank" rel="noopener" aria-label="Open full-size image: Balance explanation distinguishing divit miles from miles brought in from loyalty partners">
+                <img src="../assets/img/webflow-cases/miles/balance-explainer.webp" width="1732" height="1732" alt="Balance explanation distinguishing divit miles from miles brought in from loyalty partners" loading="lazy" decoding="async" />
+              </a>
+              <figcaption>The revised explanation answers a practical question. A member with 15,000 total miles in this example has 10,000 earned with divit and eligible for conversion.</figcaption>
+            </figure>
+            <a class="case-visit" href="https://www.figma.com/proto/f6u0fqzJoAWf5EhihqQd3W/divit---miles-conversion-flow?page-id=0%3A1&amp;node-id=1-21&amp;scaling=scale-down&amp;starting-point-node-id=1%3A21" target="_blank" rel="noopener">Explore the Figma prototype →</a>
           </div>
         </div>
       </section>
@@ -234,8 +317,9 @@
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">Reported results across divit initiatives</h2>
+          <h2 class="reveal">Usability and business outcomes</h2>
           <div class="case-body reveal">
+            <p>In the usability study, all five participants finished the assigned tasks within seven minutes. After launch, divit also reported changes in sign-ups and engagement across its initiatives. The marketing measure tracked Instagram likes and shares.</p>
             <div class="outcome-grid">
               <div class="outcome-card">
                 <div class="stat-value">+75%</div>
@@ -246,8 +330,8 @@
                 <p>Merchant sign-ups reported</p>
               </div>
               <div class="outcome-card">
-                <div class="stat-value">95%</div>
-                <p>Satisfaction in the five-person Miles test</p>
+                <div class="stat-value">6m 32s</div>
+                <p>Average task completion time in the five-person test</p>
               </div>
               <div class="outcome-card">
                 <div class="stat-value">+15%</div>
