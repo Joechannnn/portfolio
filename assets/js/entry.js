@@ -14,9 +14,7 @@
     // Once the first-paint cover has started giving the page back, a new cover would read as a flash.
     // The access gate hides the page itself, so time spent there does not count.
     var late = !gated && root.classList.contains("entry-standby") && +getComputedStyle(document.body, "::after").opacity < 1;
-    var fullEntrance = new URLSearchParams(location.search).get("entrance") === "full";
-    var deepLink = location.hash && !fullEntrance;
-    var quiet = matchMedia("(prefers-reduced-motion: reduce)").matches || deepLink || window.scrollY > 80 || late;
+    var quiet = matchMedia("(prefers-reduced-motion: reduce)").matches || window.scrollY > 80 || late;
     var standby = quiet ? null : cover();
     root.classList.remove("entry-standby");
     if (quiet) return;

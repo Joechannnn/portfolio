@@ -7,7 +7,7 @@
     <title>divit: Miles Conversion Journey · Joe Chan</title>
     <meta
       name="description"
-      content="How I designed Asia Miles account linking, amount selection and confirmation for divit, with original wireframes and usability-test findings."
+      content="Case study: designing account linking and miles conversion in the divit app. Reported outcomes across divit initiatives included 75% more member sign-ups and 95% usability-test satisfaction."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -47,11 +47,11 @@
       <section class="case-hero">
         <div class="container">
           <span class="case-kicker">divit · Fintech · Product experience</span>
-          <h1 class="case-title">Converting divit miles to Asia Miles.</h1>
+          <h1 class="case-title">Making miles conversion easier to follow.</h1>
           <p class="case-intro">
-            Members can turn rewards from everyday payments into Asia Miles.
-            I designed and tested the journey in divit, from linking a rewards
-            account to checking what transferred and what was left.
+            divit members can turn rewards from everyday payments into Asia Miles.
+            I designed and tested the in-app journey, from linking an account
+            to checking how many miles moved and what was left.
           </p>
           <div class="case-meta">
             <div>
@@ -67,12 +67,12 @@
               <p>Account linking · conversion · recovery</p>
             </div>
             <div>
-              <span class="meta-label">Design output</span>
+              <span class="meta-label">Release</span>
               <p>50+ product states · reusable components</p>
             </div>
           </div>
           <a class="flow-library-link" href="flows.html?case=divit-miles">
-            <span>Explore the original wireframes and final UI</span>
+            <span>Explore the screen-flow library</span>
             <span aria-hidden="true">View flow →</span>
           </a>
         </div>
@@ -80,72 +80,105 @@
 
       <section class="case-section">
         <div class="container">
-          <h2 class="reveal">Which miles are moving?</h2>
+          <h2 class="reveal">The problem</h2>
           <div class="case-body reveal">
             <p>
-              I compared linking and conversion in American Express, HSBC and
-              Standard Chartered, and used Hotjar heatmaps to look for hesitation
-              in existing journeys. I mapped where it would be costly to guess,
-              especially when linking an account, choosing an amount or checking
-              the transfer.
+              Members could look up their divit balance and still wonder how
+              many Asia Miles they'd receive. They also needed to check which
+              account would receive the miles and recover if linking failed.
             </p>
-            <p>
-              In a usability test with five participants aged 23 to 48, people
-              confused “divit miles” with “converted miles”. I clarified the labels
-              and added a short explanation. The test recorded 95% satisfaction
-              and an average task time of 6m 32s.
+            <p class="case-quote">
+              I kept the balance and destination visible and gave members
+              one amount to edit before confirming in divit.
             </p>
           </div>
         </div>
       </section>
 
-      <section class="design-snapshot" aria-labelledby="miles-iteration-title"
-        data-surface="dark" style="--snapshot-signal: #f5be22">
-        <div class="snapshot-inner">
-          <div class="snapshot-head reveal">
-            <h2 id="miles-iteration-title">One amount to enter</h2>
-            <p>I compared three wireframe directions. The later version separates the amount field from the receiving account.</p>
-          </div>
-          <div class="snapshot-board reveal">
-            <figure class="snapshot-frame snapshot-frame--portrait">
-              <div class="snapshot-media">
-                <img src="../assets/img/divit/miles/early-conversion.webp" width="750" height="1624"
-                  alt="Early wireframe with two identical-looking amount boxes under the divit and Asia Miles icons"
-                  loading="lazy" decoding="async" />
-              </div>
-              <figcaption data-mark="A"><span><strong>Earlier wireframe.</strong> Both amounts sit in boxes that look alike, with an arrow showing which way the miles move.</span></figcaption>
-            </figure>
-            <figure class="snapshot-frame snapshot-frame--detail snapshot-frame--portrait">
-              <div class="snapshot-media">
-                <img src="../assets/img/divit/miles/enter-amount.webp" width="750" height="1624"
-                  alt="Later wireframe with one amount field and a separate Asia Miles destination row, with the account reference obscured"
-                  loading="lazy" decoding="async" />
-              </div>
-              <figcaption data-mark="B"><span><strong>Later wireframe.</strong> The member enters one amount. The linked Asia Miles row shows the destination and what it will receive.</span></figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="case-section">
+      <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">Before and after the transfer</h2>
+          <h2 class="reveal">The process</h2>
           <div class="case-body reveal">
+            <h3>Research &amp; discovery</h3>
+            <ul>
+              <li>
+                Compared how American Express, HSBC and Standard Chartered
+                explain account linking and conversion
+              </li>
+              <li>
+                Used Hotjar heatmaps to see where attention dropped in
+                the existing journeys
+              </li>
+              <li>
+                Mapped where a mistake would interrupt the flow, from signing up
+                and linking an account to confirming or recovering a transfer
+              </li>
+            </ul>
+            <h3>Strategy</h3>
+            <ul>
+              <li>
+                Showed the divit balance and converted amount separately so
+                members could see what they'd use and what they'd receive
+              </li>
+              <li>
+                Kept linking and conversion in the app so members could move
+                from setting up an account to using it in the same flow
+              </li>
+            </ul>
+            <h3>Working with Cathay Pacific's marketing team</h3>
             <p>
-              On review, the member checks the source, the linked Asia Miles
-              account and the amount before confirming. The receipt shows how
-              many miles moved and the balance left in divit. I also designed
-              account linking, trip goals and recovery when something goes wrong.
+              I worked with Cathay Pacific's marketing team on the visual
+              branding, tone of voice and Asia Miles conversion details. We agreed
+              how to present the partnership and explain the transfer in divit.
+              I carried those decisions into the linking and conversion screens,
+              including the review, confirmation and error messages.
             </p>
-            <a class="case-visit" href="flows.html?case=divit-miles#flow-divit-miles-conversion-review">See the review and receipt</a>
-            <h3>Working with Cathay Pacific’s marketing team</h3>
-            <p>
-              I worked directly with the team on the visual branding, tone
-              of voice and Asia Miles conversion details. We agreed how to
-              describe the partnership and transfer in divit. I applied that
-              guidance to linking, review, confirmation and error messages.
-              The design covered more than 50 states using reusable components.
-            </p>
+            <h3>Design</h3>
+            <ul>
+              <li>
+                Mapped new-member registration, Asia Miles linking, conversion
+                and failure-recovery states
+              </li>
+              <li>
+                Compared three wireframe directions and chose a layout that
+                separated the amount field from the linked Asia Miles account
+              </li>
+              <li>
+                Designed more than 50 screens and states from reusable
+                components, including cases where a member needed to try again
+              </li>
+            </ul>
+            <h3>Testing &amp; iteration</h3>
+            <ul>
+              <li>
+                Five participants aged 23 to 48 tested the flow. The task took
+                6m 32s on average and the test recorded 95% satisfaction.
+              </li>
+              <li>
+                Participants confused "divit miles" with "converted miles".
+                I clarified the labels and added a short explanation to show
+                which miles they were using and which they would receive.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section case-section--flush">
+        <div class="container">
+          <h2 class="reveal">The solution</h2>
+          <div class="case-body reveal">
+            <ul>
+              <li>
+                <strong>In-app conversion.</strong> Members link their Asia Miles account and choose how many miles to transfer in divit.
+              </li>
+              <li>
+                <strong>A review before confirmation.</strong> Members check the divit balance, receiving account and converted amount before they transfer.
+              </li>
+              <li>
+                <strong>Trip goals.</strong> Members can work towards a destination and return to check how far their balance will take them.
+              </li>
+            </ul>
           </div>
         </div>
       </section>
@@ -158,10 +191,10 @@
       >
         <div class="snapshot-inner">
           <div class="snapshot-head reveal">
-            <h2 id="miles-snapshot-title">The member balance across devices</h2>
+            <h2 id="miles-snapshot-title">The member balance across devices.</h2>
             <p>
-              The finished entry screens put the balance and rewards actions
-              near the top on desktop and mobile.
+              The member home makes the miles balance easy to spot when
+              someone returns to check their rewards.
             </p>
           </div>
           <div class="snapshot-board reveal">
@@ -177,7 +210,7 @@
                 />
               </div>
               <figcaption data-mark="A">
-                <span><strong>Consistent desktop and mobile screens.</strong> The rewards balance and conversion action keep the same hierarchy on desktop and mobile.</span>
+                <span><strong>Responsive member home.</strong> The balance stays near the top of the screen across desktop, tablet and mobile.</span>
               </figcaption>
             </figure>
             <figure class="snapshot-frame snapshot-frame--detail">
@@ -186,13 +219,13 @@
                   width="1200"
                   height="800"
                   src="../assets/img/divit-thumbnails.png"
-                  alt="Finished mobile member home showing the total miles balance and reward offers"
+                  alt="divit member states separating balance, earned miles and converted miles"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
               <figcaption data-mark="B">
-                <span><strong>Mobile entry.</strong> The total miles balance sits above the member’s reward offers.</span>
+                <span><strong>Mobile entry.</strong> The miles balance sits above reward offers, just below the greeting.</span>
               </figcaption>
             </figure>
           </div>
@@ -201,7 +234,7 @@
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">Reported outcomes across divit initiatives</h2>
+          <h2 class="reveal">Reported results across divit initiatives</h2>
           <div class="case-body reveal">
             <div class="outcome-grid">
               <div class="outcome-card">
@@ -211,6 +244,10 @@
               <div class="outcome-card">
                 <div class="stat-value">+30%</div>
                 <p>Merchant sign-ups reported</p>
+              </div>
+              <div class="outcome-card">
+                <div class="stat-value">95%</div>
+                <p>Satisfaction in the five-person Miles test</p>
               </div>
               <div class="outcome-card">
                 <div class="stat-value">+15%</div>

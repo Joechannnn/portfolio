@@ -7,7 +7,7 @@
     <title>Inventory Operations | From Records to Daily Work · Joe Chan</title>
     <meta
       name="description"
-      content="How I redesigned BigBigAir’s inventory workspace so staff can spot shortages, find a SKU and see which replenishment orders need attention."
+      content="Case study: requirements, workflow design, GUI design and front-end development for an inventory and replenishment operations interface."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -48,68 +48,75 @@
       <section class="case-hero" data-surface="light"><div class="container">
         <span class="inventory-kicker">好大個網 · Internal operations · 2026</span>
         <h1 class="case-title">From stock records<br>to daily operations.</h1>
-        <p class="case-intro">The old inventory backend exposed stock tables, transactions and flags. Operations staff needed to know what was running low and which order to check next. As UX Designer at Kolorbox Ltd, I defined those workflows, designed the interface and built the front end for BigBigAir.</p>
+        <p class="case-intro">As UX Designer at Kolorbox Ltd, I redesigned BigBigAir's inventory tools so staff could see what was running low and which orders to check next. I defined the workflows, designed the interface and built the front end.</p>
         <div class="case-meta">
-          <div><span class="meta-label">Role</span><p>UX/UI design · Front-end development</p></div>
+          <div><span class="meta-label">Role</span><p>Product design · Front-end development</p></div>
           <div><span class="meta-label">Platform</span><p>Internal web application</p></div>
           <div><span class="meta-label">Scope</span><p>Requirements · flows · GUI · implementation</p></div>
           <div><span class="meta-label">Status</span><p>Completed interface · in use</p></div>
         </div>
-        <a class="flow-library-link" href="flows.html?case=inventory"><span>Explore the inventory screens</span><span aria-hidden="true">View screens →</span></a>
-        <p class="inventory-note">The screens reproduce the reference and finished layouts with fictional products, suppliers, quantities and order details.</p>
+        <a class="flow-library-link" href="flows.html?case=inventory"><span>Inspect the interface views</span><span aria-hidden="true">View screens →</span></a>
+        <p class="inventory-note">The screens recreate the reference and finished layouts with fictional products, suppliers, quantities and order details.</p>
       </div></section>
 
-      <section class="inventory-evolution" id="inventory-before-after" data-surface="light"><div class="container">
-        <h2>Spot shortages before opening a record</h2>
+      <figure class="inventory-hero" data-surface="dark">
+        <a href="../assets/img/inventory/overview.webp" target="_blank" rel="noopener" aria-label="Open anonymised inventory overview image"><img width="2160" height="1875" src="../assets/img/inventory/overview.webp" alt="Recreated inventory dashboard with sample stock totals, supplier selector, status filters and grouped products"></a>
+        <figcaption><span>Inventory overview · the finished interface structure</span><span>Portfolio recreation / fictional data</span></figcaption>
+      </figure>
+
+      <section class="case-section" data-surface="light"><div class="container">
+        <h2 class="reveal">The starting point</h2><div class="case-body reveal">
+          <p>The reference backend showed stock tables, restock orders, transactions and notification flags. To find a shortage, staff had to pick out the relevant rows in a long list of product records.</p>
+          <p>I used the same stock records to answer two daily questions up front. Which products need replenishing? Which orders are already in progress?</p>
+          <p class="case-quote">Staff can see which products need attention before opening an individual record.</p>
+        </div>
+      </div></section>
+
+      <section class="inventory-evolution" data-surface="light"><div class="container">
+        <h2>Reference and<br>completed interfaces</h2>
         <div class="inventory-comparison">
-          <figure>
-            <span class="label">Reference backend</span>
-            <a href="../assets/img/inventory/legacy.webp" target="_blank" rel="noopener" aria-label="Open full-size reference backend image in a new tab"><img loading="lazy" width="2160" height="1650" src="../assets/img/inventory/legacy.webp" alt="Recreated reference backend with an inventory table, transaction links and separate notification flags"></a>
-            <figcaption><strong>Staff start with a list of records</strong>Stock counts sit beside internal identifiers and technical flags. Staff have to work out which rows need attention.</figcaption>
-          </figure>
-          <figure>
-            <span class="label">Finished inventory workspace</span>
-            <a href="../assets/img/inventory/overview.webp" target="_blank" rel="noopener" aria-label="Open full-size finished inventory workspace in a new tab"><img loading="lazy" width="2160" height="1875" src="../assets/img/inventory/overview.webp" alt="Recreated workspace with summary cards for stock, shortages and outstanding orders, followed by filters and grouped products"></a>
-            <figcaption><strong>The summary puts shortages up front</strong>I placed products that need replenishment next to orders already in progress. From there, staff can filter by supplier or stock status and open a product group.</figcaption>
-          </figure>
+          <figure><span class="label">01 / Reference structure</span><a href="../assets/img/inventory/legacy.webp" target="_blank" rel="noopener" aria-label="Open recreated legacy backend image"><img loading="lazy" width="2160" height="1650" src="../assets/img/inventory/legacy.webp" alt="Anonymous recreation of a dense administrative table with transaction links and separate flags"></a><figcaption><strong>Organised around records.</strong>Staff have to scan stock counts alongside internal identifiers, transaction links and technical flags. This recreation uses fictional data.</figcaption></figure>
+          <figure><span class="label">02 / Completed GUI structure</span><a href="../assets/img/inventory/overview.webp" target="_blank" rel="noopener" aria-label="Open recreated finished dashboard"><img loading="lazy" width="2160" height="1875" src="../assets/img/inventory/overview.webp" alt="Inventory GUI recreation organising the same type of work around summaries, status filters and product groups"></a><figcaption><strong>Organised around tasks.</strong>Stock counts and outstanding replenishment sit at the top. Staff can narrow the list by supplier or stock status, then open a product group.</figcaption></figure>
         </div>
       </div></section>
 
       <section class="case-section" data-surface="light"><div class="container">
-        <h2 class="reveal">What changed after staff feedback</h2><div class="case-body reveal">
-          <p>I shortened the explanatory copy and made product groups easier to tell apart from individual SKUs. I also used a stock distribution chart for the overview and named status badges for individual records. Staff can scan overall stock levels and still see the quantity and status of the item they open.</p>
-          <p>The wider interface covers allocating stock to self-pickup, shipping and market events. I designed suggested order quantities for replenishment and bulk updates for editing several stock records together.</p>
+        <h2 class="reveal">Requirements and workflow</h2><div class="case-body reveal">
+          <p>I organised the interface around the jobs staff do when they open the stock workspace.</p>
+          <ol class="inventory-steps">
+            <li><span>01 / Assess</span><strong>Read stock health</strong><p>See overall availability, shortages and replenishment in progress.</p></li>
+            <li><span>02 / Inspect</span><strong>Find the right SKU</strong><p>Narrow by supplier, stock status or search, then open a product group.</p></li>
+            <li><span>03 / Progress</span><strong>Follow replenishment</strong><p>Keep order preparation, incoming checks and completed work distinct.</p></li>
+          </ol>
+          <p>I used the team's everyday terms in navigation, including 庫存摘要 and 庫存管理. Staff can check the summary before drilling down to individual records.</p>
+          <p>The wider GUI work also covered allocating stock to self-pickup, shipping and market events, with suggested order quantities for replenishment. I designed bulk-update screens for revising several stock records together.</p>
         </div>
       </div></section>
 
       <section class="inventory-detail" data-surface="dark"><div class="container">
-        <div>
-          <h2>Keep the next action beside the SKU</h2>
-          <p>Product groups keep the list short. When staff expand a group, they can see each SKU, available quantity and action together.</p>
-          <p>I paired colour and icons with the labels <span lang="zh-HK">充裕</span> (in stock), <span lang="zh-HK">少量</span> (low stock) and <span lang="zh-HK">缺貨</span> (out of stock). The row can show an existing order reference alongside the replenishment action, so staff can check what's already in progress.</p>
-        </div>
-        <figure>
-          <a href="../assets/img/inventory/detail.webp" target="_blank" rel="noopener" aria-label="Open full-size SKU detail in a new tab"><img loading="lazy" width="2160" height="1935" src="../assets/img/inventory/detail.webp" alt="Expanded product group with stock counts, worded status badges and replenishment actions beside individual SKUs"></a>
-          <figcaption>The sample low-stock row shows four available units, a named status and a pending order reference.</figcaption>
-        </figure>
+        <div><span class="label">Design decision / 01</span><h2>Overview and<br>SKU detail</h2><p>I grouped related products to make the list easier to scan. Expanding a group reveals each SKU, its available quantity and the action staff can take.</p><p>The badges pair colour and icons with 充裕, 少量 and 缺貨. For a low-stock item, staff can see an existing order reference beside the option to replenish.</p></div>
+        <figure><a href="../assets/img/inventory/detail.webp" target="_blank" rel="noopener" aria-label="Open stock detail image"><img loading="lazy" width="2160" height="1935" src="../assets/img/inventory/detail.webp" alt="Recreated expanded stock group with fictional SKU codes, healthy, low and out-of-stock states, plus replenishment actions"></a><figcaption>A / The sample low-stock row shows four available units and an order pending review.</figcaption></figure>
       </div></section>
 
       <section class="inventory-detail inventory-detail--reverse" data-surface="dark"><div class="container">
-        <div>
-          <h2>Separate preparing orders from checking deliveries</h2>
-          <p>Preparing a supplier order and checking a delivery are different jobs. I gave each its own tab and kept completed orders in a third.</p>
-          <p>Each order keeps its supplier, items and quantities beside the next action. Staff can verify the quantities for that order before they select <span lang="zh-HK">確認並發送</span> (confirm and send).</p>
-        </div>
-        <figure>
-          <a href="../assets/img/inventory/restock.webp" target="_blank" rel="noopener" aria-label="Open full-size replenishment view in a new tab"><img loading="lazy" width="2160" height="1740" src="../assets/img/inventory/restock.webp" alt="Replenishment workspace with three stages and a separate confirm-and-send action beside each supplier order"></a>
-          <figcaption>The preparation tab shows which orders are waiting for quantities to be confirmed.</figcaption>
-        </figure>
+        <div><span class="label">Design decision / 02</span><h2>Replenishment states<br>and handoffs</h2><p>Preparing an order and checking a delivery are different jobs. I gave each its own tab and kept completed orders in a third.</p><p>Each order shows the supplier, items and quantities together so staff can verify the order before selecting 確認並發送.</p></div>
+        <figure><a href="../assets/img/inventory/restock.webp" target="_blank" rel="noopener" aria-label="Open replenishment workflow image"><img loading="lazy" width="2160" height="1740" src="../assets/img/inventory/restock.webp" alt="Recreated replenishment view with three workflow tabs and fictional supplier orders"></a><figcaption>B / The preparation tab shows which orders still need a quantity check.</figcaption></figure>
       </div></section>
 
       <section class="case-section" data-surface="light"><div class="container">
-        <h2 class="reveal">What went into use</h2><div class="case-body reveal">
-          <p>I built the front end for the stock summary, supplier selector, status filters, product search and replenishment views. BigBigAir uses the completed workspace for stock checks and replenishment.</p>
-          <a class="case-visit" href="flows.html?case=inventory#flow-inventory-evidence-1">Inspect the three finished screen views →</a>
+        <h2 class="reveal">Building the front end</h2><div class="case-body reveal">
+          <p>I built the front end for the stock summary, supplier selector, status filters, product search and replenishment views.</p>
+          <p>I used red for primary actions and important quantities, neutral surfaces to separate sections, and stock labels to make exceptions recognisable.</p>
+          <p>After feedback from operations staff, I shortened the instructions and made product groups easier to distinguish from SKUs. I used distribution charts for the overview and named badges on individual records.</p>
+          <p>I kept the same stock terms in the summary, filters and SKU rows so staff could follow a status from the overview to a specific item.</p>
+        </div>
+      </div></section>
+
+      <section class="case-section case-section--flush" data-surface="light"><div class="container">
+        <h2 class="reveal">The delivered result</h2><div class="case-body reveal">
+          <p>BigBigAir uses the workspace for daily stock checks, SKU lookup and replenishment.</p>
+          <p>I haven't quantified the time saved or business impact of the redesign.</p>
+          <p class="case-credit">Visuals are portfolio recreations of the reference and finished interface. Product data, supplier identities, contact details, order references and quantities have been replaced with fictional examples.</p>
         </div>
       </div></section>
       <section class="case-next" data-surface="light"><span class="label">Next case study</span><a href="crm.html">Audience to Action: CRM →</a></section>

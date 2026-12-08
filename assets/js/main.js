@@ -112,6 +112,22 @@
       });
     });
 
+    // Stat counters
+    gsap.utils.toArray(".stat-value[data-count]").forEach(function (el) {
+      var target = parseInt(el.getAttribute("data-count"), 10);
+      var num = { v: 0 };
+      var numEl = el.querySelector(".num");
+      gsap.to(num, {
+        v: target,
+        duration: 1.6,
+        ease: "power2.out",
+        scrollTrigger: { trigger: el, start: "top 88%" },
+        onUpdate: function () {
+          if (numEl) numEl.textContent = Math.round(num.v);
+        },
+      });
+    });
+
     // Footer dots pop in
     var dots = document.querySelectorAll(".contact-dots span");
     if (dots.length) {

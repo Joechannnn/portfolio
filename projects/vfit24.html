@@ -7,7 +7,7 @@
     <title>V-FIT24: Pay by the Minute · Joe Chan</title>
     <meta
       name="description"
-      content="UX/UI case study for V-FIT24 Minutes Pay. I designed how members enter, check their charge and get help at a 24-hour gym. The service launched across three Hong Kong locations."
+      content="I designed V-FIT24's self-service gym app and staff tools for HK$1-per-minute visits. The service launched at three Hong Kong locations and brought in HK$5,000 in additional monthly revenue on average."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,13 +46,15 @@
     <main data-surface="light">
       <section class="case-hero">
         <div class="container">
-          <span class="case-kicker">V-FIT24 · Minutes Pay</span>
-          <h1 class="case-title">Pay by the minute at an unstaffed gym.</h1>
+          <span class="case-kicker">V-FIT24 · 24-hour gym · Minutes Pay</span>
+          <h1 class="case-title">Designing a gym service that charges by the minute.</h1>
           <p class="case-intro">
-            I designed Minutes Pay for a 24-hour gym where members scan in,
-            track their session and settle the bill themselves. I also designed
-            the tools staff use to open the door remotely and review disputed
-            charges.
+            I designed how members enter V-FIT24, track their gym time and
+            check the charge before leaving. I also designed the tools that
+            let staff unlock the door remotely, fix an entry record and review a
+            disputed charge. As UX/UI Designer and Product Manager, I worked
+            with the owner to define the service rules and took the design
+            through development, testing and launch.
           </p>
           <div class="case-meta">
             <div>
@@ -61,11 +63,11 @@
             </div>
             <div>
               <span class="meta-label">Platform</span>
-              <p>Member app, customer service and management tools</p>
+              <p>Member app, staff and management tools</p>
             </div>
             <div>
               <span class="meta-label">Scope</span>
-              <p>UX/UI, product rules and delivery</p>
+              <p>UX/UI · requirements · pricing · launch</p>
             </div>
             <div>
               <span class="meta-label">Status</span>
@@ -79,6 +81,87 @@
         </div>
       </section>
 
+      <section class="case-section">
+        <div class="container">
+          <h2 class="reveal">The problem</h2>
+          <div class="case-body reveal">
+            <p>
+              The owner wanted to charge HK$1 per minute at a gym with no
+              staff at the door. The app had to track entry and exit and
+              explain the price cap before members paid. A failed login or
+              dropped connection could leave someone locked out or with an
+              incorrect bill.
+            </p>
+            <p class="case-quote">
+              Members needed to see how long they’d used the gym and what
+              they’d pay. Staff needed a way to help remotely if a lock failed
+              or the access record was missing.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section case-section--flush">
+        <div class="container">
+          <h2 class="reveal">What I did</h2>
+          <div class="case-body reveal">
+            <h3>Product rules and MVP priorities</h3>
+            <ul>
+              <li>
+                I worked through the gym’s daily routines with the owner,
+                customer service, management and developers before defining
+                the requirements and flows.
+              </li>
+              <li>
+                The owner and I agreed on HK$1 a minute and a HK$120 Day Pass
+                from two hours.
+              </li>
+              <li>
+                The 2025 release covered registration, wallet, access, live
+                timing, checkout and recovery. I left trainer booking out of
+                the first release.
+              </li>
+            </ul>
+            <h3>Member app, checkout and login</h3>
+            <ul>
+              <li>
+                I designed wallet top-up, QR access and the live timer. At
+                checkout, I grouped the session times, minute rate and Day
+                Pass rule, then put the total above Confirm and unlock.
+                Members can request one more WhatsApp verification code
+                before they contact support.
+              </li>
+            </ul>
+            <h3>When access or billing goes wrong</h3>
+            <ul>
+              <li>
+                If the QR scan fails, members can type the code printed
+                underneath. If the lock fails, the error offers a retry and
+                a way to contact staff, who can unlock remotely and restore
+                a missing entry time. For fee appeals, staff check CCTV and
+                system logs, correct the time or fee when justified, and tell
+                the member what they decided.
+              </li>
+            </ul>
+            <h3>Management across locations</h3>
+            <ul>
+              <li>
+                I gave managers a view of revenue, usage and member activity
+                across locations. Customer service uses a separate view to
+                handle individual access and billing cases.
+              </li>
+            </ul>
+            <h3>Requirements review and launch</h3>
+            <p>
+              I reviewed the requirements with the owner and stakeholders,
+              handed the screens to developers and coordinated the build.
+              I ran user acceptance testing (UAT) and handled the launch
+              promotion. We went from requirements to launch in one month.
+            </p>
+          </div>
+        </div>
+      </section>
+
       <section
         class="design-snapshot"
         aria-labelledby="vfit-snapshot-title"
@@ -87,88 +170,43 @@
       >
         <div class="snapshot-inner">
           <div class="snapshot-head reveal">
-            <h2 id="vfit-snapshot-title">At the gym door</h2>
+            <h2 id="vfit-snapshot-title">Access and top-up</h2>
             <p>
-              Members can check the charge before unlocking the exit and reach
-              customer service through the app if the door won’t open.
+              Members can check their remaining minutes before entering
+              and see what a top-up buys before paying.
             </p>
           </div>
           <div class="snapshot-board reveal">
             <figure class="snapshot-frame snapshot-frame--portrait">
               <div class="snapshot-media">
                 <img
-                  width="774"
-                  height="1600"
-                  src="../assets/img/vfit24/flows/checkout.webp"
-                  alt="Checkout showing a 60-minute session, the HK$1 per minute rate, the HK$120 Day Pass and a HK$60 total above Confirm and unlock"
+                  width="430"
+                  height="889"
+                  src="../assets/img/vfit-home.png"
+                  alt="V-FIT24 member home showing door access and three pricing options"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
               <figcaption data-mark="A">
-                <span><strong>Check the charge before leaving.</strong> I put the session times, rate and Day Pass rule together so members can check how the charge was calculated. The total sits just above Confirm and unlock.</span>
+                <span><strong>Door access on the home screen.</strong> I put the minute balance at the top and the door control above the per-minute, monthly and annual plans.</span>
               </figcaption>
             </figure>
             <figure class="snapshot-frame snapshot-frame--detail snapshot-frame--portrait">
               <div class="snapshot-media">
                 <img
-                  width="774"
-                  height="1600"
-                  src="../assets/img/vfit24/flows/door-error.webp"
-                  alt="Door-lock error dialog with buttons to contact customer service or retry unlocking"
+                  width="430"
+                  height="890"
+                  src="../assets/img/vfit-topup.png"
+                  alt="V-FIT24 top-up interface translating Hong Kong dollars into gym minutes"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
               <figcaption data-mark="B">
-                <span><strong>Get help with a stuck lock.</strong> I put Contact customer service next to Retry unlocking so members can ask for help from the same screen.</span>
+                <span><strong>Top-up preview.</strong> I showed dollars and usable minutes side by side, above the card payment button.</span>
               </figcaption>
             </figure>
-          </div>
-        </div>
-      </section>
-
-      <section class="case-section">
-        <div class="container">
-          <h2 class="reveal">How I designed the service</h2>
-          <div class="case-body reveal">
-            <h3>Agree on what a visit costs</h3>
-            <p>
-              I worked through daily operations with the owner, customer service,
-              management and developers. The owner and I settled on HK$1 a minute,
-              with a HK$120 Day Pass from two hours. I showed the wallet balance
-              in usable minutes at top-up and the elapsed time during a visit.
-              Checkout shows the times and the final charge before the member
-              confirms. I prioritised registration, the wallet, access, checkout
-              and recovery for the first release. I left trainer booking out
-              of that release.
-            </p>
-            <a class="case-visit" href="flows.html?case=vfit24#flow-vfit24-member-checkout">See the checkout and receipt</a>
-
-            <h3>Give members and staff a way forward</h3>
-            <p>
-              If the camera can’t read the QR code, the member can enter the code
-              printed below it. When the lock itself fails, customer service can
-              unlock the door remotely and correct a missing entry time. I added
-              a follow-up prompt so the member can tell staff whether the door
-              has opened.
-            </p>
-            <p>
-              I also designed how members recover their login with one more
-              WhatsApp code before contacting support. For fee disputes, staff
-              check CCTV and system logs, adjust the time or charge where
-              justified, and notify the member. Managers have a separate view
-              of revenue, usage and member activity across locations.
-            </p>
-            <a class="case-visit" href="flows.html?case=vfit24#flow-vfit24-door-recovery">See the member and staff recovery flow</a>
-
-            <h3>Take it from design to launch</h3>
-            <p>
-              I confirmed the requirements with the owner and stakeholders,
-              prepared the developer handoff and coordinated implementation.
-              I ran user acceptance testing and handled launch promotion. The
-              service went from requirements to launch in one month.
-            </p>
           </div>
         </div>
       </section>
@@ -177,13 +215,19 @@
         <div class="container">
           <h2 class="reveal">What went live</h2>
           <div class="case-body reveal">
-            <p>
-              The member app, customer service tools and management view
-              launched together in 2025 at Kwai Chung EDGE, Yuen Long and
-              Kwun Tong Eastcore. Internal business data reported an average
-              of <strong>HK$5,000 in additional monthly revenue</strong> from
-              Minutes Pay after launch.
-            </p>
+            <ul>
+              <li>
+                <strong>HK$5,000 in additional monthly revenue on average</strong>
+                from Minutes Pay after launch, according to internal business data.
+              </li>
+              <li>
+                <strong>Launched in 2025</strong> at Kwai Chung EDGE, Yuen
+                Long and Kwun Tong Eastcore.
+              </li>
+              <li>
+                <strong>The member app, staff tools and management view launched together.</strong> Members could use the gym on their own, staff could handle exceptions and managers could track usage and revenue by location.
+              </li>
+            </ul>
             <img width="329" height="347" style="max-width: 280px" src="../assets/img/vfit-locations.png" alt="Three locations: Kwun Tong Eastcore, Yuen Long and Kwai Chung EDGE" loading="lazy" />
           </div>
         </div>
