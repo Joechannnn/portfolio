@@ -672,8 +672,8 @@
   },
   "vfit24": {
     "title": "V-FIT24",
-    "kicker": "Access, time, settle · Member and operator journeys",
-    "intro": "As UX/UI Designer / Product Manager, I defined Minutes Pay’s flows and designed its screens around the gym owner’s daily operations. I confirmed requirements with the owner and stakeholders, coordinated developer handoff and implementation, ran UAT, then handled marketing promotion and launch. Follow a member from registration to a recorded gym session, then see how staff handle access failures and disputed charges. Select a decision to open its recovery path.",
+    "kicker": "Minutes Pay · Member and staff journeys",
+    "intro": "I designed Minutes Pay around two questions the gym had to answer at any hour. Could a member get through the door, and could they see what they owed? Follow a visit from sign-up to checkout, then see how customer service opens a door remotely or reviews a disputed fee.",
     "back": "vfit24.html",
     "accent": "#08b9df",
     "coverage": "3 core journeys · 5 recovery paths · 1 context artifact",
@@ -683,7 +683,7 @@
         "title": "Register, enter, settle",
         "kind": "flow",
         "actor": "Member",
-        "note": "A member verifies their account, unlocks the door and tracks the session. They review the final charge before it becomes a transaction.",
+        "note": "Members verify their phone, check their balance and scan the entry QR code. Once inside, they can follow the timer and check the price before they pay.",
         "items": [
           {
             "id": "landing",
@@ -737,8 +737,8 @@
             "id": "scan",
             "src": "../assets/img/vfit24/flows/scan.webp",
             "label": "Scan at the door",
-            "note": "Scan the gym QR code to request entry.",
-            "alt": "Scan at the door: Scan the gym QR code to request entry.",
+            "note": "The QR code at the entrance lets members request access. If the scan fails, they can type the code printed beneath it.",
+            "alt": "QR scanner for gym entry with an option to enter the code manually.",
             "format": "portrait",
             "width": 774,
             "height": 1600,
@@ -764,8 +764,8 @@
             "id": "checkout",
             "src": "../assets/img/vfit24/flows/checkout.webp",
             "label": "Review and unlock",
-            "note": "Confirm the charge: HK$1/minute, capped at a HK$120 Day Pass after two hours.",
-            "alt": "Review and unlock: Confirm the charge: HK$1/minute, capped at a HK$120 Day Pass after two hours.",
+            "note": "At HK$1 a minute, the hour shown here costs HK$60. A regular visit reaches the HK$120 Day Pass cap at two hours. After testing, I worked with the developer to keep the door button available for five minutes after payment so members had time to leave.",
+            "alt": "Checkout showing a 60-minute visit, the HK$60 total, the Day Pass rule and the Confirm and unlock button.",
             "format": "portrait",
             "width": 774,
             "height": 1600,
@@ -775,8 +775,8 @@
             "id": "transaction",
             "src": "../assets/img/vfit24/flows/transaction.webp",
             "label": "Inspect the transaction",
-            "note": "Review recorded entry, exit, charge and balance change.",
-            "alt": "Inspect the transaction: Review recorded entry, exit, charge and balance change.",
+            "note": "I put the appeal link beside the recorded fee so members could ask staff to check this particular visit.",
+            "alt": "Member transaction with entry and checkout times, the HK$60 charge, the change in balance and a fee appeal link.",
             "format": "portrait",
             "width": 774,
             "height": 1600,
@@ -789,7 +789,7 @@
             ]
           }
         ],
-        "outcome": "Completion: the session has a recorded charge. An appeal remains available from its transaction."
+        "outcome": "The five-minute exit buffer is free. Once the button expires, customer service can open the door remotely during service hours. After hours, members can scan the exit QR code inside the gym to leave. The system records that exit as a HK$120 Day Pass, and the member can request a review."
       },
       {
         "id": "otp-recovery",
@@ -916,7 +916,7 @@
         "title": "Review a disputed charge",
         "kind": "flow",
         "actor": "CS operator",
-        "note": "Staff review the original record, decide whether to accept the appeal, then check the time and fee adjustment before saving it.",
+        "note": "If a member disputes an after-hours Day Pass, customer service compares the access log with CCTV to confirm when they left. Staff can then refund the full HK$120 Day Pass and work out the visit charge using the actual departure time.",
         "items": [
           {
             "id": "operator-queue",
@@ -939,8 +939,8 @@
             "id": "appeal",
             "src": "../assets/img/vfit24/flows/appeal.webp",
             "label": "Accept or reject",
-            "note": "Inspect entry, door events, checkout and the original charge.",
-            "alt": "Accept or reject: Inspect entry, door events, checkout and the original charge.",
+            "note": "The visit record puts entry, door openings and checkout in time order. Staff use those events when they check the member’s account of what happened.",
+            "alt": "Staff view of a HK$120 Day Pass charge, timestamped door events and options to accept or reject the appeal.",
             "format": "portrait",
             "width": 774,
             "height": 1600,
@@ -966,8 +966,8 @@
             "id": "adjustment",
             "src": "../assets/img/vfit24/flows/adjustment.webp",
             "label": "Review the adjustment",
-            "note": "Check the example change from HK$120 to HK$119 and the balance credit.",
-            "alt": "Review the adjustment: Check the example change from HK$120 to HK$119 and the balance credit.",
+            "note": "This screen shows a separate example from the design file. Correcting the visit to 119 minutes changes the fee from HK$120 to HK$119 and credits one minute back to the balance.",
+            "alt": "Adjustment summary showing a corrected checkout time, a HK$119 fee and the one-minute credit before confirmation.",
             "format": "portrait",
             "width": 774,
             "height": 1600,
@@ -985,7 +985,7 @@
             "state": "Complete"
           }
         ],
-        "outcome": "The adjusted member record confirms that the charge changed. The available frames do not include a separate appeal-success toast.",
+        "outcome": "For example, a member pays HK$60 at 8:00 after an hour in the gym. CCTV confirms they left at 8:10. The five minutes to 8:05 are free, and the next five cost HK$5. Staff refund the Day Pass, leaving HK$60 plus HK$5 for a final visit charge of HK$65.",
         "from": {
           "target": "member:transaction",
           "label": "Handoff from the member’s transaction appeal"
