@@ -4,10 +4,10 @@
     <script>document.documentElement.classList.add(/(?:^|;\s*)joe_portfolio_access=1(?:;|$)/.test(document.cookie) ? "access-granted" : "access-pending");</script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Read Tongue Online: Remote TCM Consultation · Joe Chan</title>
+    <title>讀舌在線 · Read Tongue Online · Joe Chan</title>
     <meta
       name="description"
-      content="Case study: designing remote tongue diagnosis, with guided capture for patients, structured assessment for registered TCM practitioners, and prescription and follow-up."
+      content="Designing 讀舌在線 (Read Tongue Online), from a patient’s first photo and a practitioner’s questions to a constitution report, optional prescription purchase and two-week follow-up."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,36 +46,22 @@
     <main data-surface="light">
       <section class="case-hero">
         <div class="container">
-          <span class="case-kicker"
-            >Read Tongue Online · Health tech · Service design</span
-          >
-          <h1 class="case-title">Designing remote tongue diagnosis.</h1>
+          <span class="case-kicker">Read Tongue Online · Service design</span>
+          <h1 class="case-title" lang="zh-HK">讀舌在線</h1>
           <p class="case-intro">
-            Read Tongue Online lets patients consult registered TCM practitioners
-            remotely. As the Product/UX Designer, I designed both sides of the
-            service, from guided photo capture and follow-up questions to diagnosis,
-            prescription and continued care.
+            A patient uploads a tongue photo. What happens next depends on what
+            their practitioner sees. I designed the patient web app and the
+            practitioner portal for 讀舌在線, from that first exchange to the
+            follow-up two weeks later.
           </p>
           <div class="case-meta">
-            <div>
-              <span class="meta-label">Role</span>
-              <p>Product/UX Designer: end-to-end</p>
-            </div>
-            <div>
-              <span class="meta-label">Platform</span>
-              <p>Patient web app + practitioner portal</p>
-            </div>
-            <div>
-              <span class="meta-label">Scope</span>
-              <p>Service flow · UX/UI · design system</p>
-            </div>
-            <div>
-              <span class="meta-label">Status</span>
-              <p>Live in production</p>
-            </div>
+            <div><span class="meta-label">Role</span><p>Product / UX Designer</p></div>
+            <div><span class="meta-label">Platform</span><p>Patient web app and practitioner portal</p></div>
+            <div><span class="meta-label">Scope</span><p>Service design · user flows · UX/UI for both interfaces</p></div>
+            <div><span class="meta-label">Status</span><p>Live service</p></div>
           </div>
           <a class="flow-library-link" href="flows.html?case=read-tongue">
-            <span>Explore the screen-flow library</span>
+            <span>Explore the patient and practitioner screens</span>
             <span aria-hidden="true">View flow →</span>
           </a>
         </div>
@@ -83,18 +69,21 @@
 
       <section class="case-section">
         <div class="container">
-          <h2 class="reveal">The problem</h2>
+          <h2 class="reveal">What the photo leaves open</h2>
           <div class="case-body reveal">
             <p>
-              Tongue diagnosis requires observation and follow-up questions as well as
-              a photo. Online, patients may submit unusable images and practitioners
-              may lack the context they need for a responsible assessment. Patients
-              also need to understand the waiting period, identity checks,
-              prescription and follow-up.
+              To design the consultation, I had to learn how registered
+              traditional Chinese medicine (TCM) practitioners use a tongue photo
+              and follow-up questions to assess a patient's constitution (體質).
+              Someone taking a photo at home needs to know whether the lighting
+              and angle are right. A practitioner looking at that photo needs
+              a way to ask about symptoms they can't see.
             </p>
-            <p class="case-quote">
-              Patients needed clear steps to follow at home, with registered
-              practitioners responsible for every clinical decision.
+            <p>
+              I mapped what each person needed from the other. On the patient
+              side, I designed status messages that tell patients when their
+              practitioner needs a reply. In the portal, I brought the photo, the
+              answers and the patient's earlier records into the same case.
             </p>
           </div>
         </div>
@@ -102,115 +91,95 @@
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">What I did</h2>
+          <h2 class="reveal">How a consultation moves between people</h2>
           <div class="case-body reveal">
-            <h3>Mapped the patient and practitioner journeys</h3>
-            <ul>
-              <li>
-                Mapped registration and photo intake through to practitioner review,
-                targeted questions, diagnosis, prescription and follow-up
-              </li>
-              <li>
-                Designed status and email handoffs so patients always know what
-                is happening, who acts next and when to return
-              </li>
-              <li>
-                Connected both portals through shared case states, patient
-                history and previous tongue-diagnosis records
-              </li>
-            </ul>
-            <h3>Protected the quality of clinical input</h3>
-            <ul>
-              <li>
-                Guided photo capture with lighting, framing and full-tongue
-                instructions, plus retake and file-upload alternatives
-              </li>
-              <li>
-                Let practitioners choose the relevant questionnaire, review the
-                answers, compare history and edit the analysis before sending it
-              </li>
-            </ul>
-            <h3>Designed checkout and follow-up</h3>
-            <ul>
-              <li>
-                Displayed practitioner credentials and explained how identity
-                verification at prescription checkout protects patients
-              </li>
-              <li>
-                Extended the journey beyond one report with prescription
-                follow-up, repeat-photo prompts and side-by-side history for
-                ongoing assessment
-              </li>
-            </ul>
+            <h3>From photo to questions</h3>
+            <p>
+              I designed framing and lighting guidance for the upload. In the
+              portal, the practitioner reviews the photo, makes an initial
+              assessment and selects a preset questionnaire to narrow down the
+              possible constitution types. If the photo is unclear, they can
+              request a retake from the same screen.
+            </p>
+            <h3>From answers to a report</h3>
+            <p>
+              The patient answers the selected questions in the web app. The
+              answers come back to the same case, where the practitioner reviews
+              them alongside the photo. They send the patient a constitution
+              report and a recommended herbal prescription. The report can
+              describe a primary constitution as well as secondary traits.
+            </p>
           </div>
         </div>
       </section>
 
-      <section
-        class="design-snapshot"
-        aria-labelledby="tongue-snapshot-title"
-        data-surface="dark"
-        style="--snapshot-signal: #b85b4e"
-      >
+      <section class="design-snapshot" aria-labelledby="tongue-snapshot-title"
+        data-surface="dark" style="--snapshot-signal: #b85b4e">
         <div class="snapshot-inner">
           <div class="snapshot-head reveal">
-            <h2 id="tongue-snapshot-title">Photo guidance and prescription checkout.</h2>
-            <p>
-              Photo guidance helps practitioners assess the images. At checkout,
-              patients can read the prescription details and understand why identity
-              verification is required.
-            </p>
+            <h2 id="tongue-snapshot-title">Two views of the same consultation</h2>
+            <p>The practitioner chooses what to ask. The patient sees how their practitioner interpreted the photo and their answers.</p>
           </div>
           <div class="snapshot-board reveal">
             <figure class="snapshot-frame snapshot-frame--portrait">
               <div class="snapshot-media">
-                <img
-                  width="757"
-                  height="1600"
-                  src="../assets/img/readtongue-capture.jpg"
-                  alt="Guided tongue photo capture with alignment and lighting instructions"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <img width="607" height="1600" src="../assets/img/read-tongue/flows/select-questionnaire.webp"
+                  alt="Practitioner portal with the submitted photo, a retake option and questionnaire choices for nine TCM constitution types"
+                  loading="lazy" decoding="async" />
               </div>
-              <figcaption data-mark="A">
-                <span><strong>Guidance before a photo is submitted.</strong> Framing and lighting guidance helps patients submit images that a practitioner can assess responsibly.</span>
-              </figcaption>
+              <figcaption data-mark="A"><span><strong>Practitioner portal.</strong> Questionnaires for the nine constitution types sit beside the photo review, so the practitioner can choose which to send.</span></figcaption>
             </figure>
             <figure class="snapshot-frame snapshot-frame--detail snapshot-frame--portrait">
               <div class="snapshot-media">
-                <img
-                  width="757"
-                  height="1600"
-                  src="../assets/img/readtongue-checkout.jpg"
-                  alt="Prescription checkout explaining patient identity verification"
-                  loading="lazy"
-                  decoding="async"
-                />
+                <img width="736" height="1600" src="../assets/img/read-tongue/flows/result.webp"
+                  alt="Patient report showing a primary constitution and two secondary traits, with clinical text redacted"
+                  loading="lazy" decoding="async" />
               </div>
-              <figcaption data-mark="B">
-                <span><strong>Prescription details at checkout.</strong> Checkout explains the prescription, identity verification and consent together.</span>
-              </figcaption>
+              <figcaption data-mark="B"><span><strong>Patient web app.</strong> The report gives the patient their assessment before they decide whether to buy the prescribed medicine.</span></figcaption>
             </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="container">
+          <h2 class="reveal">Where payment belongs</h2>
+          <div class="case-body reveal">
+            <h3>Let patients read the assessment first</h3>
+            <p>
+              I weighed charging for the assessment upfront against letting
+              patients read it first and charging for the prescription. An
+              upfront fee would cover the practitioner's work, but patients
+              would have to commit before seeing what they would learn.
+              In the flow I designed, they receive the report and recommendation
+              first, then decide whether to buy the prescribed two-week course
+              of herbal medicine.
+            </p>
+            <h3>How much of the prescription to show</h3>
+            <p>
+              A full ingredient list would let someone take the formula to
+              another herbal shop. Withholding every detail would leave them
+              unsure what they were buying. I designed a preview that shows
+              selected prescription details before checkout. Patients who buy
+              the medicine can then read the full prescription.
+            </p>
+            <a class="case-visit" href="flows.html?case=read-tongue#flow-read-tongue-report-prescription">See the prescription preview →</a>
           </div>
         </div>
       </section>
 
       <section class="case-section case-section--flush">
         <div class="container">
-          <h2 class="reveal">The outcomes</h2>
+          <h2 class="reveal">The return visit</h2>
           <div class="case-body reveal">
-            <ul>
-              <li>
-                <strong>The service is live</strong> and covers image intake, practitioner questioning, diagnosis, prescription and follow-up
-              </li>
-              <li>
-                <strong>Registered TCM practitioners</strong> select the questions, assess the evidence and send the final analysis
-              </li>
-              <li>
-                <strong>Past records, repeat-photo prompts and follow-up</strong> support ongoing care after the first report
-              </li>
-            </ul>
+            <p>
+              After the two-week course, the patient can sign back in to
+              讀舌在線 and upload a fresh tongue photo. I designed the portal
+              so the practitioner can compare the two photos side by side,
+              review the earlier assessment and send feedback on what has
+              changed.
+            </p>
+            <a class="case-visit" href="flows.html?case=read-tongue#flow-read-tongue-results-history-comparison">See how the practitioner compares visits →</a>
           </div>
         </div>
       </section>

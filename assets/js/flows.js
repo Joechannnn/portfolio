@@ -862,19 +862,19 @@
     "evidence": "Selected Figma states match the case study’s HK$1/minute rule and HK$120 Day Pass cap. Some session examples retain an older Causeway Bay label; the case study’s three-location scope is authoritative. Personal details are replaced with examples."
   },
   "read-tongue": {
-    "title": "Read Tongue Online",
-    "kicker": "Patient → practitioner → continued care",
-    "intro": "Follow the patient’s guided photo capture, practitioner questions and analysis through to result delivery and follow-up. If a photo cannot be assessed, the practitioner explains why it needs to be retaken.",
+    "title": "讀舌在線 · Read Tongue Online",
+    "kicker": "Patient and practitioner handoffs",
+    "intro": "Patients submit tongue photos, answer questionnaires and read their report in the web app. Registered practitioners review cases, choose preset questionnaires, prepare assessments and compare visits in a separate portal.",
     "back": "read-tongue.html",
     "accent": "#b85b4e",
-    "coverage": "3 connected journeys · 1 retake recovery",
+    "coverage": "4 connected journeys · optional purchase · retake recovery",
     "groups": [
       {
         "id": "intake",
-        "title": "Capture, answer, wait",
+        "title": "Upload a photo and answer the selected questions",
         "kind": "flow",
         "actor": "Patient",
-        "note": "The patient submits usable evidence and answers practitioner-selected questions. Submission confirms receipt and explains the wait for human review.",
+        "note": "The patient uploads a photo for initial practitioner review, then answers the preset questionnaire chosen for the case.",
         "items": [
           {
             "id": "welcome-live",
@@ -896,37 +896,31 @@
             "format": "portrait",
             "width": 757,
             "height": 1600,
-            "state": "Decision",
-            "routes": [
-              {
-                "target": "retake",
-                "label": "After review, photo cannot be assessed → retake path ↗"
-              }
-            ]
+            "state": "Patient input"
           },
           {
             "id": "uploaded-live",
             "src": "../assets/img/read-tongue/flows/uploaded-live.webp",
-            "label": "Confirm the upload",
-            "note": "The service acknowledges receipt; the practitioner prepares any further questions.",
-            "alt": "Confirm the upload: The service acknowledges receipt; the practitioner prepares any further questions.",
+            "label": "Hand the photo to the practitioner",
+            "note": "Upload is acknowledged before the registered practitioner reviews the photo and selects a preset questionnaire.",
+            "alt": "Hand the photo to the practitioner: Upload is acknowledged before the registered practitioner reviews the photo and selects a preset questionnaire.",
             "format": "portrait",
             "width": 757,
             "height": 1600,
-            "state": "Handoff",
+            "state": "Initial review handoff",
             "routes": [
               {
-                "target": "practitioner:select-questionnaire",
-                "label": "Practitioner prepares questions ↗"
+                "target": "practitioner:practitioner-queue",
+                "label": "Continue to initial practitioner review ↗"
               }
             ]
           },
           {
             "id": "questionnaire",
             "src": "../assets/img/read-tongue/flows/questionnaire.webp",
-            "label": "Answer the questions",
-            "note": "Respond to the targeted questionnaire prepared by the practitioner.",
-            "alt": "Answer the questions: Respond to the targeted questionnaire prepared by the practitioner.",
+            "label": "Answer the selected questionnaire",
+            "note": "After initial review, answer the preset questionnaire selected by the practitioner.",
+            "alt": "Answer the selected questionnaire: After initial review, answer the preset questionnaire selected by the practitioner.",
             "format": "portrait",
             "width": 740,
             "height": 1600
@@ -934,55 +928,56 @@
           {
             "id": "questionnaire-sent",
             "src": "../assets/img/read-tongue/flows/questionnaire-sent.webp",
-            "label": "Submit and await review",
-            "note": "The confirmation acknowledges the answers and asks the patient to wait for practitioner review.",
-            "alt": "Submit and await review: The confirmation acknowledges the answers and asks the patient to wait for practitioner review.",
+            "label": "Submit answers for assessment",
+            "note": "The confirmation acknowledges the answers and asks the patient to wait for practitioner assessment.",
+            "alt": "Submit answers for assessment: The confirmation acknowledges the answers and asks the patient to wait for practitioner assessment.",
             "format": "portrait",
             "width": 740,
             "height": 1600,
-            "state": "Complete",
+            "state": "Assessment handoff",
             "routes": [
               {
                 "target": "practitioner:review-answers",
-                "label": "Answers submitted → practitioner review ↗"
+                "label": "Answers submitted → practitioner assessment ↗"
               }
             ]
           }
         ],
-        "outcome": "Patient submission is complete. The confirmation carries the wait instruction; a separate current-style waiting dashboard is not available.",
+        "outcome": "The patient’s photo and questionnaire answers are ready for practitioner assessment. A separate current-style waiting dashboard is not available.",
         "resume": {
           "target": "practitioner:review-answers",
-          "label": "After submission, hand off to answer review →"
-        }
+          "label": "Continue to assessment after the answers arrive →"
+        },
+        "shortTitle": "Photo and answers"
       },
       {
         "id": "practitioner",
-        "title": "Review, edit, send",
+        "title": "Review, select questions and prepare the report",
         "kind": "flow",
         "actor": "Practitioner",
-        "note": "A practitioner selects the questions, reviews the patient’s photo and answers, edits the analysis, then sends it to the patient.",
+        "note": "The registered practitioner reviews the photo, selects a preset questionnaire and assesses the returned answers across the nine constitution types before sending the report and prescription recommendation.",
         "items": [
           {
             "id": "practitioner-queue",
             "src": "../assets/img/read-tongue/flows/practitioner-queue.webp",
-            "label": "Choose a case",
-            "note": "Prioritise newly uploaded photos and completed questionnaires.",
-            "alt": "Choose a case: Prioritise newly uploaded photos and completed questionnaires.",
+            "label": "Open a case for initial review",
+            "note": "Choose a newly uploaded photo for initial review, or return to a case with completed questionnaire answers.",
+            "alt": "Open a case for initial review: Choose a newly uploaded photo for initial review, or return to a case with completed questionnaire answers.",
             "format": "portrait",
             "width": 740,
             "height": 1600,
-            "state": "Start"
+            "state": "Initial review"
           },
           {
             "id": "select-questionnaire",
             "src": "../assets/img/read-tongue/flows/select-questionnaire.webp",
-            "label": "Choose relevant questions",
-            "note": "Select a questionnaire, then wait for the patient to answer before reviewing. Patient-record detail.",
-            "alt": "Choose relevant questions: Select a questionnaire, then wait for the patient to answer before reviewing. Patient-record detail.",
+            "label": "Review the photo and choose preset questions",
+            "note": "Review the tongue photo, choose a relevant preset questionnaire, then wait for the patient’s answers before assessment. Patient-record detail.",
+            "alt": "Review the photo and choose preset questions: Review the tongue photo, choose a relevant preset questionnaire, then wait for the patient’s answers before assessment. Patient-record detail.",
             "format": "portrait",
             "width": 607,
             "height": 1600,
-            "state": "Handoff",
+            "state": "Patient handoff",
             "routes": [
               {
                 "target": "intake:questionnaire",
@@ -990,59 +985,62 @@
               },
               {
                 "target": "retake",
-                "label": "Evidence unclear → request a new photo ↗"
+                "label": "Photo cannot be assessed → request a retake ↗"
               }
             ]
           },
           {
             "id": "review-answers",
             "src": "../assets/img/read-tongue/flows/review-answers.webp",
-            "label": "Inspect the answers",
-            "note": "Review the response detail before entering analysis; sensitive responses are hidden.",
-            "alt": "Inspect the answers: Review the response detail before entering analysis; sensitive responses are hidden.",
+            "label": "Review the submitted answers",
+            "note": "Read the patient’s answers alongside the tongue photo before preparing the constitution assessment. Sensitive responses are hidden.",
+            "alt": "Review the submitted answers: Read the patient’s answers alongside the tongue photo before preparing the constitution assessment. Sensitive responses are hidden.",
             "format": "portrait",
             "width": 595,
-            "height": 1600
+            "height": 1600,
+            "state": "Clinical review"
           },
           {
             "id": "edit-analysis",
             "src": "../assets/img/read-tongue/flows/edit-analysis.webp",
-            "label": "Edit the assessment",
-            "note": "Adjust the analysis and prescribed content before sending. Clinical content is anonymised.",
-            "alt": "Edit the assessment: Adjust the analysis and prescribed content before sending. Clinical content is anonymised.",
+            "label": "Prepare the constitution report and recommendation",
+            "note": "The practitioner assesses the case across the nine constitution types and edits the report and prescription recommendation. Clinical content is anonymised.",
+            "alt": "Prepare the constitution report and recommendation: The practitioner assesses the case across the nine constitution types and edits the report and prescription recommendation. Clinical content is anonymised.",
             "format": "portrait",
             "width": 676,
             "height": 1600,
-            "state": "Decision"
+            "state": "Practitioner assessment"
           },
           {
             "id": "analysis-sent",
             "src": "../assets/img/read-tongue/flows/analysis-sent.webp",
-            "label": "Confirm delivery",
-            "note": "The completion dialog confirms the analysis was sent to the patient account.",
-            "alt": "Confirm delivery: The completion dialog confirms the analysis was sent to the patient account.",
+            "label": "Confirm report delivery",
+            "note": "The confirmation shows that the report reached the patient account. The practitioner remains responsible for the assessment.",
+            "alt": "Report-delivery confirmation after the practitioner sends the assessment",
             "format": "portrait",
             "width": 740,
             "height": 1600,
-            "state": "Complete"
+            "state": "Report sent"
           }
         ],
         "resume": {
-          "target": "results",
-          "label": "Continue to result and follow-up →"
+          "target": "report:result-notification",
+          "label": "Continue to the patient’s report →"
         },
-        "outcome": "Completion: the practitioner receives an explicit sent confirmation.",
+        "outcome": "The practitioner’s report and prescription recommendation have been sent. Full prescription access is a separate paid step.",
         "from": {
           "target": "intake:uploaded-live",
-          "label": "Start after upload; submitted answers enter at step 03"
-        }
+          "label": "Start at photo review. Resume at step 03 after questionnaire submission."
+        },
+        "shortTitle": "Practitioner review"
       },
       {
-        "id": "results",
-        "title": "From result to follow-up",
+        "id": "report",
+        "title": "Read the report and prescription recommendation",
+        "shortTitle": "Report",
         "kind": "flow",
-        "actor": "Patient + practitioner",
-        "note": "The patient reads the result and prescription details. Follow-up submissions return to the practitioner for comparison with earlier evidence.",
+        "actor": "Patient",
+        "note": "The patient receives a constitution report and prescription recommendation. Before payment, the patient sees only partial prescription information and decides whether to purchase.",
         "items": [
           {
             "id": "result-notification",
@@ -1058,9 +1056,9 @@
           {
             "id": "result",
             "src": "../assets/img/read-tongue/flows/result.webp",
-            "label": "Read the result",
-            "note": "Open the practitioner’s result summary. Detail from the completed result page.",
-            "alt": "Read the result: Open the practitioner’s result summary. Detail from the completed result page.",
+            "label": "Read the constitution report",
+            "note": "Open the constitution report prepared by the registered practitioner. Detail from the result page.",
+            "alt": "Read the constitution report: Open the constitution report prepared by the registered practitioner. Detail from the result page.",
             "format": "portrait",
             "width": 736,
             "height": 1600
@@ -1068,43 +1066,106 @@
           {
             "id": "prescription",
             "src": "../assets/img/read-tongue/flows/prescription.webp",
-            "label": "Review prescription context",
-            "note": "Inspect the prescription section and practitioner context before checkout. Prescription content is hidden.",
-            "alt": "Review prescription context: Inspect the prescription section and practitioner context before checkout. Prescription content is hidden.",
+            "label": "Review the prescription recommendation",
+            "note": "Before payment, the patient sees only partial prescription information. This portfolio example hides clinical details.",
+            "alt": "Redacted prescription recommendation with practitioner context and a checkout entry",
             "format": "portrait",
             "width": 828,
-            "height": 1230
-          },
+            "height": 1230,
+            "state": "Optional purchase",
+            "routes": [
+              {
+                "target": "purchase:checkout-live",
+                "label": "Optional: buy the two-week prescription ↗"
+              },
+              {
+                "target": "results:followup",
+                "label": "View the two-week follow-up path ↗"
+              }
+            ]
+          }
+        ],
+        "from": {
+          "target": "practitioner:analysis-sent",
+          "label": "After the practitioner sends the report"
+        },
+        "outcome": "The report is available with a partial prescription recommendation. The patient decides whether to purchase the two-week prescription."
+      },
+      {
+        "id": "purchase",
+        "title": "Choose whether to purchase the prescription",
+        "shortTitle": "Optional purchase",
+        "kind": "flow",
+        "actor": "Patient",
+        "note": "The patient may buy a two-week prescription. Payment unlocks the full prescription. The available capture stops at checkout.",
+        "items": [
           {
             "id": "checkout-live",
             "src": "../assets/img/read-tongue/flows/checkout-live.webp",
-            "label": "Verify identity at checkout",
-            "note": "The live checkout explains why identity verification is needed for a prescription.",
-            "alt": "Verify identity at checkout: The live checkout explains why identity verification is needed for a prescription.",
+            "label": "Review optional prescription checkout",
+            "note": "Review identity verification at checkout before deciding whether to buy the two-week prescription.",
+            "alt": "Live prescription checkout explaining patient identity verification before payment",
             "format": "portrait",
             "width": 757,
             "height": 1600,
-            "state": "Decision"
-          },
+            "state": "Optional · before payment"
+          }
+        ],
+        "from": {
+          "target": "report:prescription",
+          "label": "Optional branch from the prescription recommendation"
+        },
+        "resume": {
+          "target": "results:followup",
+          "label": "View the documented two-week follow-up →"
+        },
+        "outcome": "Full prescription information becomes available after payment. No payment-success or unlocked-prescription capture is included."
+      },
+      {
+        "id": "results",
+        "title": "Return after two weeks and compare visits",
+        "kind": "flow",
+        "actor": "Patient → practitioner",
+        "note": "The patient returns after two weeks and submits another tongue photo. The practitioner compares it with earlier photos and assessments.",
+        "items": [
           {
             "id": "followup",
             "src": "../assets/img/read-tongue/flows/followup.webp",
-            "label": "Return for another assessment",
-            "note": "A follow-up prompt invites a new tongue photo after an interval. Detail view.",
-            "alt": "Return for another assessment: A follow-up prompt invites a new tongue photo after an interval. Detail view.",
+            "label": "Return for the two-week follow-up",
+            "note": "At the two-week return, the patient starts another tongue-photo submission. This detail shows the return prompt.",
+            "alt": "Return for the two-week follow-up: At the two-week return, the patient starts another tongue-photo submission. This detail shows the return prompt.",
             "format": "portrait",
             "width": 736,
-            "height": 1600
+            "height": 1600,
+            "state": "Return visit"
+          },
+          {
+            "id": "repeat-capture",
+            "src": "../assets/img/read-tongue/flows/capture-live.webp",
+            "label": "Submit another tongue photo",
+            "note": "Use the guided capture steps for the new photo, then submit it for practitioner review.",
+            "alt": "Shared tongue-photo guidance used to illustrate the repeat-photo submission at follow-up",
+            "format": "portrait",
+            "width": 757,
+            "height": 1600,
+            "state": "Shared capture view",
+            "routes": [
+              {
+                "target": "results:history-comparison",
+                "label": "After the repeat photo is submitted → practitioner comparison ↗"
+              }
+            ]
           },
           {
             "id": "history-comparison",
             "src": "../assets/img/read-tongue/flows/history-comparison.webp",
-            "label": "Compare successive images",
-            "note": "The practitioner sees previous and current evidence side by side. Detail from the follow-up record.",
-            "alt": "Compare successive images: The practitioner sees previous and current evidence side by side. Detail from the follow-up record.",
+            "label": "Compare the new photo with earlier visits",
+            "note": "The practitioner reviews previous and current photos and assessments side by side. Detail from the follow-up record.",
+            "alt": "Compare the new photo with earlier visits: The practitioner reviews previous and current photos and assessments side by side. Detail from the follow-up record.",
             "format": "portrait",
             "width": 828,
-            "height": 1340
+            "height": 1340,
+            "state": "Practitioner comparison"
           },
           {
             "id": "progress-result",
@@ -1118,11 +1179,12 @@
             "state": "Complete"
           }
         ],
-        "outcome": "Coverage limit: checkout is shown, but payment confirmation is not available. The sequence resumes at the documented return-visit state.",
+        "outcome": "The return photo goes back to practitioner review and comparison. The displayed follow-up assessment is a sample, not a claimed clinical outcome.",
         "from": {
-          "target": "practitioner:analysis-sent",
-          "label": "After the practitioner sends the result"
-        }
+          "target": "report:prescription",
+          "label": "Return for follow-up after report delivery"
+        },
+        "shortTitle": "Two-week follow-up"
       },
       {
         "id": "retake",
@@ -1179,15 +1241,15 @@
           "target": "practitioner:practitioner-queue",
           "label": "Return the new evidence to the review queue →"
         },
-        "outcome": "The supplied confirmation is the repeat-upload state; no distinct retake-only success frame is available.",
+        "outcome": "The repeated-upload confirmation acknowledges the new evidence. The source has no distinct retake-only success frame.",
         "from": {
           "target": "practitioner:select-questionnaire",
           "label": "Branch from evidence review · photo cannot be assessed"
         }
       }
     ],
-    "layout": "Patient and practitioner handoffs",
-    "evidence": "The four published case captures are retained alongside selected Figma states. Figma still shows email in some notifications; the live upload capture uses WhatsApp. The prescription example shows HK$200, while the published checkout shows HK$199; the published case takes precedence. Clinical text, patient identities and prescription details are hidden or replaced. Cropped views are labelled as details."
+    "layout": "Clinical handoffs · optional purchase · two-week follow-up",
+    "evidence": "The four published case captures are retained alongside selected Figma states. Figma still shows email in some notifications; the live upload capture uses WhatsApp. The prescription example shows HK$200, while the published checkout shows HK$199; the published case takes precedence. Before payment, the patient sees only partial prescription information; payment unlocks the full prescription, but payment confirmation and the unlocked view are not available here. The guided capture view is reused to illustrate the two-week repeat-photo step; a separate follow-up upload confirmation is not shown. Clinical text, patient identities and prescription details are hidden or replaced. Cropped views are labelled as details."
   },
   "bba": {
     "title": "好大個玄機",
