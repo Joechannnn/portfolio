@@ -49,8 +49,8 @@
           <span class="case-kicker">V-FIT24 · 24-hour gym · Minutes Pay</span>
           <h1 class="case-title">Paying by the minute at V-FIT24.</h1>
           <p class="case-intro">
-            V-FIT24’s owner wanted members to be able to walk into a gym at any hour and pay HK$1
-            for each minute they used. I designed the member app and the tools for the people
+            V-FIT24’s owner wanted members to be able to walk into a gym at any hour and pay
+            by the minute. I designed the member app and the tools for the people
             running the gyms. The part I had to rethink during testing was the last step.
             Paying for a visit and actually walking out could happen several minutes apart.
           </p>
@@ -93,27 +93,29 @@
             </p>
             <h3>What had to work on day one</h3>
             <p>
-              The owner set the rate at HK$1 per minute. Together we agreed to cap the price
+              The owner set the standard rate at HK$1 per minute. Together we agreed to cap the price
               of a regular visit at HK$120, the cost of a Day Pass, once it reached two hours.
               For the first release I prioritised registration, wallet top-up, door access,
               timing, checkout and fee appeals.
             </p>
             <h3>From the first top-up to checkout</h3>
             <p>
-              A new member registers, verifies their phone, then tops up their wallet. I showed
-              the dollar amount beside the minutes it buys and put the door control on the home
-              screen. At the gym, the member scans the entry QR code. Once inside, they can see
-              their session timer. At checkout, the entry time, duration, rate and Day Pass rule
-              sit above the total, so the member can check the amount before tapping “Confirm and
-              unlock”.
+              A new member registers, verifies their phone and buys minutes for their wallet.
+              Before a visit, the welcome panel on the home screen has an “Open door” button
+              that takes the member to the entry QR scanner. Once they are inside, the same panel
+              shows the gym location, elapsed time and an “Open door / Check out” button. I kept the
+              wallet balance at the top in both states so members could tell at a glance how many
+              minutes they had left and how long they had been there. At checkout, they can check
+              the visit times, rate and total before tapping “Confirm and unlock”.
             </p>
             <p>
               Getting signed in and getting through the door needed different fallbacks. If a
               verification code fails to arrive, the member can request one more code through
               WhatsApp before contacting Customer Service.
               A member whose entry QR code will not scan can type the code printed underneath it.
-              If the door still does not open, staff can unlock it remotely, confirm the member got
-              in and record the entry time if it is missing.
+              If that fails, staff can unlock the door remotely and record a missing entry time.
+              Once staff mark the request as handled, the app asks the member at the door whether
+              it actually opened. They can confirm it opened or tap “Still locked” to get help again.
             </p>
             <p class="case-quote">
               I left trainer booking out of the first release. If someone was standing at a
@@ -171,9 +173,10 @@
             </p>
             <h3>What staff need to make that call</h3>
             <p>
-              I designed the fee appeal around a single visit. Staff can open the disputed
-              transaction, compare the entry and checkout times with the door records and check
-              the CCTV. If a correction is due, they enter the verified times and review the
+              I designed the fee appeal around a single visit. Someone can open the door more
+              than once during that visit. I gave each opening its own timestamp between entry
+              and checkout, so staff can see the sequence and match a disputed event to the CCTV
+              footage. If a correction is due, they enter the verified times and review the
               fee adjustment before saving it. The record keeps both the original and adjusted
               amounts so staff can explain the decision to the member. If the evidence supports
               the original charge, staff can close the appeal and tell the member why.
@@ -190,10 +193,11 @@
       >
         <div class="snapshot-inner">
           <div class="snapshot-head reveal">
-            <h2 id="vfit-snapshot-title">Before a member enters</h2>
+            <h2 id="vfit-snapshot-title">What a top-up buys</h2>
             <p>
-              Two screens a member uses on the way in. At the door, the useful number is the
-              time left in the wallet. When adding credit, both minutes and dollars matter.
+              The gym offered bonus minutes on larger top-ups to encourage members to add more
+              credit in one go. I showed members what their money would buy
+              before they committed to a card payment.
             </p>
           </div>
           <div class="snapshot-board reveal">
@@ -203,13 +207,13 @@
                   width="430"
                   height="889"
                   src="../assets/img/vfit-home.png"
-                  alt="V-FIT24 member home showing door access and three pricing options"
+                  alt="Member home before entry, with the available minutes above the welcome panel and door button"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
               <figcaption data-mark="A">
-                <span><strong>Member home.</strong> The balance comes first. I placed the door control above the plan options so a returning member can go straight to the scan.</span>
+                <span><strong>Member home.</strong> I placed “Top up” beside the remaining minutes. A member with enough time in their wallet can go straight to the door button below.</span>
               </figcaption>
             </figure>
             <figure class="snapshot-frame snapshot-frame--detail snapshot-frame--portrait">
@@ -218,13 +222,13 @@
                   width="430"
                   height="890"
                   src="../assets/img/vfit-topup.png"
-                  alt="V-FIT24 top-up interface translating Hong Kong dollars into gym minutes"
+                  alt="Top-up design showing HK$1,000 for 1,200 minutes, with an effective price of HK$0.83 per minute"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
               <figcaption data-mark="B">
-                <span><strong>Wallet top-up.</strong> Members can see how many minutes their chosen amount buys before they confirm the card payment.</span>
+                <span><strong>Wallet top-up.</strong> In this design example, HK$1,000 buys 1,200 minutes, including 200 bonus minutes. I put the effective price of about HK$0.83 per minute beside the total so members could compare it with the standard HK$1 rate.</span>
               </figcaption>
             </figure>
           </div>
