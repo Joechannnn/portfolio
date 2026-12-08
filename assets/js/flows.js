@@ -1559,8 +1559,8 @@
   },
   "bba": {
     "title": "好大個玄機",
-    "kicker": "Practitioner services · Public entry journeys",
-    "intro": "As UX Designer at Kolorbox Ltd, I manage practitioners’ online service projects on 好大個玄機. I turn their requirements into service flows and screens, then coordinate developer handoff and launch. These public screens show practitioner discovery, tarot question entry and BaZi service inputs, stopping before paid submission.",
+    "kicker": "好大個玄機 · BigBigAir · 師傅平台",
+    "intro": "As UX Designer at Kolorbox Ltd, I learn how each practitioner on 好大個玄機 conducts a reading and turn that method into screens and interaction rules. The examples here show how customers find a practitioner, enter a tarot question or provide the details for a BaZi reading.",
     "back": "bba.html",
     "accent": "#c84d3c",
     "coverage": "5 public screens · before paid submission",
