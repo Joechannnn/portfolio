@@ -7,7 +7,7 @@
     <title>Bringing Metaphysics Services Online · 好大個玄機 · Joe Chan</title>
     <meta
       name="description"
-      content="How I designed online services for BigBigAir's 好大個玄機 platform, including the stone tap, odd-or-even rule and chart views for a geomancy reading."
+      content="How I brought geomancy online for BigBigAir's 好大個玄機 platform, from casting with a tap to exploring the Shield Chart and House Chart."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -76,15 +76,15 @@
         <div class="container bbm-editorial-grid">
           <h2>From casting stones<br><em>to a geomancy chart.</em></h2>
           <div class="bbm-body">
-            <p>I start with the practitioner. I need to know what the customer provides, how the practitioner arrives at a result and what the symbols or answers mean.</p>
-            <p>For <span lang="zh-HK">滅滅師傅</span>’s <span lang="zh-HK">地占術</span> (geomancy), casting stones introduces chance before the reading. I turned that step into a tap with a defined odd-or-even rule. I then worked out how the figures relate to the practitioner's interpretations so I could design the result screens.</p>
-            <a class="case-visit" href="ui-showcase.html#geomancy">See the house and shield chart designs <span aria-hidden="true">→</span></a>
+            <p>I learned how casting stones produces the odd and even values that start a geomancy chart. I also worked through how the practitioner interprets a figure based on its position and the question being asked.</p>
+            <p>For <span lang="zh-HK">滅滅師傅</span>’s <span lang="zh-HK">地占術</span> (geomancy) service, I designed a stone customers could tap to make their cast on screen. A switch on the result screen lets them view the same cast as a Shield Chart or a House Chart. In the Shield Chart, I put figure names on tap to leave room for the symbols.</p>
+            <a class="case-visit" href="ui-showcase.html#geomancy">See the Shield Chart and House Chart designs <span aria-hidden="true">→</span></a>
           </div>
         </div>
         <ol class="container bbm-journey" aria-label="Geomancy interaction">
-          <li><span class="bbm-step">01</span><h3>Tap an on-screen stone</h3><p>The tap is the customer's equivalent of casting a stone.</p></li>
-          <li><span class="bbm-step">02</span><h3>Use the last digit</h3><p>The final digit of the seconds value for the tap determines odd or even. A 7 counts as odd and a 2 as even.</p></li>
-          <li><span class="bbm-step">03</span><h3>Show the figures</h3><p>The house and shield charts give the customer two ways to view the figures used in the reading.</p></li>
+          <li><span class="bbm-step">01</span><h3>Cast with a tap</h3><p>I used the last digit of the tap's timing in seconds. An odd digit like 7 gives one mark, and an even digit like 2 gives two. Four rows of marks make a figure.</p></li>
+          <li><span class="bbm-step">02</span><h3>Shield Chart</h3><p>The four starting figures, called Mothers, sit at the top right. The chart shows how the figures are rearranged and combined in stages, ending with two Witnesses and the Judge.</p></li>
+          <li><span class="bbm-step">03</span><h3>House Chart</h3><p>The House Chart places figures in twelve houses. Each house covers a topic, such as money or relationships. The practitioner can focus on the house that matches the customer's question.</p></li>
         </ol>
       </section>
 
@@ -125,7 +125,7 @@
             <ol class="bbm-responsibilities">
               <li><h3>Learn the practitioner's method</h3><p>Work out what the customer provides, which steps the practitioner follows and how a result is interpreted.</p></li>
               <li><h3>Design the flow and screens</h3><p>Decide what the customer needs to do and see at each step, from entering the service to viewing a result.</p></li>
-              <li><h3>Specify the behaviour</h3><p>Give the developer a flow they can build. For geomancy, that means defining what triggers the odd-or-even rule and how the resulting figures are presented.</p></li>
+              <li><h3>Specify the behaviour</h3><p>For geomancy, I specified how the stone interaction supplies an odd or even value and how the figures are displayed in each chart, so the developer could build the flow.</p></li>
               <li><h3>Bring the service online</h3><p>Follow up with the practitioner and developer as questions come up during implementation and launch.</p></li>
             </ol>
             <p class="bbm-wider-scope">The wider work also includes home feng shui requirements: clarifying general and property-specific questions, and what information the practitioner needs from the customer.</p>
