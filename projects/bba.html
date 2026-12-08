@@ -7,7 +7,7 @@
     <title>Bringing Metaphysics Services Online · 好大個玄機 · Joe Chan</title>
     <meta
       name="description"
-      content="How I brought geomancy online for BigBigAir's 好大個玄機 platform, from casting with a tap to exploring the Shield Chart and House Chart."
+      content="How I designed a geomancy reading for BigBigAir, from asking a question and selecting 16 stones to exploring the chart and requesting a practitioner's interpretation."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -51,7 +51,7 @@
           <div class="bbm-hero-grid">
             <div class="bbm-lede">
               <h1>Bringing Metaphysics Services Online</h1>
-              <p class="case-intro">As UX Designer at Kolorbox Ltd, I design how practitioners on 好大個玄機 deliver their services online. For each service, I learn the practitioner's method, design what the customer does on screen and work with the developer through launch.</p>
+              <p class="case-intro">At Kolorbox Ltd, I lead UX design for 好大個玄機, BigBigAir's platform for practitioner services. Each practitioner brings a different way of working. For a geomancy reading, I had to understand how a handful of stones becomes a chart before I could design what someone would do with a phone.</p>
               <div class="bbm-actions">
                 <a class="case-visit" href="https://www.edmondpoon.com/v2/bbm" target="_blank" rel="noopener noreferrer">Visit the live platform <span aria-hidden="true">↗</span></a>
                 <a class="bbm-text-link" href="flows.html?case=bba">Explore the public screens <span aria-hidden="true">→</span></a>
@@ -60,7 +60,7 @@
             <figure class="bbm-hero-screen">
               <div class="bbm-screen-label"><span>好大個玄機</span><span>Practitioner directory</span></div>
               <img src="../assets/img/bbm/practitioner-directory.jpg" width="1280" height="720" alt="The live 好大個玄機 directory with practitioner portraits and their specialisms" fetchpriority="high" />
-              <figcaption>A shared entry point for different practitioners and services.</figcaption>
+              <figcaption>Customers start in a directory that pairs each practitioner with their speciality.</figcaption>
             </figure>
           </div>
           <dl class="bbm-project-meta">
@@ -74,30 +74,33 @@
 
       <section class="bbm-context bbm-section">
         <div class="container bbm-editorial-grid">
-          <h2>From casting stones<br><em>to a geomancy chart.</em></h2>
+          <h2>From asking a question<br><em>to reading the cast.</em></h2>
           <div class="bbm-body">
-            <p>I learned how casting stones produces the odd and even values that start a geomancy chart. I also worked through how the practitioner interprets a figure based on its position and the question being asked.</p>
-            <p>For <span lang="zh-HK">滅滅師傅</span>’s <span lang="zh-HK">地占術</span> (geomancy) service, I designed a stone customers could tap to make their cast on screen. A switch on the result screen lets them view the same cast as a Shield Chart or a House Chart. In the Shield Chart, I put figure names on tap to leave room for the symbols.</p>
+            <p>Someone arriving at the practitioner directory might have a question about work or a relationship and little idea what a geomancy chart looks like. The service had to help them ask that question, make their own cast and decide whether they wanted a practitioner to interpret it. I started by learning which parts of the reading depend on the customer's actions and which depend on the practitioner's judgement.</p>
+            <p>On <span lang="zh-HK">滅滅師傅</span>’s <span lang="zh-HK">地占術</span> profile, the customer chooses “Ask a question”. The form gives them 100 characters and prompts them for a little background, what they want to ask and how they hope the practitioner can help. I wanted the customer to know what they were agreeing to at this point. The start button says the chart is free. In my design, the optional HK$138 interpretation has its own price label.</p>
+            <p>Next, the question appears above a grid of 16 stones. The customer selects them in whatever order feels right. Each selected stone disappears, and the counts for “selected” and “remaining” update. Keeping the question in sight matters during a cast this long. If the wording feels wrong halfway through, there's an edit button beside it. A separate control lets the customer start the stone selection again. When the last stone is gone, the chart appears.</p>
+            <p>The result screen gives the customer two ways to explore that cast. They can follow the figures through the Shield Chart or switch to the House Chart to see which figures relate to their question. Below the chart, I placed an option to request the practitioner's analysis and a separate action to start over. Someone who came for the free chart can finish here.</p>
+            <p>I also designed both sides of a request for interpretation in Figma. The practitioner opens the question alongside its chart and can switch views while preparing an audio reply. The customer can return to the chart, play the reply and move between the original question and later follow-ups. Both people have the same cast to refer to as the conversation develops.</p>
             <a class="case-visit" href="ui-showcase.html#geomancy">See the Shield Chart and House Chart designs <span aria-hidden="true">→</span></a>
           </div>
         </div>
         <ol class="container bbm-journey" aria-label="Geomancy interaction">
-          <li><span class="bbm-step">01</span><h3>Cast with a tap</h3><p>I used the last digit of the tap's timing in seconds. An odd digit like 7 gives one mark, and an even digit like 2 gives two. Four rows of marks make a figure.</p></li>
-          <li><span class="bbm-step">02</span><h3>Shield Chart</h3><p>The four starting figures, called Mothers, sit at the top right. The chart shows how the figures are rearranged and combined in stages, ending with two Witnesses and the Judge.</p></li>
-          <li><span class="bbm-step">03</span><h3>House Chart</h3><p>The House Chart places figures in twelve houses. Each house covers a topic, such as money or relationships. The practitioner can focus on the house that matches the customer's question.</p></li>
+          <li><span class="bbm-step">01</span><h3>How does a tap become a cast?</h3><p>A physical cast supplies a series of odd and even values. I needed an equivalent input on a phone. I used the last digit of the timing in seconds for each stone selection. A 7 gives one mark and a 2 gives two. Every four selections supply the four rows of a figure. After 16 selections, the chart has its four starting figures, called Mothers.</p></li>
+          <li><span class="bbm-step">02</span><h3>How do you read the Shield Chart on a phone?</h3><p>The Shield Chart shows where the result comes from. The four Mothers sit at the top right. Their rows are rearranged and the figures combined in pairs until two Witnesses produce the final figure, the Judge. A name beside every figure would compete with the marks in a narrow grid. I kept the pattern visible and made each name available on tap.</p></li>
+          <li><span class="bbm-step">03</span><h3>Which figure matters to the question?</h3><p>The House Chart has twelve houses, each associated with an area of life. A question about money points the practitioner towards the second house. A question about a partner points towards the seventh. I put a switch beneath the chart so customers could look at the same cast in this context and then return to the Shield Chart.</p></li>
         </ol>
       </section>
 
       <section class="bbm-observed bbm-section" data-surface="dark">
         <div class="container">
           <div class="bbm-section-head">
-            <p class="bbm-eyebrow">The public experience</p>
-            <h2>From a practitioner<br>to a service.</h2>
-            <p>The introduction gives customers context before they start. A practitioner can offer one question route or a choice of services.</p>
+            <p class="bbm-eyebrow">Service discovery</p>
+            <h2>One directory,<br>different ways to start.</h2>
+            <p>Geomancy shares a directory with tarot and BaZi. I made the choice of practitioner the first step. What happens on the profile depends on what that practitioner offers. Someone with one reading can take a customer straight to it. Someone with several services needs to explain the choices before asking for personal details.</p>
           </div>
           <div class="bbm-screen-pair">
-            <figure><div class="bbm-screen-label"><span>Chris Tai</span><span>Service introduction</span></div><img src="../assets/img/bbm/practitioner-profile.jpg" width="1280" height="720" alt="Chris Tai's public service introduction with an immediate-question entry button" loading="lazy" decoding="async" /><figcaption>The 易經塔羅 service introduces the practitioner and provides an entry into asking a question.</figcaption></figure>
-            <figure><div class="bbm-screen-label"><span>唐碧霞師傅</span><span>Service selection</span></div><img src="../assets/img/bbm/bazi-profile.jpg" width="1280" height="720" alt="唐碧霞師傅's public profile with separate service choices" loading="lazy" decoding="async" /><figcaption>A second practitioner offers different service choices before customers enter their details.</figcaption></figure>
+            <figure><div class="bbm-screen-label"><span>Chris Tai</span><span>Service introduction</span></div><img src="../assets/img/bbm/practitioner-profile.jpg" width="1280" height="720" alt="Chris Tai's public service introduction with an immediate-question entry button" loading="lazy" decoding="async" /><figcaption>Chris Tai's profile introduces his tarot reading. The next action is to ask him a question.</figcaption></figure>
+            <figure><div class="bbm-screen-label"><span>唐碧霞師傅</span><span>Service selection</span></div><img src="../assets/img/bbm/bazi-profile.jpg" width="1280" height="720" alt="唐碧霞師傅's public profile with separate service choices" loading="lazy" decoding="async" /><figcaption>唐碧霞師傅 offers more than one service. Choosing BaZi analysis on her profile opens the corresponding birth-details form.</figcaption></figure>
           </div>
         </div>
       </section>
@@ -107,7 +110,7 @@
           <div class="bbm-section-head">
             <p class="bbm-eyebrow">Service-specific screens</p>
             <h2>Ask for the information<br><em>the practitioner needs.</em></h2>
-            <p>In tarot, the customer starts with a question. In 八字, the practitioner needs birth details. I designed each form around the information the practitioner uses.</p>
+            <p>A single intake form would ask some customers for information their practitioner had no use for. I worked backwards from each reading. Chris Tai needs a focused question and a card selection. A BaZi practitioner needs the customer's birth details. That determined which fields and controls belonged on each screen.</p>
           </div>
           <div class="bbm-screen-pair">
             <figure><img src="../assets/img/bbm/question-flow.jpg" width="1280" height="720" alt="A question field with a 50-character limit and four tarot-card controls" loading="lazy" decoding="async" /><figcaption><span class="bbm-caption-index">A</span><div><h3>A focused question</h3><p>A short prompt, a visible 50-character limit and card controls prepare the customer's request.</p></div></figcaption></figure>
@@ -119,16 +122,16 @@
 
       <section class="bbm-delivery bbm-section">
         <div class="container bbm-editorial-grid">
-          <h2>My role,<br><em>from brief to launch.</em></h2>
+          <h2>The decisions behind<br><em>the screens.</em></h2>
           <div class="bbm-body">
-            <p>I lead the UX work across multiple practitioners. I confirm the service requirements with each practitioner and carry them through screen design, developer handoff and launch.</p>
+            <p>I work with each practitioner to agree on what the service needs, then design the screens and coordinate with the developer through launch. For geomancy, I had to keep the customer's original question attached to a cast all the way from the stone selection to the practitioner's reply.</p>
             <ol class="bbm-responsibilities">
-              <li><h3>Learn the practitioner's method</h3><p>Work out what the customer provides, which steps the practitioner follows and how a result is interpreted.</p></li>
-              <li><h3>Design the flow and screens</h3><p>Decide what the customer needs to do and see at each step, from entering the service to viewing a result.</p></li>
-              <li><h3>Specify the behaviour</h3><p>For geomancy, I specified how the stone interaction supplies an odd or even value and how the figures are displayed in each chart, so the developer could build the flow.</p></li>
-              <li><h3>Bring the service online</h3><p>Follow up with the practitioner and developer as questions come up during implementation and launch.</p></li>
+              <li><h3>Give the practitioner a question they can answer</h3><p>A subject like “work” leaves a lot open. Is the customer choosing between two offers, or asking about a job they already have? I used the question prompt to draw out that distinction before the cast. I carried the customer's wording through to the practitioner's screen so they could consult it while reading the figures.</p></li>
+              <li><h3>Make changing the view feel different from starting over</h3><p>Exploring a second diagram and making a fresh cast have very different consequences. I grouped the shield and house icons in a single switch directly beneath the diagram. I placed “Start over” separately, below the analysis button, so it reads as the beginning of another reading.</p></li>
+              <li><h3>Keep a reply with the question it answers</h3><p>A follow-up introduces another question about the same cast. In the customer panel I paired the audio player with the relevant question and gave the conversation previous and next controls. On the practitioner's side, I placed the recording control alongside the submitted question and chart so all three are available while preparing a reply.</p></li>
+              <li><h3>Hand over the rules between screens</h3><p>A picture of sixteen stones gives the developer their layout. To build the interaction, they also need to know what each tap changes and when the result is ready. I specified the timing rule and how to display the resulting figures. I used the casting and result screens to walk the developer through the counts, the transition after the last stone and the difference between switching charts and starting again.</p></li>
             </ol>
-            <p class="bbm-wider-scope">The wider work also includes home feng shui requirements: clarifying general and property-specific questions, and what information the practitioner needs from the customer.</p>
+            <p class="bbm-wider-scope">I also applied this approach to home feng shui, where a general enquiry and a question about a particular property call for different details from the customer.</p>
           </div>
         </div>
       </section>
