@@ -168,8 +168,8 @@
   },
   "scene": {
     "title": "SCENE × Horror Online",
-    "kicker": "Crossover launch · Artifact sequence",
-    "intro": "The released crossover collection, with front and back artwork applications. This section shows product artifacts. It does not show an interaction flow.",
+    "kicker": "Crossover launch · UX/UI, delivery and marketing",
+    "intro": "As UX Designer at Kolorbox Ltd, I designed the full user journey, UX flows and website UI for the SCENE × Horror Online crossover. I coordinated implementation and managed the marketing campaign, including promotion for Edmond's one-day store manager event (Edmond 一日店長). These artifacts show the released merchandise and artwork applications.",
     "back": "scene.html",
     "accent": "#c43a32",
     "coverage": "3 released artifacts",
@@ -214,7 +214,7 @@
       }
     ],
     "layout": "Selected artifacts",
-    "evidence": "These are selected screens. Completion and recovery states are not included, so they do not show complete journeys."
+    "evidence": "The collection and garment photographs show the released products. Website flows, purchase completion and event campaign materials are not shown here. The phoenix illustration was created by the collaborating artist; my work covered its application and the wider design and delivery."
   },
   "aapoakgy": {
     "title": "AAPOAKGY",
