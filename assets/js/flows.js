@@ -296,73 +296,206 @@
   },
   "edmondpoon": {
     "title": "edmondpoon.com",
-    "kicker": "Horror Online & Beyond · Platform reach",
-    "intro": "As UX Designer at Kolorbox Ltd, I lead UX/UI design across BigBigAir’s websites, digital services and internal tools, including edmondpoon.com. The archive starts with Horror Online, followed by programme, participation and commerce materials from the wider platform. Episode, chat and service screens can be added when available.",
+    "kicker": "Programme discovery, playback and shopping",
+    "intro": "I lead UX/UI design for edmondpoon.com at Kolorbox Ltd. Follow a viewer from the homepage into Horror Online, through the episode archive and into the player. The shop screens show how a shopper finds a product, adds it to the basket and checks the delivery options.",
     "back": "edmondpoon.html",
     "accent": "#be1522",
-    "coverage": "5 source assets",
+    "coverage": "14 live desktop screenshots",
     "groups": [
       {
-        "title": "Horror Online and the wider platform",
-        "note": "Horror Online is the main entry point. Another live programme, a metaphysics programme and commerce materials show the wider platform.",
+        "id": "watch",
+        "title": "Find and watch an episode",
+        "shortTitle": "Watch on demand",
+        "kind": "flow",
+        "actor": "Viewer",
+        "note": "The route starts at the featured programme and ends with a chapter open in the episode player.",
         "items": [
           {
-            "src": "../assets/img/edmond/platform-logo.png",
-            "label": "Platform identity",
-            "alt": "Official 好大個網 platform wordmark",
-            "format": "logo",
-            "id": "screen-1",
-            "note": "Recognise the platform identity across its services.",
-            "width": 240,
-            "height": 60
+            "id": "home",
+            "src": "../assets/img/edmond/flows/home.jpg",
+            "label": "Enter from the homepage",
+            "alt": "EdmondPoon homepage with the Horror Online feature and its Watch now button below a shop banner",
+            "note": "Horror Online has a direct Watch now entry beneath the promotion at the top of the homepage.",
+            "format": "wide",
+            "width": 1280,
+            "height": 720
           },
           {
-            "src": "../assets/img/edmond/live-media.jpg",
-            "label": "Horror Online",
-            "alt": "Official Horror Online live programme artwork on edmondpoon.com",
+            "id": "channel-horror",
+            "src": "../assets/img/edmond/flows/channel-horror.jpg",
+            "label": "Open the Horror Online channel",
+            "alt": "Horror Online channel landing with highlights and play buttons, broadcast hours and the Episodes tab",
+            "note": "The channel shows highlights, playback, broadcast hours and membership access. Episodes and My List sit just below.",
             "format": "wide",
-            "id": "screen-2",
-            "note": "Inspect the Horror Online subscription surface.",
-            "width": 678,
-            "height": 369
+            "width": 1280,
+            "height": 720
           },
           {
-            "src": "../assets/img/edmond/programme-win.jpg",
-            "label": "贏到開晒巷",
-            "alt": "Official 贏到開晒巷 programme artwork",
+            "id": "channel-episodes",
+            "src": "../assets/img/edmond/flows/channel-episodes.jpg",
+            "label": "Scan the latest episodes",
+            "alt": "Horror Online episode rail with dates, numbered segments, save icons and an All episodes link",
+            "note": "Each card shows its air date and named segments. All episodes opens the full archive.",
             "format": "wide",
-            "id": "screen-3",
-            "note": "Inspect the programme’s branded content surface.",
-            "width": 640,
-            "height": 360
+            "width": 1280,
+            "height": 720
           },
           {
-            "src": "../assets/img/edmond/programme-five-arts.jpg",
-            "label": "五術袁李",
-            "alt": "Official 五術袁李 metaphysics programme artwork",
+            "id": "channel-archive",
+            "src": "../assets/img/edmond/flows/channel-archive.jpg",
+            "label": "Explore the full episode archive",
+            "alt": "Horror Online archive with a search box, four episode cards and page navigation along the bottom",
+            "note": "Viewers can search the catalogue or jump between pages. Cards retain episode dates and segment names so viewers can choose what to watch.",
             "format": "wide",
-            "id": "screen-4",
-            "note": "Inspect the specialist content identity within the wider platform.",
-            "width": 640,
-            "height": 360
+            "width": 1280,
+            "height": 720
           },
           {
-            "src": "../assets/img/edmond/commerce-fourleaf.jpg",
-            "label": "Commerce",
-            "alt": "Four-leaf water product family sold through the platform",
+            "id": "vod-player",
+            "src": "../assets/img/edmond/flows/vod-player.jpg",
+            "label": "Watch on demand",
+            "alt": "Horror Online player showing a studio segment beside its chapter list, with playback controls and a video or audio switch",
+            "note": "The video stays beside the numbered chapter list. Viewers can seek within the current chapter, pick another chapter or switch to audio.",
             "format": "wide",
-            "id": "screen-5",
-            "note": "Inspect the platform’s commerce surface; checkout completion is not shown.",
-            "width": 1920,
-            "height": 1080
+            "width": 1280,
+            "height": 720,
+            "state": "Member playback"
           }
-        ],
-        "id": "evidence-1",
-        "kind": "artifacts"
+        ]
+      },
+      {
+        "id": "explore",
+        "title": "Explore other channels and live times",
+        "shortTitle": "Channels and schedule",
+        "kind": "overview",
+        "note": "The homepage offers more programme formats. The live schedule is available from the site menu.",
+        "items": [
+          {
+            "id": "explore-channels",
+            "src": "../assets/img/edmond/flows/explore-channels.jpg",
+            "label": "Browse the programme rail",
+            "alt": "Homepage rail with cards for 旺來88, 贏到開晒巷 and 情感寶密電波",
+            "note": "A horizontal rail lets viewers discover other programmes from the same homepage.",
+            "format": "wide",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "id": "channel-racing",
+            "src": "../assets/img/edmond/flows/channel-racing.jpg",
+            "label": "Open another channel",
+            "alt": "贏到開晒巷 channel page with playback, a paid-member area, broadcast times and episode entry",
+            "note": "贏到開晒巷 uses the same channel layout with its own artwork and an entry to its member area.",
+            "format": "wide",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "id": "live-schedule",
+            "src": "../assets/img/edmond/flows/live-schedule.jpg",
+            "label": "Check live broadcast times",
+            "alt": "Live schedule dialogue with a day selector and separate time slots for two programmes",
+            "note": "The schedule groups broadcasts by day so viewers can check when their programme goes live.",
+            "format": "wide",
+            "width": 1280,
+            "height": 720
+          }
+        ]
+      },
+      {
+        "id": "shop",
+        "title": "Browse the shop and open the basket",
+        "shortTitle": "Shop",
+        "kind": "flow",
+        "actor": "Shopper",
+        "note": "This example follows a SCENE product from its collection through the detail view to the checkout button.",
+        "items": [
+          {
+            "id": "shop-overview",
+            "src": "../assets/img/edmond/flows/shop-overview.webp",
+            "label": "Enter the shop",
+            "alt": "EdmondPoon shop homepage with a search bar and featured collection carousel",
+            "note": "The shop opens with search and featured collections.",
+            "format": "wide",
+            "width": 2160,
+            "height": 1053
+          },
+          {
+            "id": "shop-list",
+            "src": "../assets/img/edmond/flows/shop-list.webp",
+            "label": "Browse a collection",
+            "alt": "Shop category rail and SCENE product cards showing sellers, prices and buy or preorder buttons",
+            "note": "The collection shows seller, price and purchase options on each product card.",
+            "format": "wide",
+            "width": 2160,
+            "height": 1053
+          },
+          {
+            "id": "product-detail",
+            "src": "../assets/img/edmond/flows/product-detail.webp",
+            "label": "Read the product details",
+            "alt": "SCENE Phoenix laundry powder detail with seller, image, price, description and purchase button",
+            "note": "The product opens in place, with its seller, price and purchase button above the description.",
+            "format": "wide",
+            "width": 1800,
+            "height": 1404
+          },
+          {
+            "id": "cart-summary",
+            "src": "../assets/img/edmond/flows/cart-summary.webp",
+            "label": "Review quantity and total",
+            "alt": "Product detail with one item selected and a fixed basket bar displaying the HK$98 total and checkout button",
+            "note": "The basket bar shows the item count and subtotal together with the checkout action.",
+            "format": "wide",
+            "width": 2160,
+            "height": 1053,
+            "routes": [
+              {
+                "target": "checkout:checkout-basket",
+                "label": "Continue to checkout"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "checkout",
+        "title": "Review delivery at checkout",
+        "shortTitle": "Checkout",
+        "kind": "flow",
+        "actor": "Shopper",
+        "note": "The basket holds the item, recipient fields and delivery settings before the shopper chooses a guest or account checkout.",
+        "from": {
+          "target": "shop:cart-summary",
+          "label": "From the basket bar"
+        },
+        "items": [
+          {
+            "id": "checkout-basket",
+            "src": "../assets/img/edmond/flows/checkout-basket.webp",
+            "label": "Check the basket and locker instructions",
+            "alt": "Checkout basket with blank recipient fields, an SF locker selection and an acknowledgement above guest and account buttons",
+            "note": "For an SF locker, the form explains that pickup notifications arrive in the SFHK app and that freight is due on delivery. Shoppers acknowledge those details before continuing.",
+            "format": "wide",
+            "width": 1500,
+            "height": 1278,
+            "state": "Guest checkout available"
+          },
+          {
+            "id": "checkout-delivery-options",
+            "src": "../assets/img/edmond/flows/checkout-delivery-options.webp",
+            "label": "Compare delivery methods",
+            "alt": "Expanded delivery menu listing locker, mainland China, Hong Kong and Macau address delivery, store pickup, and international shipping",
+            "note": "The same menu offers locker pickup, address delivery, store pickup and international shipping.",
+            "format": "wide",
+            "width": 1500,
+            "height": 1278
+          }
+        ]
       }
     ],
-    "layout": "Selected artifacts",
-    "evidence": "These are selected screens. Completion and recovery states are not included, so they do not show complete journeys."
+    "layout": "Desktop capture",
+    "evidence": "Captured on the live site on 8 December 2026. Playback shows the signed-in member view. The checkout example uses blank recipient fields and ends at the delivery selection."
   },
   "vfit24": {
     "title": "V-FIT24",
