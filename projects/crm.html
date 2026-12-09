@@ -7,7 +7,7 @@
     <title>好大個網 CRM | From Audience Data to Action · Joe Chan</title>
     <meta
       name="description"
-      content="Case study: designing a CRM operating system that turns audience, commerce and campaign data into segments, decisions and next actions."
+      content="How I adapted RFM segmentation for BigBigAir’s mix of shop orders, pay-per-view programmes and subscriptions, and helped managers choose whom to contact."
     />
     <link rel="icon" href="../assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -46,7 +46,10 @@
         <div class="container">
           <h1 class="case-title">A CRM for audience and campaign decisions.</h1>
           <p class="case-intro">
-            As UX Designer at Kolorbox Ltd, I designed BigBigAir's CRM prototype, bringing together membership, content, commerce and campaign behaviour. Managers can follow an overall signal to a specific audience and action, with the reasoning visible at each step.
+            At Kolorbox Ltd, I designed BigBigAir’s CRM prototype to help campaign managers decide
+            which members to contact and why. I chose RFM, a way of grouping members by their
+            purchase history, and adapted it for a business where one person might buy a product,
+            pay to watch a programme or subscribe for a year.
           </p>
           <div class="case-meta">
             <div>
@@ -81,7 +84,7 @@
           alt="好大個網 CRM main dashboard showing membership health, campaign performance and six audience tiers"
         />
         <figcaption>
-          The main dashboard brings membership health, campaign performance and the next action into one view.
+          The prototype pairs each audience with a trend and a suggested action. The labels and figures shown here are illustrative. The case below explains the RFM rules I used.
         </figcaption>
       </figure>
 
@@ -108,20 +111,31 @@
         <div class="container">
           <h2 class="reveal">How the CRM works</h2>
           <div class="case-body reveal">
-            <h3>See the health of the audience</h3>
+            <h3>Why I chose RFM</h3>
             <p>
-              A six-level, mutually exclusive membership ladder makes totals easy to check. Growth in valuable segments is positive; falls in at-risk or inactive members are positive too.
+              Two members can spend the same amount and need very different follow-ups. RFM gave
+              managers three questions they could answer from a member’s payment history. How
+              recently did they last pay (recency)? How often did they buy, or how many months did they pay for
+              (frequency)? How much did they spend (monetary value)? I used the full history
+              to find the last payment and a rolling 365 days to measure frequency and spend.
             </p>
-            <h3>Turn a signal into a cohort</h3>
+            <h3>How the segment changes the follow-up</h3>
             <p>
-              Managers can use segment movement, funnel loss or member behaviour to create a saved audience. I designed manual tagging and group membership flows, including how to add or remove members. Manual filters and the AI filter show the same conditions, which managers can inspect and edit.
+              Take two members whose only payment in the past year was a shop order for HK$1,600. If one
+              bought last month, they qualify as a Big Spender. I’d look at what they bought
+              before suggesting a related offer. If the other last bought eight months ago, they
+              fall into At Risk. For a win-back campaign, I’d exclude anyone the team had already
+              contacted in the past 30 days. In the prototype, managers can inspect the filters, add or
+              remove members and save the resulting audience for a campaign.
             </p>
-            <h3>Payment and renewal UX</h3>
+            <h3>Counting a basket and an annual plan fairly</h3>
             <p>
-              My wider CRM design work covered subscription type, payment gateway
-              and the gap before a member pays or renews. I designed views for
-              payment delays, renewal trends and member-group filters so the team
-              could move from an overview to the audience that needed follow-up.
+              Counting every item would make one basket of five products look like five visits
+              to the shop. I counted each paid checkout once for orders and pay-per-view purchases.
+              For subscriptions, frequency reflects the months a payment covers. An annual payment
+              contributes roughly 12 months, so a member who pays upfront gets credit for the
+              same period as someone who pays monthly. For a renewal campaign, managers can also
+              check the member’s plan, expiry date and any gaps in coverage.
             </p>
             <h3>Launch, learn and act again</h3>
             <p>
@@ -159,7 +173,7 @@
                 />
               </div>
               <figcaption data-mark="A">
-                <span><strong>Start with portfolio health.</strong> Campaign status and member tiers establish the management view before deeper analysis.</span>
+                <span><strong>Read the change in each group.</strong> Each card pairs its member count with a trend. Managers can open the card to explore that audience.</span>
               </figcaption>
             </figure>
             <figure class="snapshot-frame snapshot-frame--detail snapshot-frame--crm-screen">
@@ -185,9 +199,14 @@
         <div class="container">
           <h2 class="reveal">Decisions that shaped the system</h2>
           <div class="case-body reveal">
-            <h3>A single membership ladder</h3>
+            <h3>One member, one RFM segment</h3>
             <p>
-              I explored an overlapping value-by-status model, where a VIP could also be dormant. It preserved more nuance, but made totals and campaign ownership harder to explain. I returned to a mutually exclusive ladder so those were easier to follow. Behavioural detail remains available in filters and profiles.
+              In an early model, a high spender who had stopped buying could appear on both
+              the VIP and dormant lists. Adding up those lists counted the same person twice.
+              I set a priority order for the six segments, starting with Champions, then Loyal,
+              Big Spenders, Active, At Risk and finally Inactive. The first matching rule places each member in one
+              group, so the dashboard totals add up. Managers can still narrow a campaign
+              audience by programme interest, subscription details or past contact.
             </p>
             <h3>Put the conclusion before the chart</h3>
             <p>
@@ -323,7 +342,9 @@
           <div class="snapshot-head reveal">
             <h2 id="crm-profile-title">Member profiles</h2>
             <p>
-              Segments help managers set priorities. Each profile keeps the purchase, subscription and participation evidence they need before acting on an individual member.
+              RFM helps a manager decide where to start. The profile shows what the member bought,
+              which programmes they followed and how they subscribed. For Horror Online (恐怖在線), the separate
+              plan rating reflects continuity of coverage and the cost of collecting payments.
             </p>
           </div>
           <div class="snapshot-board reveal">
@@ -339,7 +360,7 @@
                 />
               </div>
               <figcaption data-mark="A">
-                <span><strong>Explain the score.</strong> Commercial and engagement traits expose the factors behind a segment label.</span>
+                <span><strong>Choose a relevant follow-up.</strong> Programme interests and participation give a manager context for what to say to a member in a given RFM segment.</span>
               </figcaption>
             </figure>
             <figure class="snapshot-frame snapshot-frame--detail snapshot-frame--crm-screen">

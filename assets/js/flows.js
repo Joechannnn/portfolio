@@ -73,7 +73,7 @@
   "crm": {
     "title": "好大個網 CRM",
     "kicker": "Audience to Action · Decision system",
-    "intro": "As UX Designer at Kolorbox Ltd, I designed BigBigAir’s CRM prototype for audience segmentation and member groups. My wider CRM design work covered subscription payment and renewal tracking. These screens cover audience assessment, member profiles and campaign preparation. Intermediate builder steps and the launch outcome are not included.",
+    "intro": "As UX Designer at Kolorbox Ltd, I designed BigBigAir’s CRM prototype around six RFM segments. A member’s last payment tells us how recently they bought. For frequency and monetary value, we look at purchases, months of paid subscription coverage and spending over the past 365 days.",
     "back": "crm.html",
     "accent": "#c80815",
     "coverage": "6 interface captures",
@@ -86,10 +86,10 @@
           {
             "src": "../assets/img/crm/flows/dashboard-overview.webp",
             "label": "Management dashboard",
-            "alt": "CRM dashboard with membership health, campaign performance and six audience tiers",
+            "alt": "CRM dashboard with six member groups, a chart of their share of the audience and a campaign revenue graph",
             "format": "screen",
             "id": "screen-1",
-            "note": "Assess audience health and campaign performance before investigating.",
+            "note": "The prototype cards use a mix of spending, subscription and activity labels, including High spenders and Newly active. Each card shows the group’s size and how it has changed.",
             "width": 1440,
             "height": 1200
           },
@@ -117,7 +117,7 @@
             "alt": "CRM member-management interface connecting selection to campaign creation",
             "format": "web",
             "id": "screen-1",
-            "note": "Filter members and prepare a target audience; personal details are anonymised.",
+            "note": "Managers can filter the list and select members by hand to build a campaign group across segments. The list uses anonymised details.",
             "width": 1440,
             "height": 1437
           },
@@ -137,7 +137,7 @@
       },
       {
         "title": "Inspect the member behind the segment",
-        "note": "Member-level figures are mock data. These screens show the commercial and behavioural details behind each segment label.",
+        "note": "A member’s subscription plan and content engagement give managers context alongside their RFM segment. These profiles use mock data.",
         "items": [
           {
             "src": "../assets/img/crm/flows/member-profile-traits.webp",
@@ -145,7 +145,7 @@
             "alt": "CRM member profile with commercial and engagement traits",
             "format": "portrait",
             "id": "screen-1",
-            "note": "Inspect the evidence behind a member trait; identity is anonymised.",
+            "note": "The profile shows order count and last purchase date alongside engagement scores based on viewing and notification clicks. The coloured badges are example groups.",
             "width": 1161,
             "height": 1600
           },
@@ -155,7 +155,7 @@
             "alt": "CRM member profile showing spending history and transaction evidence",
             "format": "web",
             "id": "screen-2",
-            "note": "Read the transaction evidence behind the displayed spending trait.",
+            "note": "Dated order amounts show when the member bought products and how much they spent. The profile also lists subscription spending and BBCoins purchases.",
             "width": 1440,
             "height": 1437
           }
