@@ -20,7 +20,7 @@
 .bbm-context { background: #f0f0eb; border-top: 1px solid #d6d7d0; }
 .bbm-editorial-grid { display: grid; grid-template-columns: minmax(0,.8fr) minmax(0,1.2fr); gap: clamp(32px,8vw,140px); }
 .bbm-section h2 { font-size: clamp(2.1rem,4vw,3.65rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.05; }
-.bbm-section h2 em { font-family: var(--font-serif); font-weight: 400; }
+.bbm-section h2 em { font-family: var(--font-reading); font-style: normal; font-weight: 400; }
 .bbm-body { font-size: 16px; line-height: 1.75; color: var(--ink-soft); }
 .bbm-body > p + p { margin-top: 20px; }
 .bbm-journey { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(25px,4vw,64px); margin-top: 55px; }
@@ -51,7 +51,7 @@
 .bbm-wider-scope { font-size: 14px; padding-top: 8px; }
 .bbm-source { background: var(--bbm-signal); color: #fff; padding: 34px 0; }
 .bbm-source .container { display: flex; justify-content: space-between; gap: 20px; align-items: center; }
-.bbm-source p { font-family: var(--font-serif); font-style: italic; font-size: 24px; }
+.bbm-source p { font-family: var(--font-reading); font-size: 22px; line-height: 1.45; }
 .bbm-source a { font-size: 12px; letter-spacing: .08em; border-bottom: 1px solid #ffffffa0; padding-bottom: 6px; }
 .bbm-case a:focus-visible { outline: 2px solid var(--bbm-signal); outline-offset: 5px; }
 .bbm-source a:focus-visible { outline-color: white; }
