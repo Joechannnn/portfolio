@@ -103,7 +103,7 @@
     '<h1 class="vinyl-pass__title" id="vinyl-gate-title"><span>Joe\u2019s</span> <em>portfolio</em></h1>' +
     "</div>" +
     '<p class="vinyl-pass__prompt">' +
-    '<span class="vinyl-pass__identity">I\u2019m Joe, a Product Designer and Product Manager based in Hong Kong.</span>' +
+    '<span class="vinyl-pass__identity">I\u2019m Joe, a Product &amp; UX/UI Designer (PMP) based in Hong Kong.</span>' +
     '<strong class="vinyl-pass__hook">My work covers product strategy, systems and design, from the first idea through launch.</strong>' +
     '<em class="vinyl-pass__invitation">Take a look at the projects.</em>' +
     "</p>" +

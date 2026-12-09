@@ -1808,10 +1808,65 @@ body.cursor-view .cursor-ring .cursor-label {
   text-wrap: pretty;
 }
 .intro-cue {
-  margin-top: 26px;
+  margin-top: 18px;
   font-size: 10px;
   letter-spacing: .22em;
   color: #adb3ae;
+}
+.intro-actions {
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 22px;
+}
+.crate-scene.is-intro .intro-actions a {
+  pointer-events: auto;
+}
+.intro-cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 18px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #e5e4df;
+  background: rgba(255, 255, 255, 0.04);
+  transition:
+    background-color 0.2s var(--ease-out),
+    border-color 0.2s var(--ease-out),
+    color 0.2s var(--ease-out);
+}
+.intro-cta--primary {
+  background: #e5e4df;
+  border-color: #e5e4df;
+  color: var(--ink);
+}
+.intro-cta:hover,
+.intro-cta:focus-visible {
+  background: var(--orange);
+  border-color: var(--orange);
+  color: var(--ink);
+}
+.about-copy {
+  display: grid;
+  gap: var(--space-3);
+  align-content: start;
+}
+.about-note {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 4px;
 }
 
 /* The collection index uses the same editorial type as the stage. */

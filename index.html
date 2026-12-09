@@ -5,11 +5,23 @@
     <script>(function () { var seen = false; try { seen = sessionStorage.getItem("portfolio-entrance") === "seen"; } catch (e) {} if ((!seen || new URLSearchParams(location.search).get("entrance") === "full") && !matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("entry-standby"); })();</script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Joe's Portfolio | Joe Chan, UX/UI Designer</title>
+    <title>Joe's Portfolio | Joe Chan, Product &amp; UX/UI Designer</title>
     <meta
       name="description"
-      content="Joe Chan is a UX/UI Designer based in Hong Kong. He designs customer-facing apps and websites and the tools teams use to run them."
+      content="Joe Chan is a Product &amp; UX/UI Designer (PMP) based in Hong Kong. He turns complex workflows into clear, intuitive customer apps and internal systems—from requirements through launch."
     />
+    <link rel="canonical" href="https://joechannnn.github.io/portfolio/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://joechannnn.github.io/portfolio/" />
+    <meta property="og:title" content="Joe Chan — Product &amp; UX/UI Designer (PMP)" />
+    <meta property="og:description" content="Turning complex workflows into clear, intuitive apps and internal systems — from requirements through launch. 6+ years · 200K+ members served." />
+    <meta property="og:image" content="https://joechannnn.github.io/portfolio/assets/img/og-cover.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Joe Chan — Product &amp; UX/UI Designer (PMP)" />
+    <meta name="twitter:description" content="Turning complex workflows into clear, intuitive apps and internal systems — from requirements through launch." />
+    <meta name="twitter:image" content="https://joechannnn.github.io/portfolio/assets/img/og-cover.jpg" />
     <link rel="icon" href="assets/img/logo-j.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -62,12 +74,16 @@
             <span class="line">Work</span>
           </h1>
           <span class="hero-aka label">AKA Portfolio</span>
-          <p class="intro-role">I'm Joe, a Hong Kong-based<br>UX/UI Designer.</p>
+          <p class="intro-role">I'm Joe, a Hong Kong-based<br>Product &amp; UX/UI Designer.</p>
           <p class="intro-lede">
-            I design apps and websites for customers,<br class="intro-break">
-            and work with developers through launch.
+            I turn complex workflows into clear, intuitive products—<br class="intro-break">
+            bridging UX/UI design, PMP delivery and engineering through launch.
           </p>
-          <p class="intro-cue label">Flip the crate &larr; &rarr;</p>
+          <div class="intro-actions">
+            <a class="intro-cta intro-cta--primary" href="#work">Explore selected work ↓</a>
+            <a class="intro-cta" href="assets/cv/Joe_Chan_CV_Updated.pdf" download="Joe_Chan_CV.pdf">Download CV (PDF)</a>
+          </div>
+          <p class="intro-cue label">Or flip the crate &larr; &rarr;</p>
         </div>
 
         <div class="stage-case" id="case">
@@ -152,10 +168,10 @@
               <p class="stat-label">projects delivered</p>
             </div>
             <div class="reveal">
-              <div class="stat-value" data-count="95">
-                <span class="num">95</span><span class="unit">%</span>
+              <div class="stat-value" data-count="200">
+                <span class="num">200</span><span class="unit">K+</span>
               </div>
-              <p class="stat-label">divit test satisfaction (5 participants)</p>
+              <p class="stat-label">members served across platforms</p>
             </div>
           </div>
         </div>
@@ -180,6 +196,53 @@
 
           <ol class="worklist" id="worklist">
             <li>
+              <a
+                class="wl-row"
+                href="projects/vfit24.html"
+                data-cover="assets/img/thumbnails/vfit24-cutout.webp"
+                data-circuit="assets/img/circuits/vfit24.svg"
+                data-accent="#08b9df"
+                data-a="Pay by"
+                data-b="the Minute"
+              >
+                <span class="wl-num"></span>
+                <span class="wl-title">Pay by the Minute</span>
+                <em class="wl-tag">24-hour smart gym · 1-month launch · UX/UI &amp; PM</em>
+                <span class="wl-client">V-FIT24</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="wl-row"
+                href="projects/crm.html"
+                data-cover="assets/img/thumbnails/crm-audience-v2.webp?v=20261209"
+                data-accent="#c80815"
+                data-a="Audience"
+                data-b="to Action"
+              >
+                <span class="wl-num"></span>
+                <span class="wl-title">Audience to Action</span>
+                <em class="wl-tag">RFM CRM · audience segmentation · campaign ops</em>
+                <span class="wl-client">好大個網 CRM</span>
+              </a>
+            </li>
+            <li>
+              <a
+                class="wl-row"
+                href="projects/divit-miles.html"
+                data-cover="assets/img/thumbnails/miles-conversion-cutout.webp?v=20261209"
+                data-circuit="assets/img/circuits/miles-conversion.svg"
+                data-accent="#f2b82d"
+                data-a="Miles"
+                data-b="Conversion"
+              >
+                <span class="wl-num"></span>
+                <span class="wl-title">Miles Conversion</span>
+                <em class="wl-tag">fintech app · Asia Miles · 50+ states</em>
+                <span class="wl-client">divit</span>
+              </a>
+            </li>
+            <li>
               <a class="wl-row" href="projects/inventory.html"
                 data-cover="assets/img/thumbnails/inventory-spotlight-ink.webp"
                 data-accent="#0b0e0f"
@@ -194,48 +257,32 @@
             <li>
               <a
                 class="wl-row"
-                href="projects/crm.html"
-                data-cover="assets/img/thumbnails/crm-audience-v2.webp"
-                data-accent="#c80815"
-                data-a="Audience"
-                data-b="to Action"
+                href="projects/read-tongue.html"
+                data-cover="assets/img/thumbnails/tongue-diagnosis-cutout.webp?v=20261209"
+                data-circuit="assets/img/circuits/tongue-diagnosis.svg"
+                data-accent="#b85b4e"
+                data-a="讀舌"
+                data-b="在線"
               >
                 <span class="wl-num"></span>
-                <span class="wl-title">Audience to Action</span>
-                <em class="wl-tag">CRM · segmentation · campaign operations</em>
-                <span class="wl-client">好大個網 CRM</span>
+                <span class="wl-title" lang="zh-HK">讀舌在線</span>
+                <em class="wl-tag">patient app · practitioner portal</em>
+                <span class="wl-client">Read Tongue Online</span>
               </a>
             </li>
             <li>
               <a
                 class="wl-row"
-                href="projects/vfit24.html"
-                data-cover="assets/img/thumbnails/vfit24-cutout.webp"
-                data-circuit="assets/img/circuits/vfit24.svg"
-                data-accent="#08b9df"
-                data-a="Pay by"
-                data-b="the Minute"
+                href="projects/bba.html"
+                data-cover="assets/img/thumbnails/bba-metaphysics-cutout.webp"
+                data-accent="#c84d3c"
+                data-a="Bringing Metaphysics"
+                data-b="Services Online"
               >
                 <span class="wl-num"></span>
-                <span class="wl-title">Pay by the Minute</span>
-                <em class="wl-tag">24-hour smart gym ecosystem</em>
-                <span class="wl-client">V-FIT24</span>
-              </a>
-            </li>
-            <li>
-              <a
-                class="wl-row"
-                href="projects/divit-miles.html"
-                data-cover="assets/img/thumbnails/miles-conversion-cutout.webp"
-                data-circuit="assets/img/circuits/miles-conversion.svg"
-                data-accent="#f2b82d"
-                data-a="Miles"
-                data-b="Conversion"
-              >
-                <span class="wl-num"></span>
-                <span class="wl-title">Miles Conversion</span>
-                <em class="wl-tag">fintech app &amp; loyalty</em>
-                <span class="wl-client">divit</span>
+                <span class="wl-title">Bringing Metaphysics Services Online</span>
+                <em class="wl-tag">service flows · UX/UI · project management</em>
+                <span class="wl-client">好大個玄機</span>
               </a>
             </li>
             <li>
@@ -272,53 +319,22 @@
               <a
                 class="wl-row"
                 href="projects/edmondpoon.html"
-                data-cover="assets/img/thumbnails/edmond-horror-online-hub-v3.jpg"
+                data-cover="assets/img/thumbnails/edmond-horror-online-hub-v4.webp"
                 data-accent="#be1522"
                 data-a="Horror Online"
                 data-b="&amp; Beyond"
               >
                 <span class="wl-num"></span>
                 <span class="wl-title">From Horror Online to Platform</span>
-                <em class="wl-tag">programmes · live · commerce · services</em>
+                <em class="wl-tag">programmes · live · commerce · AI tools</em>
                 <span class="wl-client">edmondpoon.com</span>
               </a>
             </li>
             <li>
               <a
                 class="wl-row"
-                href="projects/read-tongue.html"
-                data-cover="assets/img/thumbnails/tongue-diagnosis-cutout.webp"
-                data-circuit="assets/img/circuits/tongue-diagnosis.svg"
-                data-accent="#b85b4e"
-                data-a="讀舌"
-                data-b="在線"
-              >
-                <span class="wl-num"></span>
-                <span class="wl-title" lang="zh-HK">讀舌在線</span>
-                <em class="wl-tag">patient app · practitioner portal</em>
-                <span class="wl-client">Read Tongue Online</span>
-              </a>
-            </li>
-            <li>
-              <a
-                class="wl-row"
-                href="projects/bba.html"
-                data-cover="assets/img/bbm/practitioner-directory.jpg"
-                data-accent="#c84d3c"
-                data-a="Bringing Metaphysics"
-                data-b="Services Online"
-              >
-                <span class="wl-num"></span>
-                <span class="wl-title">Bringing Metaphysics Services Online</span>
-                <em class="wl-tag">service flows · UX/UI · project management</em>
-                <span class="wl-client">好大個玄機</span>
-              </a>
-            </li>
-            <li>
-              <a
-                class="wl-row"
                 href="projects/divit-website.html"
-                data-cover="assets/img/thumbnails/corporate-revamp-cutout.webp"
+                data-cover="assets/img/thumbnails/corporate-revamp-cutout.webp?v=20261209"
                 data-circuit="assets/img/circuits/corporate-revamp.svg"
                 data-accent="#f2b51f"
                 data-a="Corporate"
@@ -326,47 +342,15 @@
               >
                 <span class="wl-num"></span>
                 <span class="wl-title">Corporate Revamp</span>
-                <em class="wl-tag">brand &amp; website</em>
+                <em class="wl-tag">brand &amp; website · WordPress · SEO 73→93</em>
                 <span class="wl-client">divit</span>
-              </a>
-            </li>
-            <li>
-              <a
-                class="wl-row"
-                href="projects/twgh.html"
-                data-cover="assets/img/thumbnails/temple-culture-cutout.webp"
-                data-circuit="assets/img/circuits/temple-culture.svg"
-                data-accent="#df6158"
-                data-a="Temple"
-                data-b="Culture"
-              >
-                <span class="wl-num"></span>
-                <span class="wl-title">Temple Culture</span>
-                <em class="wl-tag">research &amp; digital service</em>
-                <span class="wl-client">Tung Wah Group of Hospitals</span>
-              </a>
-            </li>
-            <li>
-              <a
-                class="wl-row"
-                href="projects/aldi.html"
-                data-cover="assets/img/thumbnails/aldi-ecommerce-cutout.webp"
-                data-circuit="assets/img/circuits/aldi-ecommerce.svg"
-                data-accent="#34a9d4"
-                data-a="Grocery"
-                data-b="Goes Digital"
-              >
-                <span class="wl-num"></span>
-                <span class="wl-title">Grocery Goes Digital</span>
-                <em class="wl-tag">e-commerce &amp; research</em>
-                <span class="wl-client">ALDI</span>
               </a>
             </li>
             <li>
               <a
                 class="wl-row wl-row--showcase"
                 href="projects/ui-showcase.html"
-                data-cover="assets/img/thumbnails/ui-showcase.webp"
+                data-cover="assets/img/thumbnails/ui-showcase.webp?v=20261209"
                 data-accent="#e5bf69"
                 data-a="UI Work"
                 data-b="Showcase"
@@ -390,28 +374,35 @@
             About · 陳韋男
           </h2>
           <div class="about-grid">
-            <p class="about-text reveal">
-              As UX Designer at Kolorbox Ltd, I lead UX/UI design across its
-              subsidiary BigBigAir's websites, digital services and internal
-              business tools, including edmondpoon.com, a platform with 200K+
-              members. My scope covers
-              <strong>product design, UX/UI and project management.</strong>
-              I work with stakeholders on requirements and coordinate teams
-              through design, development, launch QA and delivery.
-            </p>
+            <div class="about-copy reveal">
+              <p class="about-text">
+                As UX Designer at Kolorbox Ltd, I lead product design and delivery across
+                BigBigAir's websites, digital services and internal business tools—including
+                edmondpoon.com (200K+ members). My edge sits at the intersection of
+                <strong>product design, PMP project management and front-end execution</strong>:
+                turning <strong>complex multi-role workflows and real-world operations</strong>
+                into clear, intuitive products.
+              </p>
+              <p class="about-note">
+                Open to Senior Product Designer and UX/UI Lead roles in Hong Kong or remote.
+                Outside work: ATCL piano recitalist &amp; former university rower.
+              </p>
+              <div class="about-links">
+                <a class="case-visit" href="cv.html">View interactive CV →</a>
+                <a class="case-visit" href="assets/cv/Joe_Chan_CV_Updated.pdf" download="Joe_Chan_CV.pdf">Download CV (PDF) ↓</a>
+              </div>
+            </div>
             <ul class="skills-list reveal" aria-label="Skills">
               <li>PMP certified · 2025</li>
-              <li>Product Designer</li>
+              <li>Product Design (0→1)</li>
+              <li>UX/UI &amp; Design systems</li>
+              <li>Complex workflow UX</li>
+              <li>Internal tools &amp; CRM</li>
               <li>Project management</li>
-              <li>UX leadership</li>
-              <li>UX/UI design</li>
-              <li>UX research</li>
-              <li>Web design</li>
-              <li>Web development</li>
-              <li>App design</li>
-              <li>E-commerce</li>
-              <li>Fintech</li>
-              <li>Community services</li>
+              <li>UX research &amp; UAT</li>
+              <li>Front-end (HTML/CSS/JS)</li>
+              <li>Mobile &amp; Web apps</li>
+              <li>Fintech &amp; E-commerce</li>
             </ul>
           </div>
         </div>
@@ -460,7 +451,7 @@
           <span
             >All rights reserved · <span id="year">2026</span> · Joe Chan</span
           >
-          <span>Full portfolio with NDA work on request</span>
+          <span>Live walkthroughs of complex product specs &amp; NDA work available in interviews</span>
         </div>
       </div>
     </footer>
