@@ -21,6 +21,7 @@
     <script src="../assets/js/access.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-nav">
       <div class="container nav-inner">
         <div class="nav-left">
@@ -41,7 +42,7 @@
       </div>
     </header>
 
-    <main data-surface="light">
+    <main id="main-content" data-surface="light">
       <section class="case-hero">
         <div class="container">
           <span class="case-kicker">V-FIT24 · 24-hour gym · Minutes Pay</span>
@@ -49,8 +50,8 @@
           <p class="case-intro">
             V-FIT24’s owner wanted members to be able to walk into a gym at any hour and pay
             by the minute. I designed the member app and the tools for the people
-            running the gyms. The part I had to rethink during testing was the last step.
-            Paying for a visit and actually walking out could happen several minutes apart.
+            running the gyms. During testing, I had to rethink checkout: members often
+            paid several minutes before they actually walked out.
           </p>
           <div class="case-meta">
             <div>
@@ -116,9 +117,15 @@
               it actually opened. They can confirm it opened or tap “Still locked” to get help again.
             </p>
             <p class="case-quote">
-              I left trainer booking out of the first release. If someone was standing at a
-              locked door, or had paid for time they hadn’t used, we needed a way to help
-              from day one.
+              I left trainer booking out of the first release. In an unmanned gym,
+              someone trapped at a locked door or charged for unused time breaks trust
+              immediately, so access recovery and billing appeals had to work from day one.
+            </p>
+            <p>
+              Pricing also shaped the home screen. Putting pay-by-the-minute access
+              (HK$1/min, capped at the HK$120 Day Pass) directly above the HK$498 monthly
+              and HK$2,999 annual plans gave hesitant visitors a low-commitment way to
+              try the gym before signing up for a longer plan.
             </p>
           </div>
         </div>
@@ -238,11 +245,10 @@
           <h2 class="reveal">One month to launch</h2>
           <div class="case-body reveal">
             <p>
-              I walked the owner and stakeholders through the screens to check the rules before
-              handing them to the developers. I coordinated the front-end and back-end work,
-              ran UAT and worked through the change to checkout with the developer. I also
-              handled the marketing promotion for launch. We went from requirements to opening
-              the service in one month.
+              Before handing the screens to developers, I walked the owner and stakeholders
+              through every billing and access rule, then coordinated front-end and back-end
+              delivery, ran UAT, revised checkout with the developer and managed the launch
+              promotion. We went from requirements to opening the service in one month.
             </p>
             <p>
               Minutes Pay launched in 2025 at Kwai Chung EDGE, Yuen Long and Kwun Tong Eastcore.

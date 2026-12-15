@@ -22,6 +22,7 @@
     <script src="../assets/js/access.js" defer></script>
   </head>
   <body class="bbm-case">
+    <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-nav">
       <div class="container nav-inner">
         <div class="nav-left">
@@ -42,7 +43,7 @@
       </div>
     </header>
 
-    <main data-surface="light">
+    <main id="main-content" data-surface="light">
       <section class="bbm-hero">
         <div class="container">
           <p class="case-kicker" lang="zh-HK">好大個玄機 · BigBigAir · 師傅平台</p>
@@ -65,7 +66,7 @@
             <div><dt>Role</dt><dd>UX Designer at Kolorbox Ltd</dd></div>
             <div><dt>Scope</dt><dd>Product design · UX/UI · Project management</dd></div>
             <div><dt>Product</dt><dd>Web-based practitioner services</dd></div>
-            <div><dt>Status</dt><dd>Live platform · Ongoing service work</dd></div>
+            <div><dt>Architecture</dt><dd>Shared service core + custom intake schemas</dd></div>
           </dl>
         </div>
       </section>
@@ -107,14 +108,14 @@
         <div class="container">
           <div class="bbm-section-head">
             <p class="bbm-eyebrow">Service-specific screens</p>
-            <h2>Ask for the information<br><em>the practitioner needs.</em></h2>
-            <p>A single intake form would ask some customers for information their practitioner had no use for. I worked backwards from each reading. Chris Tai needs a focused question and a card selection. A BaZi practitioner needs the customer's birth details. That determined which fields and controls belonged on each screen.</p>
+            <h2>Shared platform core,<br><em>tailored intake schemas.</em></h2>
+            <p>Each practitioner works differently, so a single rigid form would collect irrelevant fields. Rather than rebuilding a separate mini-site for every specialist, I separated the reusable platform core (directory, account checkout and the paired audio reply workspace) from each service's custom intake schema. Chris Tai asks for a focused 50-character question and tarot card picks; a BaZi practitioner collects structured birth details. Onboarding the next practitioner only requires configuring a new intake module on top of the same core.</p>
           </div>
           <div class="bbm-screen-pair">
             <figure><img src="../assets/img/bbm/question-flow.jpg" width="1280" height="720" alt="A question field with a 50-character limit and four tarot-card controls" loading="lazy" decoding="async" /><figcaption><span class="bbm-caption-index">A</span><div><h3>A focused question</h3><p>A short prompt, a visible 50-character limit and card controls prepare the customer's request.</p></div></figcaption></figure>
             <figure><img src="../assets/img/bbm/bazi-form.jpg" width="1280" height="720" alt="The 八字 analysis form with an empty name, default birth date and time, and unselected gender" loading="lazy" decoding="async" /><figcaption><span class="bbm-caption-index">B</span><div><h3>Structured personal details</h3><p>The 八字 service collects a name, birth date, time and gender for the practitioner's analysis.</p></div></figcaption></figure>
           </div>
-          <p class="bbm-evidence-note">These are public service screens and default form states. Submitted questions, payment and private practitioner replies are not shown.</p>
+          <p class="bbm-evidence-note">Public screens shown with default states; private customer questions and practitioner replies are omitted.</p>
         </div>
       </section>
 

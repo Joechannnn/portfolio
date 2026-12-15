@@ -95,11 +95,11 @@
 
     gsap.utils.toArray(".reveal").forEach(function (el) {
       gsap.from(el, {
-        y: 48,
+        y: 36,
         opacity: 0,
-        duration: 0.8,
+        duration: 0.5,
         ease: "power3.out",
-        scrollTrigger: { trigger: el, start: "top 85%" },
+        scrollTrigger: { trigger: el, start: "top 88%" },
       });
     });
 
@@ -119,7 +119,7 @@
       var numEl = el.querySelector(".num");
       gsap.to(num, {
         v: target,
-        duration: 1.6,
+        duration: 1.1,
         ease: "power2.out",
         scrollTrigger: { trigger: el, start: "top 88%" },
         onUpdate: function () {

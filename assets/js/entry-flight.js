@@ -78,7 +78,7 @@ export async function playEntrance(standby) {
   reduced.addEventListener('change',interrupt);
   canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();fail();},{once:true});
   // Slow asset preparation gives the page back instead of holding the cover.
-  timer=setTimeout(fail,5000);
+  timer=setTimeout(fail,2000);
   try{
     scene.add(new THREE.HemisphereLight(0xe4eef1,0x24201a,2.2));
     const key=new THREE.DirectionalLight(0xffffff,4.5);key.position.set(-6,8,15);scene.add(key);

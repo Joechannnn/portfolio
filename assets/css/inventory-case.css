@@ -1,7 +1,7 @@
 .inventory-case{--inventory-accent:#457aa6}
 .inventory-case .case-title{max-width:1200px;font-size:clamp(2.6rem,6vw,5.25rem);line-height:1.02}
 .inventory-kicker{display:block;color:var(--inventory-accent);margin-bottom:24px;font-size:11px;text-transform:uppercase;letter-spacing:.19em}
-.inventory-note{font-size:12px;color:#777;max-width:630px;margin:26px 0 0;line-height:1.7}
+.inventory-note{font-size:13px;color:#595959;max-width:630px;margin:26px 0 0;line-height:1.7}
 .inventory-hero{margin:0;background:#101413;padding:clamp(28px,5vw,76px) max(24px,calc((100vw - 1200px)/2));color:#e7e8e4}
 .inventory-hero a{display:block}.inventory-hero img{display:block;width:100%;height:auto;border:1px solid #404644;border-radius:7px}
 .inventory-hero figcaption{display:flex;justify-content:space-between;gap:24px;font-size:12px;line-height:1.6;color:#aeb7b1;margin-top:20px}
